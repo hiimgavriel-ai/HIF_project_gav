@@ -1,0 +1,14 @@
+# Python (figures + tree validation)
+pandas
+numpy
+matplotlib
+dendropy
+biopython
+pillow
+# External tools used by the analysis pipeline (not pip-installable):
+#   blast+ 2.17 (blastp, tblastn, makeblastdb, blastdbcmd)
+#   hmmer  (hmmscan)
+#   miniprot
+#   mafft 7.526
+#   trimal 1.5
+#   iqtree 3
