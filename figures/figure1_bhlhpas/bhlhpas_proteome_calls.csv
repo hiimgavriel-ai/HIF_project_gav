@@ -1,0 +1,377 @@
+species,clade,family,call,n_proteins,evidence
+Macrostomum_lignano,Macrostomorpha,HIFa,absent(proteome),0,no domain-verified candidate
+Macrostomum_lignano,Macrostomorpha,ARNT,present(proteome),6,"6 protein(s); top bits=414.0, margin=0.534, arch=HLH+PAS+PAS_3+PAS_9"
+Macrostomum_lignano,Macrostomorpha,CLOCK,present(proteome),3,"3 protein(s); top bits=155.0, margin=0.858, arch=HLH+PAS+PAS_3"
+Macrostomum_lignano,Macrostomorpha,BMAL,present(proteome),3,"3 protein(s); top bits=187.0, margin=0.765, arch=HLH+PAS+PAS_3"
+Macrostomum_lignano,Macrostomorpha,PER,absent(proteome),0,no domain-verified candidate
+Macrostomum_lignano,Macrostomorpha,SIM,present(proteome),3,"3 protein(s); top bits=294.0, margin=0.745, arch=HLH+PAS+PAS_3+PAS_9"
+Macrostomum_lignano,Macrostomorpha,AHR,absent(proteome),0,no domain-verified candidate
+Macrostomum_lignano,Macrostomorpha,NPAS,present(proteome),1,"1 protein(s); top bits=63.5, margin=0.849, arch=HLH+PAS_3"
+Anoplocephala_perfoliata,Cestoda,HIFa,absent(proteome),0,no domain-verified candidate
+Anoplocephala_perfoliata,Cestoda,ARNT,ambiguous(proteome),0,"domain-bearing but margin fail (bits=190.0, margin=0.6)"
+Anoplocephala_perfoliata,Cestoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Anoplocephala_perfoliata,Cestoda,BMAL,absent(proteome),0,no domain-verified candidate
+Anoplocephala_perfoliata,Cestoda,PER,absent(proteome),0,no domain-verified candidate
+Anoplocephala_perfoliata,Cestoda,SIM,present(proteome),4,"4 protein(s); top bits=228.0, margin=0.719, arch=HLH+PAS+PAS_3+PAS_9"
+Anoplocephala_perfoliata,Cestoda,AHR,present(proteome),1,"1 protein(s); top bits=361.0, margin=0.357, arch=HLH+PAS+PAS_3+PAS_9"
+Anoplocephala_perfoliata,Cestoda,NPAS,absent(proteome),0,no domain-verified candidate
+Dibothriocephalus_latus,Cestoda,HIFa,absent(proteome),0,no domain-verified candidate
+Dibothriocephalus_latus,Cestoda,ARNT,ambiguous(proteome),0,"domain-bearing but margin fail (bits=52.4, margin=0.912)"
+Dibothriocephalus_latus,Cestoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Dibothriocephalus_latus,Cestoda,BMAL,absent(proteome),0,no domain-verified candidate
+Dibothriocephalus_latus,Cestoda,PER,absent(proteome),0,no domain-verified candidate
+Dibothriocephalus_latus,Cestoda,SIM,absent(proteome),0,no domain-verified candidate
+Dibothriocephalus_latus,Cestoda,AHR,absent(proteome),0,no domain-verified candidate
+Dibothriocephalus_latus,Cestoda,NPAS,absent(proteome),0,no domain-verified candidate
+Echinococcus_granulosus,Cestoda,HIFa,absent(proteome),0,no domain-verified candidate
+Echinococcus_granulosus,Cestoda,ARNT,present(proteome),1,"1 protein(s); top bits=299.0, margin=0.632, arch=HLH+PAS+PAS_3+PAS_9"
+Echinococcus_granulosus,Cestoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Echinococcus_granulosus,Cestoda,BMAL,absent(proteome),0,no domain-verified candidate
+Echinococcus_granulosus,Cestoda,PER,absent(proteome),0,no domain-verified candidate
+Echinococcus_granulosus,Cestoda,SIM,absent(proteome),0,no domain-verified candidate
+Echinococcus_granulosus,Cestoda,AHR,present(proteome),1,"1 protein(s); top bits=364.0, margin=0.332, arch=HLH+PAS+PAS_3+PAS_9"
+Echinococcus_granulosus,Cestoda,NPAS,absent(proteome),0,no domain-verified candidate
+Echinococcus_multilocularis,Cestoda,HIFa,absent(proteome),0,no domain-verified candidate
+Echinococcus_multilocularis,Cestoda,ARNT,present(proteome),1,"1 protein(s); top bits=265.0, margin=0.623, arch=HLH+PAS+PAS_3+PAS_9"
+Echinococcus_multilocularis,Cestoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Echinococcus_multilocularis,Cestoda,BMAL,absent(proteome),0,no domain-verified candidate
+Echinococcus_multilocularis,Cestoda,PER,absent(proteome),0,no domain-verified candidate
+Echinococcus_multilocularis,Cestoda,SIM,absent(proteome),0,no domain-verified candidate
+Echinococcus_multilocularis,Cestoda,AHR,present(proteome),1,"1 protein(s); top bits=360.0, margin=0.339, arch=HLH+PAS+PAS_3+PAS_9"
+Echinococcus_multilocularis,Cestoda,NPAS,absent(proteome),0,no domain-verified candidate
+Hydatigera_taeniaeformis,Cestoda,HIFa,absent(proteome),0,no domain-verified candidate
+Hydatigera_taeniaeformis,Cestoda,ARNT,present(proteome),1,"1 protein(s); top bits=254.0, margin=0.713, arch=HLH+PAS+PAS_3"
+Hydatigera_taeniaeformis,Cestoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Hydatigera_taeniaeformis,Cestoda,BMAL,absent(proteome),0,no domain-verified candidate
+Hydatigera_taeniaeformis,Cestoda,PER,absent(proteome),0,no domain-verified candidate
+Hydatigera_taeniaeformis,Cestoda,SIM,present(proteome),1,"1 protein(s); top bits=216.0, margin=0.745, arch=HLH+PAS+PAS_3+PAS_9"
+Hydatigera_taeniaeformis,Cestoda,AHR,absent(proteome),0,no domain-verified candidate
+Hydatigera_taeniaeformis,Cestoda,NPAS,absent(proteome),0,no domain-verified candidate
+Hymenolepis_diminuta,Cestoda,HIFa,absent(proteome),0,no domain-verified candidate
+Hymenolepis_diminuta,Cestoda,ARNT,present(proteome),4,"4 protein(s); top bits=273.0, margin=0.652, arch=HLH+PAS+PAS_3"
+Hymenolepis_diminuta,Cestoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Hymenolepis_diminuta,Cestoda,BMAL,ambiguous(proteome),0,"domain-bearing but margin fail (bits=52.4, margin=0.956)"
+Hymenolepis_diminuta,Cestoda,PER,absent(proteome),0,no domain-verified candidate
+Hymenolepis_diminuta,Cestoda,SIM,present(proteome),1,"1 protein(s); top bits=232.0, margin=0.763, arch=HLH+PAS+PAS_3+PAS_9"
+Hymenolepis_diminuta,Cestoda,AHR,present(proteome),1,"1 protein(s); top bits=363.0, margin=0.358, arch=HLH+PAS+PAS_3+PAS_9"
+Hymenolepis_diminuta,Cestoda,NPAS,absent(proteome),0,no domain-verified candidate
+Hymenolepis_weldensis,Cestoda,HIFa,absent(proteome),0,no domain-verified candidate
+Hymenolepis_weldensis,Cestoda,ARNT,present(proteome),1,"1 protein(s); top bits=246.0, margin=0.695, arch=HLH+PAS+PAS_3"
+Hymenolepis_weldensis,Cestoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Hymenolepis_weldensis,Cestoda,BMAL,ambiguous(proteome),0,"domain-bearing but margin fail (bits=52.8, margin=0.985)"
+Hymenolepis_weldensis,Cestoda,PER,absent(proteome),0,no domain-verified candidate
+Hymenolepis_weldensis,Cestoda,SIM,present(proteome),1,"1 protein(s); top bits=216.0, margin=0.759, arch=HLH+PAS+PAS_3+PAS_9"
+Hymenolepis_weldensis,Cestoda,AHR,absent(proteome),0,no domain-verified candidate
+Hymenolepis_weldensis,Cestoda,NPAS,absent(proteome),0,no domain-verified candidate
+Mesocestoides_corti,Cestoda,HIFa,absent(proteome),0,no domain-verified candidate
+Mesocestoides_corti,Cestoda,ARNT,present(proteome),1,"1 protein(s); top bits=270.0, margin=0.663, arch=HLH+PAS+PAS_3+PAS_9"
+Mesocestoides_corti,Cestoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Mesocestoides_corti,Cestoda,BMAL,absent(proteome),0,no domain-verified candidate
+Mesocestoides_corti,Cestoda,PER,absent(proteome),0,no domain-verified candidate
+Mesocestoides_corti,Cestoda,SIM,present(proteome),1,"1 protein(s); top bits=320.0, margin=0.697, arch=HLH+PAS+PAS_3+PAS_9"
+Mesocestoides_corti,Cestoda,AHR,present(proteome),1,"1 protein(s); top bits=97.4, margin=0.66, arch=HLH+PAS+PAS_3"
+Mesocestoides_corti,Cestoda,NPAS,absent(proteome),0,no domain-verified candidate
+Rodentolepis_nana,Cestoda,HIFa,absent(proteome),0,no domain-verified candidate
+Rodentolepis_nana,Cestoda,ARNT,present(proteome),1,"1 protein(s); top bits=276.0, margin=0.656, arch=HLH+PAS+PAS_3"
+Rodentolepis_nana,Cestoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Rodentolepis_nana,Cestoda,BMAL,ambiguous(proteome),0,"domain-bearing but margin fail (bits=49.7, margin=0.946)"
+Rodentolepis_nana,Cestoda,PER,absent(proteome),0,no domain-verified candidate
+Rodentolepis_nana,Cestoda,SIM,present(proteome),1,"1 protein(s); top bits=194.0, margin=0.696, arch=HLH+PAS+PAS_3+PAS_9"
+Rodentolepis_nana,Cestoda,AHR,absent(proteome),0,no domain-verified candidate
+Rodentolepis_nana,Cestoda,NPAS,absent(proteome),0,no domain-verified candidate
+Schistocephalus_solidus,Cestoda,HIFa,absent(proteome),0,no domain-verified candidate
+Schistocephalus_solidus,Cestoda,ARNT,present(proteome),1,"1 protein(s); top bits=230.0, margin=0.713, arch=HLH+PAS+PAS_3"
+Schistocephalus_solidus,Cestoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Schistocephalus_solidus,Cestoda,BMAL,absent(proteome),0,no domain-verified candidate
+Schistocephalus_solidus,Cestoda,PER,absent(proteome),0,no domain-verified candidate
+Schistocephalus_solidus,Cestoda,SIM,absent(proteome),0,no domain-verified candidate
+Schistocephalus_solidus,Cestoda,AHR,present(proteome),1,"1 protein(s); top bits=171.0, margin=0.315, arch=HLH+PAS"
+Schistocephalus_solidus,Cestoda,NPAS,absent(proteome),0,no domain-verified candidate
+Sparganum_proliferum,Cestoda,HIFa,absent(proteome),0,no domain-verified candidate
+Sparganum_proliferum,Cestoda,ARNT,present(proteome),1,"1 protein(s); top bits=187.0, margin=0.791, arch=HLH+PAS+PAS_3+PAS_9"
+Sparganum_proliferum,Cestoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Sparganum_proliferum,Cestoda,BMAL,absent(proteome),0,no domain-verified candidate
+Sparganum_proliferum,Cestoda,PER,absent(proteome),0,no domain-verified candidate
+Sparganum_proliferum,Cestoda,SIM,absent(proteome),0,no domain-verified candidate
+Sparganum_proliferum,Cestoda,AHR,present(proteome),1,"1 protein(s); top bits=365.0, margin=0.334, arch=HLH+PAS+PAS_3+PAS_9"
+Sparganum_proliferum,Cestoda,NPAS,absent(proteome),0,no domain-verified candidate
+Spirometra_sp._Aus1,Cestoda,HIFa,absent(proteome),0,no domain-verified candidate
+Spirometra_sp._Aus1,Cestoda,ARNT,present(proteome),1,"1 protein(s); top bits=201.0, margin=0.796, arch=HLH+PAS+PAS_3+PAS_9"
+Spirometra_sp._Aus1,Cestoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Spirometra_sp._Aus1,Cestoda,BMAL,absent(proteome),0,no domain-verified candidate
+Spirometra_sp._Aus1,Cestoda,PER,absent(proteome),0,no domain-verified candidate
+Spirometra_sp._Aus1,Cestoda,SIM,absent(proteome),0,no domain-verified candidate
+Spirometra_sp._Aus1,Cestoda,AHR,absent(proteome),0,no domain-verified candidate
+Spirometra_sp._Aus1,Cestoda,NPAS,absent(proteome),0,no domain-verified candidate
+Taenia_asiatica,Cestoda,HIFa,absent(proteome),0,no domain-verified candidate
+Taenia_asiatica,Cestoda,ARNT,present(proteome),1,"1 protein(s); top bits=285.0, margin=0.653, arch=HLH+PAS+PAS_3+PAS_9"
+Taenia_asiatica,Cestoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Taenia_asiatica,Cestoda,BMAL,absent(proteome),0,no domain-verified candidate
+Taenia_asiatica,Cestoda,PER,absent(proteome),0,no domain-verified candidate
+Taenia_asiatica,Cestoda,SIM,present(proteome),1,"1 protein(s); top bits=219.0, margin=0.785, arch=HLH+PAS+PAS_3+PAS_9"
+Taenia_asiatica,Cestoda,AHR,present(proteome),1,"1 protein(s); top bits=354.0, margin=0.347, arch=HLH+PAS+PAS_3+PAS_9"
+Taenia_asiatica,Cestoda,NPAS,absent(proteome),0,no domain-verified candidate
+Taenia_crassiceps,Cestoda,HIFa,absent(proteome),0,no domain-verified candidate
+Taenia_crassiceps,Cestoda,ARNT,present(proteome),1,"1 protein(s); top bits=263.0, margin=0.62, arch=HLH+PAS+PAS_3+PAS_9"
+Taenia_crassiceps,Cestoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Taenia_crassiceps,Cestoda,BMAL,absent(proteome),0,no domain-verified candidate
+Taenia_crassiceps,Cestoda,PER,absent(proteome),0,no domain-verified candidate
+Taenia_crassiceps,Cestoda,SIM,present(proteome),1,"1 protein(s); top bits=270.0, margin=0.719, arch=HLH+PAS+PAS_3+PAS_9"
+Taenia_crassiceps,Cestoda,AHR,present(proteome),1,"1 protein(s); top bits=364.0, margin=0.343, arch=HLH+PAS+PAS_3+PAS_9"
+Taenia_crassiceps,Cestoda,NPAS,absent(proteome),0,no domain-verified candidate
+Taenia_solium,Cestoda,HIFa,absent(proteome),0,no domain-verified candidate
+Taenia_solium,Cestoda,ARNT,present(proteome),1,"1 protein(s); top bits=170.0, margin=0.606, arch=HLH+PAS+PAS_3+PAS_9"
+Taenia_solium,Cestoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Taenia_solium,Cestoda,BMAL,absent(proteome),0,no domain-verified candidate
+Taenia_solium,Cestoda,PER,absent(proteome),0,no domain-verified candidate
+Taenia_solium,Cestoda,SIM,present(proteome),1,"1 protein(s); top bits=207.0, margin=0.773, arch=HLH+PAS+PAS_3+PAS_9"
+Taenia_solium,Cestoda,AHR,present(proteome),1,"1 protein(s); top bits=362.0, margin=0.351, arch=HLH+PAS+PAS_3+PAS_9"
+Taenia_solium,Cestoda,NPAS,absent(proteome),0,no domain-verified candidate
+Cichlidogyrus_casuarinus,Monogenea,HIFa,absent(proteome),0,no domain-verified candidate
+Cichlidogyrus_casuarinus,Monogenea,ARNT,present(proteome),1,"1 protein(s); top bits=317.0, margin=0.631, arch=HLH+PAS+PAS_3+PAS_9"
+Cichlidogyrus_casuarinus,Monogenea,CLOCK,absent(proteome),0,no domain-verified candidate
+Cichlidogyrus_casuarinus,Monogenea,BMAL,absent(proteome),0,no domain-verified candidate
+Cichlidogyrus_casuarinus,Monogenea,PER,absent(proteome),0,no domain-verified candidate
+Cichlidogyrus_casuarinus,Monogenea,SIM,present(proteome),1,"1 protein(s); top bits=182.0, margin=0.802, arch=HLH+PAS+PAS_3+PAS_9"
+Cichlidogyrus_casuarinus,Monogenea,AHR,absent(proteome),0,no domain-verified candidate
+Cichlidogyrus_casuarinus,Monogenea,NPAS,absent(proteome),0,no domain-verified candidate
+Protopolystoma_xenopodis,Monogenea,HIFa,absent(proteome),0,no domain-verified candidate
+Protopolystoma_xenopodis,Monogenea,ARNT,present(proteome),1,"1 protein(s); top bits=247.0, margin=0.717, arch=HLH+PAS+PAS_3+PAS_9"
+Protopolystoma_xenopodis,Monogenea,CLOCK,absent(proteome),0,no domain-verified candidate
+Protopolystoma_xenopodis,Monogenea,BMAL,absent(proteome),0,no domain-verified candidate
+Protopolystoma_xenopodis,Monogenea,PER,absent(proteome),0,no domain-verified candidate
+Protopolystoma_xenopodis,Monogenea,SIM,absent(proteome),0,no domain-verified candidate
+Protopolystoma_xenopodis,Monogenea,AHR,absent(proteome),0,no domain-verified candidate
+Protopolystoma_xenopodis,Monogenea,NPAS,absent(proteome),0,no domain-verified candidate
+Calicophoron_daubneyi,Trematoda,HIFa,absent(proteome),0,no domain-verified candidate
+Calicophoron_daubneyi,Trematoda,ARNT,present(proteome),1,"1 protein(s); top bits=251.0, margin=0.709, arch=HLH+PAS+PAS_3+PAS_9"
+Calicophoron_daubneyi,Trematoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Calicophoron_daubneyi,Trematoda,BMAL,present(proteome),1,"1 protein(s); top bits=63.2, margin=0.896, arch=HLH+PAS+PAS_9"
+Calicophoron_daubneyi,Trematoda,PER,absent(proteome),0,no domain-verified candidate
+Calicophoron_daubneyi,Trematoda,SIM,present(proteome),1,"1 protein(s); top bits=428.0, margin=0.65, arch=HLH+PAS+PAS_3+PAS_9"
+Calicophoron_daubneyi,Trematoda,AHR,absent(proteome),0,no domain-verified candidate
+Calicophoron_daubneyi,Trematoda,NPAS,absent(proteome),0,no domain-verified candidate
+Clonorchis_sinensis,Trematoda,HIFa,absent(proteome),0,no domain-verified candidate
+Clonorchis_sinensis,Trematoda,ARNT,present(proteome),1,"1 protein(s); top bits=248.0, margin=0.71, arch=HLH+PAS+PAS_3+PAS_9"
+Clonorchis_sinensis,Trematoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Clonorchis_sinensis,Trematoda,BMAL,ambiguous(proteome),0,"domain-bearing but margin fail (bits=60.5, margin=0.929)"
+Clonorchis_sinensis,Trematoda,PER,absent(proteome),0,no domain-verified candidate
+Clonorchis_sinensis,Trematoda,SIM,present(proteome),1,"1 protein(s); top bits=456.0, margin=0.634, arch=HLH+PAS+PAS_3+PAS_9"
+Clonorchis_sinensis,Trematoda,AHR,present(proteome),1,"1 protein(s); top bits=373.0, margin=0.319, arch=HLH+PAS+PAS_3+PAS_9"
+Clonorchis_sinensis,Trematoda,NPAS,absent(proteome),0,no domain-verified candidate
+Dicrocoelium_dendriticum,Trematoda,HIFa,absent(proteome),0,no domain-verified candidate
+Dicrocoelium_dendriticum,Trematoda,ARNT,ambiguous(proteome),0,"domain-bearing but margin fail (bits=98.6, margin=0.563)"
+Dicrocoelium_dendriticum,Trematoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Dicrocoelium_dendriticum,Trematoda,BMAL,absent(proteome),0,no domain-verified candidate
+Dicrocoelium_dendriticum,Trematoda,PER,absent(proteome),0,no domain-verified candidate
+Dicrocoelium_dendriticum,Trematoda,SIM,absent(proteome),0,no domain-verified candidate
+Dicrocoelium_dendriticum,Trematoda,AHR,absent(proteome),0,no domain-verified candidate
+Dicrocoelium_dendriticum,Trematoda,NPAS,absent(proteome),0,no domain-verified candidate
+Echinostoma_caproni,Trematoda,HIFa,absent(proteome),0,no domain-verified candidate
+Echinostoma_caproni,Trematoda,ARNT,absent(proteome),0,no domain-verified candidate
+Echinostoma_caproni,Trematoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Echinostoma_caproni,Trematoda,BMAL,absent(proteome),0,no domain-verified candidate
+Echinostoma_caproni,Trematoda,PER,absent(proteome),0,no domain-verified candidate
+Echinostoma_caproni,Trematoda,SIM,absent(proteome),0,no domain-verified candidate
+Echinostoma_caproni,Trematoda,AHR,absent(proteome),0,no domain-verified candidate
+Echinostoma_caproni,Trematoda,NPAS,absent(proteome),0,no domain-verified candidate
+Fasciola_gigantica,Trematoda,HIFa,absent(proteome),0,no domain-verified candidate
+Fasciola_gigantica,Trematoda,ARNT,present(proteome),1,"1 protein(s); top bits=246.0, margin=0.724, arch=HLH+PAS+PAS_3+PAS_9"
+Fasciola_gigantica,Trematoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Fasciola_gigantica,Trematoda,BMAL,ambiguous(proteome),0,"domain-bearing but margin fail (bits=54.3, margin=0.915)"
+Fasciola_gigantica,Trematoda,PER,absent(proteome),0,no domain-verified candidate
+Fasciola_gigantica,Trematoda,SIM,present(proteome),1,"1 protein(s); top bits=454.0, margin=0.652, arch=HLH+PAS+PAS_3+PAS_9"
+Fasciola_gigantica,Trematoda,AHR,absent(proteome),0,no domain-verified candidate
+Fasciola_gigantica,Trematoda,NPAS,absent(proteome),0,no domain-verified candidate
+Fasciola_hepatica,Trematoda,HIFa,absent(proteome),0,no domain-verified candidate
+Fasciola_hepatica,Trematoda,ARNT,present(proteome),1,"1 protein(s); top bits=246.0, margin=0.724, arch=HLH+PAS+PAS_3+PAS_9"
+Fasciola_hepatica,Trematoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Fasciola_hepatica,Trematoda,BMAL,present(proteome),1,"1 protein(s); top bits=54.3, margin=0.88, arch=HLH+PAS+PAS_9"
+Fasciola_hepatica,Trematoda,PER,absent(proteome),0,no domain-verified candidate
+Fasciola_hepatica,Trematoda,SIM,present(proteome),1,"1 protein(s); top bits=456.0, margin=0.656, arch=HLH+PAS+PAS_3+PAS_9"
+Fasciola_hepatica,Trematoda,AHR,present(proteome),1,"1 protein(s); top bits=385.0, margin=0.327, arch=HLH+PAS+PAS_3+PAS_9"
+Fasciola_hepatica,Trematoda,NPAS,absent(proteome),0,no domain-verified candidate
+Fasciolopsis_buskii,Trematoda,HIFa,absent(proteome),0,no domain-verified candidate
+Fasciolopsis_buskii,Trematoda,ARNT,present(proteome),1,"1 protein(s); top bits=221.0, margin=0.729, arch=HLH+PAS+PAS_3+PAS_9"
+Fasciolopsis_buskii,Trematoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Fasciolopsis_buskii,Trematoda,BMAL,absent(proteome),0,no domain-verified candidate
+Fasciolopsis_buskii,Trematoda,PER,absent(proteome),0,no domain-verified candidate
+Fasciolopsis_buskii,Trematoda,SIM,present(proteome),1,"1 protein(s); top bits=456.0, margin=0.647, arch=HLH+PAS+PAS_3+PAS_9"
+Fasciolopsis_buskii,Trematoda,AHR,present(proteome),1,"1 protein(s); top bits=380.0, margin=0.318, arch=HLH+PAS+PAS_3+PAS_9"
+Fasciolopsis_buskii,Trematoda,NPAS,absent(proteome),0,no domain-verified candidate
+Heterobilharzia_americana,Trematoda,HIFa,absent(proteome),0,no domain-verified candidate
+Heterobilharzia_americana,Trematoda,ARNT,present(proteome),2,"2 protein(s); top bits=248.0, margin=0.714, arch=HLH+PAS+PAS_3+PAS_9"
+Heterobilharzia_americana,Trematoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Heterobilharzia_americana,Trematoda,BMAL,absent(proteome),0,no domain-verified candidate
+Heterobilharzia_americana,Trematoda,PER,absent(proteome),0,no domain-verified candidate
+Heterobilharzia_americana,Trematoda,SIM,absent(proteome),0,no domain-verified candidate
+Heterobilharzia_americana,Trematoda,AHR,absent(proteome),0,no domain-verified candidate
+Heterobilharzia_americana,Trematoda,NPAS,absent(proteome),0,no domain-verified candidate
+Opisthorchis_felineus,Trematoda,HIFa,absent(proteome),0,no domain-verified candidate
+Opisthorchis_felineus,Trematoda,ARNT,present(proteome),1,"1 protein(s); top bits=246.0, margin=0.707, arch=HLH+PAS+PAS_3+PAS_9"
+Opisthorchis_felineus,Trematoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Opisthorchis_felineus,Trematoda,BMAL,absent(proteome),0,no domain-verified candidate
+Opisthorchis_felineus,Trematoda,PER,absent(proteome),0,no domain-verified candidate
+Opisthorchis_felineus,Trematoda,SIM,absent(proteome),0,no domain-verified candidate
+Opisthorchis_felineus,Trematoda,AHR,present(proteome),1,"1 protein(s); top bits=381.0, margin=0.323, arch=HLH+PAS+PAS_3+PAS_9"
+Opisthorchis_felineus,Trematoda,NPAS,absent(proteome),0,no domain-verified candidate
+Opisthorchis_viverrini,Trematoda,HIFa,absent(proteome),0,no domain-verified candidate
+Opisthorchis_viverrini,Trematoda,ARNT,present(proteome),1,"1 protein(s); top bits=140.0, margin=0.685, arch=HLH+PAS+PAS_3+PAS_9"
+Opisthorchis_viverrini,Trematoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Opisthorchis_viverrini,Trematoda,BMAL,absent(proteome),0,no domain-verified candidate
+Opisthorchis_viverrini,Trematoda,PER,absent(proteome),0,no domain-verified candidate
+Opisthorchis_viverrini,Trematoda,SIM,present(proteome),1,"1 protein(s); top bits=256.0, margin=0.594, arch=HLH+PAS+PAS_3+PAS_9"
+Opisthorchis_viverrini,Trematoda,AHR,absent(proteome),0,no domain-verified candidate
+Opisthorchis_viverrini,Trematoda,NPAS,absent(proteome),0,no domain-verified candidate
+Paragonimus_heterotremus,Trematoda,HIFa,absent(proteome),0,no domain-verified candidate
+Paragonimus_heterotremus,Trematoda,ARNT,present(proteome),1,"1 protein(s); top bits=245.0, margin=0.69, arch=HLH+PAS+PAS_3+PAS_9"
+Paragonimus_heterotremus,Trematoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Paragonimus_heterotremus,Trematoda,BMAL,absent(proteome),0,no domain-verified candidate
+Paragonimus_heterotremus,Trematoda,PER,absent(proteome),0,no domain-verified candidate
+Paragonimus_heterotremus,Trematoda,SIM,present(proteome),1,"1 protein(s); top bits=362.0, margin=0.428, arch=HLH+PAS+PAS_3+PAS_9"
+Paragonimus_heterotremus,Trematoda,AHR,present(proteome),1,"1 protein(s); top bits=237.0, margin=0.421, arch=HLH+PAS+PAS_3"
+Paragonimus_heterotremus,Trematoda,NPAS,absent(proteome),0,no domain-verified candidate
+Paragonimus_kellicotti,Trematoda,HIFa,absent(proteome),0,no domain-verified candidate
+Paragonimus_kellicotti,Trematoda,ARNT,present(proteome),1,"1 protein(s); top bits=231.0, margin=0.671, arch=HLH+PAS+PAS_3+PAS_9"
+Paragonimus_kellicotti,Trematoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Paragonimus_kellicotti,Trematoda,BMAL,absent(proteome),0,no domain-verified candidate
+Paragonimus_kellicotti,Trematoda,PER,absent(proteome),0,no domain-verified candidate
+Paragonimus_kellicotti,Trematoda,SIM,absent(proteome),0,no domain-verified candidate
+Paragonimus_kellicotti,Trematoda,AHR,absent(proteome),0,no domain-verified candidate
+Paragonimus_kellicotti,Trematoda,NPAS,absent(proteome),0,no domain-verified candidate
+Paragonimus_skrjabini_miyazakii,Trematoda,HIFa,absent(proteome),0,no domain-verified candidate
+Paragonimus_skrjabini_miyazakii,Trematoda,ARNT,present(proteome),1,"1 protein(s); top bits=247.0, margin=0.684, arch=HLH+PAS+PAS_3+PAS_9"
+Paragonimus_skrjabini_miyazakii,Trematoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Paragonimus_skrjabini_miyazakii,Trematoda,BMAL,absent(proteome),0,no domain-verified candidate
+Paragonimus_skrjabini_miyazakii,Trematoda,PER,absent(proteome),0,no domain-verified candidate
+Paragonimus_skrjabini_miyazakii,Trematoda,SIM,present(proteome),1,"1 protein(s); top bits=436.0, margin=0.608, arch=HLH+PAS+PAS_3+PAS_9"
+Paragonimus_skrjabini_miyazakii,Trematoda,AHR,present(proteome),1,"1 protein(s); top bits=95.9, margin=0.526, arch=HLH+PAS_3"
+Paragonimus_skrjabini_miyazakii,Trematoda,NPAS,absent(proteome),0,no domain-verified candidate
+Paragonimus_westermani,Trematoda,HIFa,absent(proteome),0,no domain-verified candidate
+Paragonimus_westermani,Trematoda,ARNT,present(proteome),1,"1 protein(s); top bits=247.0, margin=0.704, arch=HLH+PAS+PAS_3+PAS_9"
+Paragonimus_westermani,Trematoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Paragonimus_westermani,Trematoda,BMAL,absent(proteome),0,no domain-verified candidate
+Paragonimus_westermani,Trematoda,PER,absent(proteome),0,no domain-verified candidate
+Paragonimus_westermani,Trematoda,SIM,present(proteome),1,"1 protein(s); top bits=464.0, margin=0.601, arch=HLH+PAS+PAS_3+PAS_9"
+Paragonimus_westermani,Trematoda,AHR,absent(proteome),0,no domain-verified candidate
+Paragonimus_westermani,Trematoda,NPAS,absent(proteome),0,no domain-verified candidate
+Schistosoma_bovis,Trematoda,HIFa,absent(proteome),0,no domain-verified candidate
+Schistosoma_bovis,Trematoda,ARNT,present(proteome),3,"3 protein(s); top bits=249.0, margin=0.699, arch=HLH+PAS+PAS_3+PAS_9"
+Schistosoma_bovis,Trematoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Schistosoma_bovis,Trematoda,BMAL,absent(proteome),0,no domain-verified candidate
+Schistosoma_bovis,Trematoda,PER,absent(proteome),0,no domain-verified candidate
+Schistosoma_bovis,Trematoda,SIM,present(proteome),1,"1 protein(s); top bits=445.0, margin=0.672, arch=HLH+PAS+PAS_3+PAS_9"
+Schistosoma_bovis,Trematoda,AHR,present(proteome),2,"2 protein(s); top bits=399.0, margin=0.293, arch=HLH+PAS+PAS_3+PAS_9"
+Schistosoma_bovis,Trematoda,NPAS,absent(proteome),0,no domain-verified candidate
+Schistosoma_curassoni,Trematoda,HIFa,absent(proteome),0,no domain-verified candidate
+Schistosoma_curassoni,Trematoda,ARNT,present(proteome),1,"1 protein(s); top bits=249.0, margin=0.699, arch=HLH+PAS+PAS_3+PAS_9"
+Schistosoma_curassoni,Trematoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Schistosoma_curassoni,Trematoda,BMAL,absent(proteome),0,no domain-verified candidate
+Schistosoma_curassoni,Trematoda,PER,absent(proteome),0,no domain-verified candidate
+Schistosoma_curassoni,Trematoda,SIM,absent(proteome),0,no domain-verified candidate
+Schistosoma_curassoni,Trematoda,AHR,present(proteome),1,"1 protein(s); top bits=402.0, margin=0.289, arch=HLH+PAS+PAS_3+PAS_9"
+Schistosoma_curassoni,Trematoda,NPAS,absent(proteome),0,no domain-verified candidate
+Schistosoma_guineensis,Trematoda,HIFa,absent(proteome),0,no domain-verified candidate
+Schistosoma_guineensis,Trematoda,ARNT,present(proteome),1,"1 protein(s); top bits=249.0, margin=0.699, arch=HLH+PAS+PAS_3+PAS_9"
+Schistosoma_guineensis,Trematoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Schistosoma_guineensis,Trematoda,BMAL,absent(proteome),0,no domain-verified candidate
+Schistosoma_guineensis,Trematoda,PER,absent(proteome),0,no domain-verified candidate
+Schistosoma_guineensis,Trematoda,SIM,present(proteome),1,"1 protein(s); top bits=444.0, margin=0.673, arch=HLH+PAS+PAS_3+PAS_9"
+Schistosoma_guineensis,Trematoda,AHR,present(proteome),1,"1 protein(s); top bits=400.0, margin=0.292, arch=HLH+PAS+PAS_3+PAS_9"
+Schistosoma_guineensis,Trematoda,NPAS,absent(proteome),0,no domain-verified candidate
+Schistosoma_haematobium,Trematoda,HIFa,absent(proteome),0,no domain-verified candidate
+Schistosoma_haematobium,Trematoda,ARNT,present(proteome),1,"1 protein(s); top bits=249.0, margin=0.699, arch=HLH+PAS+PAS_3+PAS_9"
+Schistosoma_haematobium,Trematoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Schistosoma_haematobium,Trematoda,BMAL,absent(proteome),0,no domain-verified candidate
+Schistosoma_haematobium,Trematoda,PER,absent(proteome),0,no domain-verified candidate
+Schistosoma_haematobium,Trematoda,SIM,present(proteome),1,"1 protein(s); top bits=443.0, margin=0.673, arch=HLH+PAS+PAS_3+PAS_9"
+Schistosoma_haematobium,Trematoda,AHR,present(proteome),1,"1 protein(s); top bits=399.0, margin=0.293, arch=HLH+PAS+PAS_3+PAS_9"
+Schistosoma_haematobium,Trematoda,NPAS,absent(proteome),0,no domain-verified candidate
+Schistosoma_intercalatum,Trematoda,HIFa,absent(proteome),0,no domain-verified candidate
+Schistosoma_intercalatum,Trematoda,ARNT,present(proteome),2,"2 protein(s); top bits=248.0, margin=0.702, arch=HLH+PAS+PAS_3+PAS_9"
+Schistosoma_intercalatum,Trematoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Schistosoma_intercalatum,Trematoda,BMAL,absent(proteome),0,no domain-verified candidate
+Schistosoma_intercalatum,Trematoda,PER,absent(proteome),0,no domain-verified candidate
+Schistosoma_intercalatum,Trematoda,SIM,present(proteome),1,"1 protein(s); top bits=444.0, margin=0.673, arch=HLH+PAS+PAS_3+PAS_9"
+Schistosoma_intercalatum,Trematoda,AHR,present(proteome),1,"1 protein(s); top bits=399.0, margin=0.293, arch=HLH+PAS+PAS_3+PAS_9"
+Schistosoma_intercalatum,Trematoda,NPAS,absent(proteome),0,no domain-verified candidate
+Schistosoma_japonicum,Trematoda,HIFa,absent(proteome),0,no domain-verified candidate
+Schistosoma_japonicum,Trematoda,ARNT,present(proteome),7,"7 protein(s); top bits=263.0, margin=0.445, arch=HLH+PAS+PAS_3"
+Schistosoma_japonicum,Trematoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Schistosoma_japonicum,Trematoda,BMAL,absent(proteome),0,no domain-verified candidate
+Schistosoma_japonicum,Trematoda,PER,absent(proteome),0,no domain-verified candidate
+Schistosoma_japonicum,Trematoda,SIM,present(proteome),1,"1 protein(s); top bits=442.0, margin=0.667, arch=HLH+PAS+PAS_3+PAS_9"
+Schistosoma_japonicum,Trematoda,AHR,present(proteome),2,"2 protein(s); top bits=399.0, margin=0.301, arch=HLH+PAS+PAS_3+PAS_9"
+Schistosoma_japonicum,Trematoda,NPAS,absent(proteome),0,no domain-verified candidate
+Schistosoma_mansoni,Trematoda,HIFa,absent(proteome),0,no domain-verified candidate
+Schistosoma_mansoni,Trematoda,ARNT,present(proteome),1,"1 protein(s); top bits=330.0, margin=0.606, arch=HLH+PAS+PAS_3+PAS_9"
+Schistosoma_mansoni,Trematoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Schistosoma_mansoni,Trematoda,BMAL,absent(proteome),0,no domain-verified candidate
+Schistosoma_mansoni,Trematoda,PER,absent(proteome),0,no domain-verified candidate
+Schistosoma_mansoni,Trematoda,SIM,absent(proteome),0,no domain-verified candidate
+Schistosoma_mansoni,Trematoda,AHR,present(proteome),1,"1 protein(s); top bits=313.0, margin=0.267, arch=HLH+PAS+PAS_3"
+Schistosoma_mansoni,Trematoda,NPAS,absent(proteome),0,no domain-verified candidate
+Schistosoma_margrebowiei,Trematoda,HIFa,absent(proteome),0,no domain-verified candidate
+Schistosoma_margrebowiei,Trematoda,ARNT,present(proteome),5,"5 protein(s); top bits=248.0, margin=0.702, arch=HLH+PAS+PAS_3+PAS_9"
+Schistosoma_margrebowiei,Trematoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Schistosoma_margrebowiei,Trematoda,BMAL,absent(proteome),0,no domain-verified candidate
+Schistosoma_margrebowiei,Trematoda,PER,absent(proteome),0,no domain-verified candidate
+Schistosoma_margrebowiei,Trematoda,SIM,present(proteome),1,"1 protein(s); top bits=442.0, margin=0.67, arch=HLH+PAS+PAS_3+PAS_9"
+Schistosoma_margrebowiei,Trematoda,AHR,present(proteome),1,"1 protein(s); top bits=399.0, margin=0.293, arch=HLH+PAS+PAS_3+PAS_9"
+Schistosoma_margrebowiei,Trematoda,NPAS,absent(proteome),0,no domain-verified candidate
+Schistosoma_mattheei,Trematoda,HIFa,absent(proteome),0,no domain-verified candidate
+Schistosoma_mattheei,Trematoda,ARNT,present(proteome),2,"2 protein(s); top bits=249.0, margin=0.699, arch=HLH+PAS+PAS_3+PAS_9"
+Schistosoma_mattheei,Trematoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Schistosoma_mattheei,Trematoda,BMAL,absent(proteome),0,no domain-verified candidate
+Schistosoma_mattheei,Trematoda,PER,absent(proteome),0,no domain-verified candidate
+Schistosoma_mattheei,Trematoda,SIM,present(proteome),1,"1 protein(s); top bits=443.0, margin=0.673, arch=HLH+PAS+PAS_3+PAS_9"
+Schistosoma_mattheei,Trematoda,AHR,present(proteome),1,"1 protein(s); top bits=333.0, margin=0.294, arch=HLH+PAS+PAS_3+PAS_9"
+Schistosoma_mattheei,Trematoda,NPAS,absent(proteome),0,no domain-verified candidate
+Schistosoma_mekongi,Trematoda,HIFa,absent(proteome),0,no domain-verified candidate
+Schistosoma_mekongi,Trematoda,ARNT,present(proteome),2,"2 protein(s); top bits=249.0, margin=0.703, arch=HLH+PAS+PAS_3+PAS_9"
+Schistosoma_mekongi,Trematoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Schistosoma_mekongi,Trematoda,BMAL,absent(proteome),0,no domain-verified candidate
+Schistosoma_mekongi,Trematoda,PER,absent(proteome),0,no domain-verified candidate
+Schistosoma_mekongi,Trematoda,SIM,present(proteome),1,"1 protein(s); top bits=406.0, margin=0.675, arch=HLH+PAS+PAS_3+PAS_9"
+Schistosoma_mekongi,Trematoda,AHR,present(proteome),1,"1 protein(s); top bits=380.0, margin=0.316, arch=HLH+PAS+PAS_3+PAS_9"
+Schistosoma_mekongi,Trematoda,NPAS,absent(proteome),0,no domain-verified candidate
+Schistosoma_rodhaini,Trematoda,HIFa,absent(proteome),0,no domain-verified candidate
+Schistosoma_rodhaini,Trematoda,ARNT,present(proteome),4,"4 protein(s); top bits=249.0, margin=0.699, arch=HLH+PAS+PAS_3+PAS_9"
+Schistosoma_rodhaini,Trematoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Schistosoma_rodhaini,Trematoda,BMAL,absent(proteome),0,no domain-verified candidate
+Schistosoma_rodhaini,Trematoda,PER,absent(proteome),0,no domain-verified candidate
+Schistosoma_rodhaini,Trematoda,SIM,present(proteome),1,"1 protein(s); top bits=446.0, margin=0.673, arch=HLH+PAS+PAS_3+PAS_9"
+Schistosoma_rodhaini,Trematoda,AHR,present(proteome),1,"1 protein(s); top bits=400.0, margin=0.3, arch=HLH+PAS+PAS_3+PAS_9"
+Schistosoma_rodhaini,Trematoda,NPAS,absent(proteome),0,no domain-verified candidate
+Schistosoma_spindalis,Trematoda,HIFa,absent(proteome),0,no domain-verified candidate
+Schistosoma_spindalis,Trematoda,ARNT,present(proteome),2,"2 protein(s); top bits=249.0, margin=0.699, arch=HLH+PAS+PAS_3+PAS_9"
+Schistosoma_spindalis,Trematoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Schistosoma_spindalis,Trematoda,BMAL,absent(proteome),0,no domain-verified candidate
+Schistosoma_spindalis,Trematoda,PER,absent(proteome),0,no domain-verified candidate
+Schistosoma_spindalis,Trematoda,SIM,present(proteome),1,"1 protein(s); top bits=384.0, margin=0.625, arch=HLH+PAS+PAS_3"
+Schistosoma_spindalis,Trematoda,AHR,absent(proteome),0,no domain-verified candidate
+Schistosoma_spindalis,Trematoda,NPAS,absent(proteome),0,no domain-verified candidate
+Schistosoma_turkestanicum,Trematoda,HIFa,absent(proteome),0,no domain-verified candidate
+Schistosoma_turkestanicum,Trematoda,ARNT,present(proteome),3,"3 protein(s); top bits=248.0, margin=0.706, arch=HLH+PAS+PAS_3+PAS_9"
+Schistosoma_turkestanicum,Trematoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Schistosoma_turkestanicum,Trematoda,BMAL,absent(proteome),0,no domain-verified candidate
+Schistosoma_turkestanicum,Trematoda,PER,absent(proteome),0,no domain-verified candidate
+Schistosoma_turkestanicum,Trematoda,SIM,present(proteome),1,"1 protein(s); top bits=317.0, margin=0.678, arch=HLH+PAS+PAS_9"
+Schistosoma_turkestanicum,Trematoda,AHR,present(proteome),1,"1 protein(s); top bits=401.0, margin=0.292, arch=HLH+PAS+PAS_3+PAS_9"
+Schistosoma_turkestanicum,Trematoda,NPAS,absent(proteome),0,no domain-verified candidate
+Trichobilharzia_regenti,Trematoda,HIFa,absent(proteome),0,no domain-verified candidate
+Trichobilharzia_regenti,Trematoda,ARNT,present(proteome),2,"2 protein(s); top bits=253.0, margin=0.708, arch=HLH+PAS+PAS_3+PAS_9"
+Trichobilharzia_regenti,Trematoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Trichobilharzia_regenti,Trematoda,BMAL,absent(proteome),0,no domain-verified candidate
+Trichobilharzia_regenti,Trematoda,PER,absent(proteome),0,no domain-verified candidate
+Trichobilharzia_regenti,Trematoda,SIM,present(proteome),1,"1 protein(s); top bits=441.0, margin=0.685, arch=HLH+PAS+PAS_3+PAS_9"
+Trichobilharzia_regenti,Trematoda,AHR,present(proteome),1,"1 protein(s); top bits=399.0, margin=0.298, arch=HLH+PAS+PAS_3+PAS_9"
+Trichobilharzia_regenti,Trematoda,NPAS,absent(proteome),0,no domain-verified candidate
+Trichobilharzia_szidati,Trematoda,HIFa,absent(proteome),0,no domain-verified candidate
+Trichobilharzia_szidati,Trematoda,ARNT,present(proteome),3,"3 protein(s); top bits=253.0, margin=0.708, arch=HLH+PAS+PAS_3+PAS_9"
+Trichobilharzia_szidati,Trematoda,CLOCK,absent(proteome),0,no domain-verified candidate
+Trichobilharzia_szidati,Trematoda,BMAL,absent(proteome),0,no domain-verified candidate
+Trichobilharzia_szidati,Trematoda,PER,absent(proteome),0,no domain-verified candidate
+Trichobilharzia_szidati,Trematoda,SIM,absent(proteome),0,no domain-verified candidate
+Trichobilharzia_szidati,Trematoda,AHR,present(proteome),2,"2 protein(s); top bits=396.0, margin=0.308, arch=HLH+PAS+PAS_3+PAS_9"
+Trichobilharzia_szidati,Trematoda,NPAS,absent(proteome),0,no domain-verified candidate

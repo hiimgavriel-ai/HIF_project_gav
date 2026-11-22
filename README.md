@@ -16,3 +16,21 @@ Code for the figures and analyses of the bHLH-PAS / HIF-pathway survey across 10
 ## Inputs (not committed — large / external)
 Each figure's README lists the exact input files it needs (treefiles, taxon panels, call tables).
 Install Python deps with `pip install -r requirements.txt`; external aligners/tree tools listed there.
+
+
+## Data availability
+Source data for all figures is included in this repository:
+- Per-figure inputs live in each `figures/<figure>/` folder (Figs 1–4 and the
+  Summary figure regenerate from the bundled tables / treefiles).
+- Cross-cutting result tables and the taxon↔accession pointer are in `data/`
+  (see `data/README.md`).
+
+Raw genome and proteome assemblies are **not** redistributed here; they are
+public and cited by accession in `data/taxon_accession_table.csv`.
+
+> Note on code: the `figures/*/` scripts regenerate each figure exactly from the
+> deposited tables. The `analysis/` pipeline scripts document the survey method
+> (proteome BLAST + HMMER calls, genome streaming + miniprot, MAFFT→trimAl→IQ-TREE);
+> they are a cleaned reconstruction of the original workflow rather than the exact
+> run scripts, so the authoritative, reproducible artefacts are the deposited
+> result tables plus the figure scripts.

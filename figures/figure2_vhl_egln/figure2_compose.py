@@ -112,5 +112,5 @@ if __name__=="__main__":
     for (r,c,letter),im in zip([(0,0,"a"),(0,1,None),(1,0,"b"),(1,1,None)],imgs):
         ax=fig.add_subplot(gs[r,c]); ax.imshow(im); ax.axis("off")
         if letter: ax.text(-0.02,1.0,letter,transform=ax.transAxes,fontsize=20,fontweight="bold",va="top")
-    fig.suptitle("Figure 2.  VHL and EGLN survive only as a relic within Trematoda,\\nlost in Cestoda, Monogenea and all free-living flatworms",fontsize=12.5,fontweight="bold",y=0.985)
+    fig.suptitle("Figure 2.  VHL and EGLN survive only as a relic within Trematoda,\nlost in Cestoda, Monogenea and all free-living flatworms",fontsize=12.5,fontweight="bold",y=0.985)
     fig.savefig("Figure2_VHL_EGLN.png",dpi=200,bbox_inches="tight")

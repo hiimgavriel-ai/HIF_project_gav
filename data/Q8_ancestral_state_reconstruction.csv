@@ -1,0 +1,7 @@
+gene,phyllodistomum,assumption,dollo_losses,dollo_gains,fitch_total_changes,lost_lineages
+EGLN,absent,present at root (vertical model),4,0,3,Echinococcus_multilocularis; Cardicola_forsteri+2 more; Atriophallophorus_winterbourni+2 more; Phyllodistomum_umblae
+EGLN,absent,origin at MRCA of present tips,2,0,3,Atriophallophorus_winterbourni+2 more; Phyllodistomum_umblae
+EGLN,present,present at root (vertical model),3,0,2,Echinococcus_multilocularis; Cardicola_forsteri+2 more; Atriophallophorus_winterbourni+2 more
+EGLN,present,origin at MRCA of present tips,1,0,2,Atriophallophorus_winterbourni+2 more
+VHL,present,present at root (vertical model),3,0,2,Echinococcus_multilocularis; Cardicola_forsteri+2 more; Atriophallophorus_winterbourni+2 more
+VHL,present,origin at MRCA of present tips,1,0,2,Atriophallophorus_winterbourni+2 more
