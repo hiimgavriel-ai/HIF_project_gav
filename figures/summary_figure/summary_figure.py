@@ -2,18 +2,18 @@
 """
 Summary figure - Independent collapse of the HIF oxygen-sensing pathway in flatworms.
 
-Panel A : HIFa / EGLN / VHL / ADO across Spiralia (molluscs, annelid, brachiopod,
-          Platyhelminthes, two rotifers) - the pathway is conserved across
-          Lophotrochozoa and independently lost in rotifers and flatworms.
-Panel B : platyhelminth clade cladogram with Trematoda expanded to families -
-          HIFa lost phylum-wide at the stem; EGLN/VHL retained only in Trematoda
-          and then lost independently (loss 1-3).
+Panel A : platyhelminth clade cladogram with Trematoda expanded to families -
+          HIFa lost phylum-wide at the stem; EGLN/VHL retained only in Trematoda,
+          then lost independently (loss 1-3).
+Panel B : HIFa/EGLN/VHL/ADO across protostomes (Lophotrochozoa + rotifers +
+          Platyhelminthes + Crustacea) - the pathway is conserved but
+          independently lost in rotifers, flatworms, and some crustaceans.
 
-This is a curated schematic: the dot states are from this study's survey
-(bhlhpas presence/absence, Q1 absence audit, Q8 ancestral reconstruction) and,
-for Panel A's non-flatworm taxa, from prior Spiralia data (cite accordingly).
-Both cladogram topologies are drawn schematically from standard, citable
-arrangements rather than from a computed tree.
+Crustacean HIF-module states (Daphnia retained; copepod + barnacle lost) are from
+Graham & Barreto 2020, Mol Biol Evol 37:1342-1349 (doi:10.1093/molbev/msaa008).
+ADO was not assessed there, so it is marked "not assessed" for crustaceans.
+Dot states and loss events for the platyhelminth panel are from this study.
+Both cladogram topologies are schematic (standard, citable arrangements).
 
 Output: Summary_figure.{png,svg}
 """
@@ -26,11 +26,10 @@ from matplotlib.markers import MarkerStyle
 from matplotlib.lines import Line2D
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-TEAL="#1b8a7a"; OPEN_EC="#8a8a8a"; GRAY="#c6c6c6"; RED="#c0392b"; ORANGE="#e07b20"
+TEAL="#1b8a7a"; OPEN_EC="#8a8a8a"; GRAY="#c6c6c6"; RED="#c0392b"; ORANGE="#e07b20"; NA_EC="#bcbcbc"
 GENES=["HIF\u03b1","EGLN","VHL","ADO"]
 BB=dict(facecolor="white", edgecolor="none", pad=0.8)
 
-# ---------------- generic cladogram layout on nested (name,[children]) tuples ----------------
 def maxdepth(node,d=0):
     name,kids=node
     return d if not kids else max(maxdepth(k,d+1) for k in kids)
@@ -66,6 +65,7 @@ def dot(ax,x,y,state,ms):
     if state=="present":   ax.plot(x,y,marker="o",ms=ms,mfc=TEAL,mec="none",ls="none",zorder=5)
     elif state=="absent":  ax.plot(x,y,marker="o",ms=ms,mfc="white",mec=OPEN_EC,mew=1.1,ls="none",zorder=5)
     elif state=="gray":    ax.plot(x,y,marker="o",ms=ms,mfc=GRAY,mec=OPEN_EC,mew=0.8,ls="none",zorder=5)
+    elif state=="na":      ax.plot(x,y,marker="s",ms=ms-3,mfc="none",mec=NA_EC,mew=1.0,ls="none",zorder=5)
     elif state=="mosaic":
         ax.plot(x,y,marker=MarkerStyle("o",fillstyle="left"), ms=ms,mfc=TEAL, mec=OPEN_EC,mew=0.8,ls="none",zorder=5)
         ax.plot(x,y,marker=MarkerStyle("o",fillstyle="right"),ms=ms,mfc="white",mec=OPEN_EC,mew=0.8,ls="none",zorder=5)
@@ -79,20 +79,27 @@ def leaf(n): return (n,[])
 treeA = (None,
  [(None,
    [(None,
-     [('Lottia gigantea', []),
-      (None, [('Octopus sinensis', []), ('Mytilus galloprovincialis', [])])]),
-    (None, [('Capitella teleta', []), ('Lingula anatina', [])])]),
-  ('Platyhelminthes', []),
-  (None, [('Brachionus plicatilis', []), ('Adineta ricciae', [])])])
+     [(None,
+       [('Lottia gigantea', []),
+        (None, [('Octopus sinensis', []), ('Mytilus galloprovincialis', [])])]),
+      (None, [('Capitella teleta', []), ('Lingula anatina', [])])]),
+    ('Platyhelminthes', []),
+    (None, [('Brachionus plicatilis', []), ('Adineta ricciae', [])])]),
+  (None,
+   [('Daphnia pulex', []),
+    (None, [('Tigriopus californicus', []), ('Amphibalanus amphitrite', [])])])])
 
 stateA = {'Adineta ricciae': ['absent', 'absent', 'absent', 'present'],
+ 'Amphibalanus amphitrite': ['absent', 'absent', 'absent', 'na'],
  'Brachionus plicatilis': ['absent', 'absent', 'absent', 'absent'],
  'Capitella teleta': ['present', 'present', 'present', 'present'],
+ 'Daphnia pulex': ['present', 'present', 'present', 'na'],
  'Lingula anatina': ['present', 'present', 'present', 'present'],
  'Lottia gigantea': ['present', 'present', 'present', 'present'],
  'Mytilus galloprovincialis': ['present', 'present', 'present', 'present'],
  'Octopus sinensis': ['present', 'present', 'present', 'present'],
- 'Platyhelminthes': ['absent', 'mosaic', 'mosaic', 'present']}
+ 'Platyhelminthes': ['absent', 'mosaic', 'mosaic', 'present'],
+ 'Tigriopus californicus': ['absent', 'absent', 'absent', 'na']}
 
 treeB = (None,
  [('Macrostomorpha', []),
@@ -165,81 +172,86 @@ spp = {'Aporocotylidae': 1,
 
 
 # ------------- render -------------
-def main():
-    subA={"Lottia gigantea":"Gastropoda","Octopus sinensis":"Cephalopoda","Mytilus galloprovincialis":"Bivalvia",
-          "Capitella teleta":"Annelida","Lingula anatina":"Brachiopoda","Platyhelminthes":"focus of this study \u2014 see Fig. 2",
-          "Brachionus plicatilis":"Rotifera, Monogononta","Adineta ricciae":"Rotifera, Bdelloidea"}
-    fig=plt.figure(figsize=(13.5,13.4))
-    gs=fig.add_gridspec(2,1,height_ratios=[1.0,2.35],hspace=0.10,left=0.02,right=0.98,top=0.945,bottom=0.05)
-
-    axA=fig.add_subplot(gs[0]); axA.axis("off"); nL=len(stateA)
-    leafyA,txA,tyA,XTA=draw_tree(axA,treeA,0.0,3.3,0.0,1.0)
-    for nm in ["Platyhelminthes","Brachionus plicatilis","Adineta ricciae"]:
-        y=leafyA[nm]; axA.plot([txA(XTA-0.6),txA(XTA)],[tyA(y),tyA(y)],color=ORANGE,lw=2.3,zorder=2)
-    name_x=txA(XTA)+0.15; col_x0=name_x+2.7; dx=0.62
-    for nm,y in leafyA.items():
-        axA.text(name_x,tyA(y)+0.16,nm,fontsize=8.6,fontstyle="italic",va="center")
-        axA.text(name_x,tyA(y)-0.26,subA[nm],fontsize=6.4,color="#777",va="center")
-        for j,st in enumerate(stateA[nm]): dot(axA,col_x0+j*dx,tyA(y),st,ms=12)
-    for j,g in enumerate(GENES): axA.text(col_x0+j*dx,tyA(nL-1)+0.95,g,ha="center",fontsize=9,fontweight="bold")
-    axA.text(col_x0+1.5*dx,tyA(nL-1)+1.5,"canonical HIF module",ha="center",fontsize=7.5,fontstyle="italic",color="#555")
-    axA.text(col_x0+3*dx,tyA(nL-1)+1.5,"parallel",ha="center",fontsize=7.5,fontstyle="italic",color="#555")
-    ly=[leafyA[n] for n in ["Lottia gigantea","Octopus sinensis","Mytilus galloprovincialis","Capitella teleta","Lingula anatina"]]
-    axA.text(-0.28,tyA(np.mean(ly)),"Lophotrochozoa",rotation=90,ha="center",va="center",fontsize=8,color="#444")
-    axA.set_title("A   The HIF pathway is conserved across Lophotrochozoa and independently lost in rotifers and flatworms",
-                  loc="left",fontsize=11.5,fontweight="bold")
-    axA.set_xlim(-0.6,col_x0+4*dx+0.6); axA.set_ylim(-0.7,tyA(nL-1)+2.0)
-
-    axB=fig.add_subplot(gs[1]); axB.axis("off"); nB=len(stB)
-    leafyB,txB,tyB,XTB=draw_tree(axB,treeB,0.0,4.6,0.0,1.0,lw=1.25)
+def draw_platy(ax):
+    ax.axis("off"); nB=len(stB)
+    leafyB,txB,tyB,XTB=draw_tree(ax,treeB,0.0,4.6,0.0,1.0,lw=1.25)
     name_x=txB(XTB)+0.12; col_x0=name_x+3.6; dx=0.70
     RANK={"Cestoda":" (class)","Monogenea":" (class)","Macrostomorpha":" (order)",
           "Polycladida":" (order)","Proseriata/other":" (order)","Tricladida":" (order)"}
     for nm,y in leafyB.items():
-        orange_lbl = nm in ("Aporocotylidae","Diplostomidae","Gorgoderidae")
-        axB.text(name_x,tyB(y),nm+RANK.get(nm,""),fontsize=8.3,va="center",color=(ORANGE if orange_lbl else "black"),
-                 fontweight=("bold" if orange_lbl else "normal"))
-        for j,st in enumerate(stB[nm]): dot(axB,col_x0+j*dx,tyB(y),st,ms=13)
-        axB.text(col_x0+4*dx+0.35,tyB(y),str(spp[nm]),fontsize=7.6,color="#555",va="center",ha="center")
-    for j,g in enumerate(GENES): axB.text(col_x0+j*dx,tyB(nB-1)+1.1,g,ha="center",fontsize=9,fontweight="bold")
-    axB.text(col_x0+4*dx+0.35,tyB(nB-1)+1.1,"spp.",ha="center",fontsize=7.5,color="#777")
-    axB.text(-0.55,tyB(np.mean([leafyB[n] for n in ["Macrostomorpha","Polycladida","Proseriata/other","Tricladida"]])),
-             "free-living",rotation=90,ha="center",va="center",fontsize=8,color="#2e7d32")
+        ob = nm in ("Aporocotylidae","Diplostomidae","Gorgoderidae")
+        ax.text(name_x,tyB(y),nm+RANK.get(nm,""),fontsize=8.3,va="center",
+                color=(ORANGE if ob else "black"),fontweight=("bold" if ob else "normal"))
+        for j,st in enumerate(stB[nm]): dot(ax,col_x0+j*dx,tyB(y),st,ms=13)
+        ax.text(col_x0+4*dx+0.35,tyB(y),str(spp[nm]),fontsize=7.6,color="#555",va="center",ha="center")
+    for j,g in enumerate(GENES): ax.text(col_x0+j*dx,tyB(nB-1)+1.1,g,ha="center",fontsize=9,fontweight="bold")
+    ax.text(col_x0+4*dx+0.35,tyB(nB-1)+1.1,"spp.",ha="center",fontsize=7.5,color="#777")
+    ax.text(-0.55,tyB(np.mean([leafyB[n] for n in ["Macrostomorpha","Polycladida","Proseriata/other","Tricladida"]])),
+            "free-living",rotation=90,ha="center",va="center",fontsize=8,color="#2e7d32")
     tn=["Schistosomatidae","Aporocotylidae","Clinostomidae","Diplostomidae","Opisthorchiidae","Echinostomatidae",
         "Fasciolidae","Paramphistomidae","Pronocephalidae","Paragonimidae","Microphallidae","Dicrocoeliidae","Gorgoderidae"]
-    axB.text(-0.55,tyB(np.mean([leafyB[n] for n in ["Monogenea","Cestoda"]+tn])),
-             "Neodermata (parasitic)",rotation=90,ha="center",va="center",fontsize=8,color=ORANGE)
-    # Trematoda (class) bracket over its 13 family tips (right of the spp. column)
+    ax.text(-0.55,tyB(np.mean([leafyB[n] for n in ["Monogenea","Cestoda"]+tn])),
+            "Neodermata (parasitic)",rotation=90,ha="center",va="center",fontsize=8,color=ORANGE)
     _tby=[tyB(leafyB[n]) for n in tn]; _xbr=col_x0+4*dx+0.95
-    axB.plot([_xbr,_xbr],[min(_tby),max(_tby)],color=ORANGE,lw=1.3)
-    axB.plot([_xbr-0.09,_xbr],[min(_tby),min(_tby)],color=ORANGE,lw=1.3)
-    axB.plot([_xbr-0.09,_xbr],[max(_tby),max(_tby)],color=ORANGE,lw=1.3)
-    axB.text(_xbr+0.22,np.mean(_tby),"Trematoda (class) \u2014 13 families",rotation=90,
-             ha="center",va="center",fontsize=7.8,color=ORANGE)
+    ax.plot([_xbr,_xbr],[min(_tby),max(_tby)],color=ORANGE,lw=1.3)
+    ax.plot([_xbr-0.09,_xbr],[min(_tby),min(_tby)],color=ORANGE,lw=1.3)
+    ax.plot([_xbr-0.09,_xbr],[max(_tby),max(_tby)],color=ORANGE,lw=1.3)
+    ax.text(_xbr+0.22,np.mean(_tby),"Trematoda (class) \u2014 13 families",rotation=90,ha="center",va="center",fontsize=7.8,color=ORANGE)
     rooty=tyB(leafy_mean(leafyB))
-    xmark(axB, txB(-0.32), rooty, ms=16)
-    axB.text(txB(-0.32), rooty+1.2,"HIF\u03b1 lost\n(phylum-wide,\n109 spp)",ha="center",va="bottom",fontsize=7.0,color=RED,bbox=BB,zorder=10)
+    xmark(ax, txB(-0.32), rooty, ms=16)
+    ax.text(txB(-0.32), rooty+1.2,"HIF\u03b1 lost\n(phylum-wide,\n109 spp)",ha="center",va="bottom",fontsize=7.0,color=RED,bbox=BB,zorder=10)
     dy=np.mean([leafyB[n] for n in ["Schistosomatidae","Aporocotylidae","Clinostomidae","Diplostomidae"]])
-    xmark(axB, txB(2.0), tyB(dy))
-    axB.text(txB(2.0)+0.15, tyB(dy), "  loss 1 \u2014 Diplostomida stem (20 spp)", ha="left", va="center",
-             fontsize=6.8, color=RED, bbox=BB, zorder=10)
-    xmark(axB, txB(XTB-0.5), tyB(leafyB["Microphallidae"]),ms=11)
-    axB.text(txB(XTB-0.5), tyB(leafyB["Microphallidae"])+0.75,"loss 2",ha="center",fontsize=6.8,color=RED,bbox=BB,zorder=10)
-    xmark(axB, txB(XTB-0.5), tyB(leafyB["Gorgoderidae"]),ms=11)
-    axB.text(txB(XTB-0.5), tyB(leafyB["Gorgoderidae"])+0.75,"loss 3",ha="center",fontsize=6.8,color=RED,bbox=BB,zorder=10)
-    axB.set_title("B   Within Platyhelminthes: HIF\u03b1 lost phylum-wide; EGLN and VHL retained only in Trematoda, then lost independently",
-                  loc="left",fontsize=11.5,fontweight="bold")
-    axB.set_xlim(-0.75,col_x0+4*dx+2.1); axB.set_ylim(-1.0,tyB(nB-1)+1.7)
+    xmark(ax, txB(2.0), tyB(dy))
+    ax.text(txB(2.0)+0.15, tyB(dy), "  loss 1 \u2014 Diplostomida stem (20 spp)", ha="left", va="center", fontsize=6.8, color=RED, bbox=BB, zorder=10)
+    xmark(ax, txB(XTB-0.5), tyB(leafyB["Microphallidae"]),ms=11)
+    ax.text(txB(XTB-0.5), tyB(leafyB["Microphallidae"])+0.75,"loss 2",ha="center",fontsize=6.8,color=RED,bbox=BB,zorder=10)
+    xmark(ax, txB(XTB-0.5), tyB(leafyB["Gorgoderidae"]),ms=11)
+    ax.text(txB(XTB-0.5), tyB(leafyB["Gorgoderidae"])+0.75,"loss 3",ha="center",fontsize=6.8,color=RED,bbox=BB,zorder=10)
+    ax.set_title("A   Within Platyhelminthes: HIF\u03b1 lost phylum-wide; EGLN and VHL retained only in Trematoda, then lost independently",
+                 loc="left",fontsize=11.5,fontweight="bold")
+    ax.set_xlim(-0.75,col_x0+4*dx+2.1); ax.set_ylim(-1.0,tyB(nB-1)+1.7)
 
+def draw_across(ax, subA):
+    ax.axis("off"); nL=len(stateA)
+    leafyA,txA,tyA,XTA=draw_tree(ax,treeA,0.0,3.3,0.0,1.0)
+    hi=["Platyhelminthes","Brachionus plicatilis","Adineta ricciae","Tigriopus californicus","Amphibalanus amphitrite"]
+    for nm in hi:
+        y=leafyA[nm]; ax.plot([txA(XTA-0.6),txA(XTA)],[tyA(y),tyA(y)],color=ORANGE,lw=2.3,zorder=2)
+    name_x=txA(XTA)+0.15; col_x0=name_x+3.1; dx=0.62
+    for nm,y in leafyA.items():
+        ax.text(name_x,tyA(y)+0.16,nm,fontsize=8.4,fontstyle="italic",va="center")
+        ax.text(name_x,tyA(y)-0.26,subA[nm],fontsize=6.3,color="#777",va="center")
+        for j,st in enumerate(stateA[nm]): dot(ax,col_x0+j*dx,tyA(y),st,ms=12)
+    for j,g in enumerate(GENES): ax.text(col_x0+j*dx,tyA(nL-1)+0.95,g,ha="center",fontsize=9,fontweight="bold")
+    ax.text(col_x0+1.5*dx,tyA(nL-1)+1.5,"canonical HIF module",ha="center",fontsize=7.5,fontstyle="italic",color="#555")
+    ax.text(col_x0+3*dx,tyA(nL-1)+1.5,"parallel",ha="center",fontsize=7.5,fontstyle="italic",color="#555")
+    lo=["Lottia gigantea","Octopus sinensis","Mytilus galloprovincialis","Capitella teleta","Lingula anatina"]
+    ax.text(-0.30,tyA(np.mean([leafyA[n] for n in lo])),"Lophotrochozoa",rotation=90,ha="center",va="center",fontsize=7.6,color="#444")
+    cr=["Daphnia pulex","Tigriopus californicus","Amphibalanus amphitrite"]
+    ax.text(-0.30,tyA(np.mean([leafyA[n] for n in cr])),"Crustacea",rotation=90,ha="center",va="center",fontsize=7.6,color="#444")
+    ax.set_title("B   The HIF pathway is conserved across protostomes but independently lost in rotifers, flatworms and some crustaceans",
+                 loc="left",fontsize=11.5,fontweight="bold")
+    ax.set_xlim(-0.6,col_x0+4*dx+0.6); ax.set_ylim(-0.7,tyA(nL-1)+2.0)
+
+def main():
+    subA={"Lottia gigantea":"Gastropoda","Octopus sinensis":"Cephalopoda","Mytilus galloprovincialis":"Bivalvia",
+          "Capitella teleta":"Annelida","Lingula anatina":"Brachiopoda","Platyhelminthes":"focus of this study",
+          "Brachionus plicatilis":"Rotifera, Monogononta","Adineta ricciae":"Rotifera, Bdelloidea",
+          "Daphnia pulex":"Branchiopoda","Tigriopus californicus":"Copepoda","Amphibalanus amphitrite":"Cirripedia (barnacle)"}
+    fig=plt.figure(figsize=(13.5,14.8))
+    gs=fig.add_gridspec(2,1,height_ratios=[1.95,1.2],hspace=0.13,left=0.02,right=0.98,top=0.95,bottom=0.065)
+    draw_platy(fig.add_subplot(gs[0]))
+    draw_across(fig.add_subplot(gs[1]), subA)
     leg=[Line2D([0],[0],marker="o",color="none",markerfacecolor=TEAL,markersize=11,label="present / ortholog"),
          Line2D([0],[0],marker="o",color="none",markerfacecolor="white",markeredgecolor=OPEN_EC,markersize=11,label="absent (gene-model confirmed)"),
          Line2D([0],[0],marker="o",color="none",markerfacecolor=GRAY,markeredgecolor=OPEN_EC,markersize=11,label="absent \u2014 weak assembly / unverified"),
          Line2D([0],[0],marker=MarkerStyle("o",fillstyle="left"),color="none",markerfacecolor=TEAL,markeredgecolor=OPEN_EC,markersize=11,label="mosaic (lineage-dependent)"),
+         Line2D([0],[0],marker="s",color="none",markerfacecolor="none",markeredgecolor=NA_EC,markersize=9,label="not assessed (n.a.)"),
          Line2D([0],[0],marker="X",color="none",markerfacecolor=RED,markeredgecolor="white",markersize=12,label="inferred loss event")]
-    fig.legend(handles=leg,loc="lower center",ncol=5,frameon=False,fontsize=8.6,bbox_to_anchor=(0.5,0.008))
-    fig.text(0.5,0.037,"Trematoda is shown at family level; other platyhelminth lineages at class / order level. "
-             "Panel A shows one representative species per lineage.",
-             ha="center",fontsize=8,color="#666",fontstyle="italic")
+    fig.legend(handles=leg,loc="lower center",ncol=6,frameon=False,fontsize=8.3,bbox_to_anchor=(0.5,0.012))
+    fig.text(0.5,0.042,"Trematoda is shown at family level; other platyhelminth lineages at class / order level.  "
+             "Panel B: one representative species per lineage; crustacean HIF-module states from Graham & Barreto (2020), "
+             "ADO not assessed there (n.a.).",ha="center",fontsize=7.8,color="#666",fontstyle="italic")
     fig.suptitle("Summary figure.  Independent collapse of the HIF oxygen-sensing pathway in flatworms",
                  x=0.02,ha="left",fontsize=14,fontweight="bold",y=0.985)
     for ext in ("png","svg"):

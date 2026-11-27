@@ -32,3 +32,17 @@ Placed **before Figure 1**. Two panels, read as a zoom:
 ```bash
 python summary_figure.py      # writes Summary_figure.png / .svg
 ```
+
+## Update (reviewer revisions)
+- **Panels swapped**: the platyhelminth clade cladogram is now **Panel A** (shown
+  first); the cross-protostome overview is **Panel B**.
+- **Crustacea added to Panel B**: *Daphnia pulex* (Branchiopoda, HIF retained) plus
+  the independent-loss lineages *Tigriopus californicus* (Copepoda) and
+  *Amphibalanus amphitrite* (Cirripedia, barnacle), which lost HIFa/EGLN/VHL.
+  Source: **Graham & Barreto 2020, Mol Biol Evol 37:1342-1349 (doi:10.1093/molbev/msaa008)**.
+  Crustaceans are Ecdysozoa, so the panel now spans protostomes (not only
+  Lophotrochozoa). ADO was not assessed in that study and is marked "not assessed"
+  (open square) for the crustacean rows.
+- **Rank labelling**: Trematoda shown at family level under a "Trematoda (class)"
+  bracket; free-living lineages at order level (class "Turbellaria" is paraphyletic);
+  Cestoda/Monogenea at class level.
