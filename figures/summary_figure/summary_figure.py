@@ -193,9 +193,11 @@ def main():
     axB=fig.add_subplot(gs[1]); axB.axis("off"); nB=len(stB)
     leafyB,txB,tyB,XTB=draw_tree(axB,treeB,0.0,4.6,0.0,1.0,lw=1.25)
     name_x=txB(XTB)+0.12; col_x0=name_x+3.6; dx=0.70
+    RANK={"Cestoda":" (class)","Monogenea":" (class)","Macrostomorpha":" (order)",
+          "Polycladida":" (order)","Proseriata/other":" (order)","Tricladida":" (order)"}
     for nm,y in leafyB.items():
         orange_lbl = nm in ("Aporocotylidae","Diplostomidae","Gorgoderidae")
-        axB.text(name_x,tyB(y),nm,fontsize=8.3,va="center",color=(ORANGE if orange_lbl else "black"),
+        axB.text(name_x,tyB(y),nm+RANK.get(nm,""),fontsize=8.3,va="center",color=(ORANGE if orange_lbl else "black"),
                  fontweight=("bold" if orange_lbl else "normal"))
         for j,st in enumerate(stB[nm]): dot(axB,col_x0+j*dx,tyB(y),st,ms=13)
         axB.text(col_x0+4*dx+0.35,tyB(y),str(spp[nm]),fontsize=7.6,color="#555",va="center",ha="center")
@@ -207,6 +209,13 @@ def main():
         "Fasciolidae","Paramphistomidae","Pronocephalidae","Paragonimidae","Microphallidae","Dicrocoeliidae","Gorgoderidae"]
     axB.text(-0.55,tyB(np.mean([leafyB[n] for n in ["Monogenea","Cestoda"]+tn])),
              "Neodermata (parasitic)",rotation=90,ha="center",va="center",fontsize=8,color=ORANGE)
+    # Trematoda (class) bracket over its 13 family tips (right of the spp. column)
+    _tby=[tyB(leafyB[n]) for n in tn]; _xbr=col_x0+4*dx+0.95
+    axB.plot([_xbr,_xbr],[min(_tby),max(_tby)],color=ORANGE,lw=1.3)
+    axB.plot([_xbr-0.09,_xbr],[min(_tby),min(_tby)],color=ORANGE,lw=1.3)
+    axB.plot([_xbr-0.09,_xbr],[max(_tby),max(_tby)],color=ORANGE,lw=1.3)
+    axB.text(_xbr+0.22,np.mean(_tby),"Trematoda (class) \u2014 13 families",rotation=90,
+             ha="center",va="center",fontsize=7.8,color=ORANGE)
     rooty=tyB(leafy_mean(leafyB))
     xmark(axB, txB(-0.32), rooty, ms=16)
     axB.text(txB(-0.32), rooty+1.2,"HIF\u03b1 lost\n(phylum-wide,\n109 spp)",ha="center",va="bottom",fontsize=7.0,color=RED,bbox=BB,zorder=10)
@@ -220,7 +229,7 @@ def main():
     axB.text(txB(XTB-0.5), tyB(leafyB["Gorgoderidae"])+0.75,"loss 3",ha="center",fontsize=6.8,color=RED,bbox=BB,zorder=10)
     axB.set_title("B   Within Platyhelminthes: HIF\u03b1 lost phylum-wide; EGLN and VHL retained only in Trematoda, then lost independently",
                   loc="left",fontsize=11.5,fontweight="bold")
-    axB.set_xlim(-0.75,col_x0+4*dx+1.0); axB.set_ylim(-1.0,tyB(nB-1)+1.7)
+    axB.set_xlim(-0.75,col_x0+4*dx+2.1); axB.set_ylim(-1.0,tyB(nB-1)+1.7)
 
     leg=[Line2D([0],[0],marker="o",color="none",markerfacecolor=TEAL,markersize=11,label="present / ortholog"),
          Line2D([0],[0],marker="o",color="none",markerfacecolor="white",markeredgecolor=OPEN_EC,markersize=11,label="absent (gene-model confirmed)"),
@@ -228,6 +237,9 @@ def main():
          Line2D([0],[0],marker=MarkerStyle("o",fillstyle="left"),color="none",markerfacecolor=TEAL,markeredgecolor=OPEN_EC,markersize=11,label="mosaic (lineage-dependent)"),
          Line2D([0],[0],marker="X",color="none",markerfacecolor=RED,markeredgecolor="white",markersize=12,label="inferred loss event")]
     fig.legend(handles=leg,loc="lower center",ncol=5,frameon=False,fontsize=8.6,bbox_to_anchor=(0.5,0.008))
+    fig.text(0.5,0.037,"Trematoda is shown at family level; other platyhelminth lineages at class / order level. "
+             "Panel A shows one representative species per lineage.",
+             ha="center",fontsize=8,color="#666",fontstyle="italic")
     fig.suptitle("Summary figure.  Independent collapse of the HIF oxygen-sensing pathway in flatworms",
                  x=0.02,ha="left",fontsize=14,fontweight="bold",y=0.985)
     for ext in ("png","svg"):
