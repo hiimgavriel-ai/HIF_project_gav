@@ -4,7 +4,7 @@ Summary figure - Independent collapse of the HIF oxygen-sensing pathway in flatw
 
 Panel A : platyhelminth clade cladogram with Trematoda expanded to families -
           HIFa lost phylum-wide at the stem; EGLN/VHL retained only in Trematoda,
-          then lost independently (loss 1-3).
+          then lost independently of each other (Dollo; gene-labelled loss markers).
 Panel B : HIFa/EGLN/VHL/ADO across protostomes (Lophotrochozoa + rotifers +
           Platyhelminthes + Crustacea) - the pathway is conserved but
           independently lost in rotifers, flatworms, and some crustaceans.
@@ -34,8 +34,10 @@ def maxdepth(node,d=0):
     name,kids=node
     return d if not kids else max(maxdepth(k,d+1) for k in kids)
 
+NODES={}   # name -> (parent_x, node_x, y) for every named node (leaf or internal)
+ROOT_Y={}
 def layout(node, X_TIP):
-    segs=[]; leafy={}; counter=[0]
+    segs=[]; leafy={}; counter=[0]; NODES.clear()
     def rec(nd, depth):
         name,kids=nd
         if not kids:
@@ -45,8 +47,9 @@ def layout(node, X_TIP):
         for k,cy in zip(kids,ys):
             cx = X_TIP if not k[1] else depth+1
             segs.append((depth,cy,cx,cy))
+            if k[0]: NODES[k[0]]=(depth,cx,cy)
         return y
-    rec(node,0); return segs, leafy
+    ROOT_Y["y"]=rec(node,0); return segs, leafy
 
 def leafy_mean(leafy): return sum(leafy.values())/len(leafy)
 
@@ -55,7 +58,7 @@ def draw_tree(ax, node, x0, xspan, y0, yscale, lw=1.3):
     segs,leafy=layout(node, X_TIP)
     def tx(x): return x0 + (x/X_TIP)*xspan
     def ty(y): return y0 + y*yscale
-    m=leafy_mean(leafy)
+    m=ROOT_Y["y"]
     ax.plot([tx(-0.5),tx(0)],[ty(m),ty(m)],color="k",lw=lw)
     for (a,b,c,d) in segs:
         ax.plot([tx(a),tx(c)],[ty(b),ty(d)],color="k",lw=lw,solid_capstyle="round",zorder=1)
@@ -111,7 +114,7 @@ treeB = (None,
        [('Tricladida', []),
         (None,
          [('Trematoda',
-           [(None,
+           [('Diplostomida',
              [('Schistosomatidae', []),
               (None,
                [('Aporocotylidae', []), (None, [('Clinostomidae', []), ('Diplostomidae', [])])])]),
@@ -128,18 +131,18 @@ treeB = (None,
                   (None,
                    [('Microphallidae', []),
                     (None, [('Dicrocoeliidae', []), ('Gorgoderidae', [])])])])])])]),
-          (None, [('Monogenea', []), ('Cestoda', [])])])])])])])
+          ('MonoCest', [('Monogenea', []), ('Cestoda', [])])])])])])])
 
 stB = {'Aporocotylidae': ['absent', 'absent', 'present', 'present'],
  'Cestoda': ['absent', 'absent', 'absent', 'present'],
- 'Clinostomidae': ['absent', 'absent', 'gray', 'present'],
+ 'Clinostomidae': ['absent', 'absent', 'absent', 'present'],
  'Dicrocoeliidae': ['absent', 'present', 'present', 'present'],
  'Diplostomidae': ['absent', 'absent', 'present', 'present'],
  'Echinostomatidae': ['absent', 'present', 'present', 'present'],
  'Fasciolidae': ['absent', 'present', 'present', 'present'],
  'Gorgoderidae': ['absent', 'absent', 'present', 'present'],
  'Macrostomorpha': ['absent', 'absent', 'absent', 'present'],
- 'Microphallidae': ['absent', 'absent', 'gray', 'present'],
+ 'Microphallidae': ['absent', 'absent', 'absent', 'present'],
  'Monogenea': ['absent', 'absent', 'absent', 'present'],
  'Opisthorchiidae': ['absent', 'present', 'present', 'present'],
  'Paragonimidae': ['absent', 'present', 'present', 'present'],
@@ -183,33 +186,38 @@ def draw_platy(ax):
         ax.text(name_x,tyB(y),nm+RANK.get(nm,""),fontsize=8.3,va="center",
                 color=(ORANGE if ob else "black"),fontweight=("bold" if ob else "normal"))
         for j,st in enumerate(stB[nm]): dot(ax,col_x0+j*dx,tyB(y),st,ms=13)
+        if nm=="Gorgoderidae": ax.text(col_x0+dx+0.2,tyB(y)+0.2,"\u03c8",fontsize=9,color="#555",ha="left",va="center")
         ax.text(col_x0+4*dx+0.35,tyB(y),str(spp[nm]),fontsize=7.6,color="#555",va="center",ha="center")
     for j,g in enumerate(GENES): ax.text(col_x0+j*dx,tyB(nB-1)+1.1,g,ha="center",fontsize=9,fontweight="bold")
     ax.text(col_x0+4*dx+0.35,tyB(nB-1)+1.1,"spp.",ha="center",fontsize=7.5,color="#777")
-    ax.text(-0.55,tyB(np.mean([leafyB[n] for n in ["Macrostomorpha","Polycladida","Proseriata/other","Tricladida"]])),
+    ax.text(-1.55,tyB(np.mean([leafyB[n] for n in ["Macrostomorpha","Polycladida","Proseriata/other","Tricladida"]])),
             "free-living",rotation=90,ha="center",va="center",fontsize=8,color="#2e7d32")
     tn=["Schistosomatidae","Aporocotylidae","Clinostomidae","Diplostomidae","Opisthorchiidae","Echinostomatidae",
         "Fasciolidae","Paramphistomidae","Pronocephalidae","Paragonimidae","Microphallidae","Dicrocoeliidae","Gorgoderidae"]
-    ax.text(-0.55,tyB(np.mean([leafyB[n] for n in ["Monogenea","Cestoda"]+tn])),
+    ax.text(-1.55,tyB(np.mean([leafyB[n] for n in ["Monogenea","Cestoda"]+tn])),
             "Neodermata (parasitic)",rotation=90,ha="center",va="center",fontsize=8,color=ORANGE)
     _tby=[tyB(leafyB[n]) for n in tn]; _xbr=col_x0+4*dx+0.95
     ax.plot([_xbr,_xbr],[min(_tby),max(_tby)],color=ORANGE,lw=1.3)
     ax.plot([_xbr-0.09,_xbr],[min(_tby),min(_tby)],color=ORANGE,lw=1.3)
     ax.plot([_xbr-0.09,_xbr],[max(_tby),max(_tby)],color=ORANGE,lw=1.3)
     ax.text(_xbr+0.22,np.mean(_tby),"Trematoda (class) \u2014 13 families",rotation=90,ha="center",va="center",fontsize=7.8,color=ORANGE)
-    rooty=tyB(leafy_mean(leafyB))
-    xmark(ax, txB(-0.32), rooty, ms=16)
-    ax.text(txB(-0.32), rooty+1.2,"HIF\u03b1 lost\n(phylum-wide,\n109 spp)",ha="center",va="bottom",fontsize=7.0,color=RED,bbox=BB,zorder=10)
-    dy=np.mean([leafyB[n] for n in ["Schistosomatidae","Aporocotylidae","Clinostomidae","Diplostomidae"]])
-    xmark(ax, txB(2.0), tyB(dy))
-    ax.text(txB(2.0)+0.15, tyB(dy), "  loss 1 \u2014 Diplostomida stem (20 spp)", ha="left", va="center", fontsize=6.8, color=RED, bbox=BB, zorder=10)
-    xmark(ax, txB(XTB-0.5), tyB(leafyB["Microphallidae"]),ms=11)
-    ax.text(txB(XTB-0.5), tyB(leafyB["Microphallidae"])+0.75,"loss 2",ha="center",fontsize=6.8,color=RED,bbox=BB,zorder=10)
-    xmark(ax, txB(XTB-0.5), tyB(leafyB["Gorgoderidae"]),ms=11)
-    ax.text(txB(XTB-0.5), tyB(leafyB["Gorgoderidae"])+0.75,"loss 3",ha="center",fontsize=6.8,color=RED,bbox=BB,zorder=10)
-    ax.set_title("A   Within Platyhelminthes: HIF\u03b1 lost phylum-wide; EGLN and VHL retained only in Trematoda, then lost independently",
+    rooty=tyB(ROOT_Y["y"])
+    xmark(ax, txB(-0.25), rooty, ms=15)
+    ax.text(txB(-0.25)-0.22, rooty, "HIF\u03b1 lost\n(phylum-wide,\n109 spp)", ha="right", va="center",
+            fontsize=7.0, color=RED, bbox=BB, zorder=10)
+    # Loss events under Dollo parsimony (genes ancestral to Bilateria; no regain)
+    LOSSES=[("Macrostomorpha","EGLN + VHL"),("Polycladida","EGLN + VHL"),("Proseriata/other","EGLN + VHL"),
+            ("Tricladida","EGLN + VHL"),("MonoCest","EGLN + VHL"),
+            ("Diplostomida","EGLN"),("Schistosomatidae","VHL"),("Clinostomidae","VHL"),
+            ("Microphallidae","EGLN + VHL"),("Gorgoderidae","EGLN")]
+    for nm,lab in LOSSES:
+        px,x,y=NODES[nm]
+        mx=(x-0.55) if nm in leafyB else (px+x)/2
+        xmark(ax, txB(mx), tyB(y), ms=10)
+        ax.text(txB(mx), tyB(y)+0.36, lab, ha="center", va="bottom", fontsize=6.4, color=RED, bbox=BB, zorder=10)
+    ax.set_title("A   Within Platyhelminthes: HIF\u03b1 lost phylum-wide; EGLN and VHL retained only in Trematoda and lost independently of each other",
                  loc="left",fontsize=11.5,fontweight="bold")
-    ax.set_xlim(-0.75,col_x0+4*dx+2.1); ax.set_ylim(-1.0,tyB(nB-1)+1.7)
+    ax.set_xlim(-1.8,col_x0+4*dx+2.1); ax.set_ylim(-1.0,tyB(nB-1)+1.7)
 
 def draw_across(ax, subA):
     ax.axis("off"); nL=len(stateA)
@@ -244,14 +252,16 @@ def main():
     draw_across(fig.add_subplot(gs[1]), subA)
     leg=[Line2D([0],[0],marker="o",color="none",markerfacecolor=TEAL,markersize=11,label="present / ortholog"),
          Line2D([0],[0],marker="o",color="none",markerfacecolor="white",markeredgecolor=OPEN_EC,markersize=11,label="absent (gene-model confirmed)"),
-         Line2D([0],[0],marker="o",color="none",markerfacecolor=GRAY,markeredgecolor=OPEN_EC,markersize=11,label="absent \u2014 weak assembly / unverified"),
          Line2D([0],[0],marker=MarkerStyle("o",fillstyle="left"),color="none",markerfacecolor=TEAL,markeredgecolor=OPEN_EC,markersize=11,label="mosaic (lineage-dependent)"),
          Line2D([0],[0],marker="s",color="none",markerfacecolor="none",markeredgecolor=NA_EC,markersize=9,label="not assessed (n.a.)"),
-         Line2D([0],[0],marker="X",color="none",markerfacecolor=RED,markeredgecolor="white",markersize=12,label="inferred loss event")]
+         Line2D([0],[0],marker="X",color="none",markerfacecolor=RED,markeredgecolor="white",markersize=12,label="inferred loss event (gene named)"),
+         Line2D([0],[0],marker="s",color="none",markerfacecolor=ORANGE,markeredgecolor="none",markersize=9,label="orange family: VHL retained without EGLN")]
     fig.legend(handles=leg,loc="lower center",ncol=6,frameon=False,fontsize=8.3,bbox_to_anchor=(0.5,0.012))
-    fig.text(0.5,0.042,"Trematoda is shown at family level; other platyhelminth lineages at class / order level.  "
-             "Panel B: one representative species per lineage; crustacean HIF-module states from Graham & Barreto (2020), "
-             "ADO not assessed there (n.a.).",ha="center",fontsize=7.8,color="#666",fontstyle="italic")
+    fig.text(0.5,0.048,"Panel A: Trematoda shown at family level; other platyhelminth lineages at class / order level. Loss events placed by Dollo parsimony (no regain); "
+             "\u03c8, EGLN survives only as a decayed fragment. Two unplaced trematode assemblies (Trematoda spp. TTU-O2C/O2S) omitted.",
+             ha="center",fontsize=7.6,color="#666",fontstyle="italic")
+    fig.text(0.5,0.036,"Panel B: one representative species per lineage; crustacean HIF-module states from Graham & Barreto (2020), "
+             "ADO not assessed there (n.a.).",ha="center",fontsize=7.6,color="#666",fontstyle="italic")
     fig.suptitle("Summary figure.  Independent collapse of the HIF oxygen-sensing pathway in flatworms",
                  x=0.02,ha="left",fontsize=14,fontweight="bold",y=0.985)
     for ext in ("png","svg"):

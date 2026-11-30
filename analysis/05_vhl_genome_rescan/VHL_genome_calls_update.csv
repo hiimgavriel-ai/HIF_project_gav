@@ -1,0 +1,9 @@
+species,VHL,contig,best_query,best_E,best_pid
+Cardicola forsteri,"present (genome tBLASTn; tree-placed in trematode clade, UFBoot 100)",JAKXYG010000612.1,Paragonimus_westermani_A0A5J4NE33,4.97e-13,44.706
+Diplostomum huronense,"present (genome tBLASTn; tree-placed in trematode clade, UFBoot 100)",JBEUCF010001754.1,Opisthorchis_viverrini_A0A1S8WVQ0,1.22e-20,53.012
+Diplostomum indistinctum,"present (genome tBLASTn; tree-placed in trematode clade, UFBoot 100)",JBEUCG010074424.1,Opisthorchis_viverrini_A0A1S8WVQ0,7.56e-21,53.012
+Pleurogonius malaclemys,"present (genome tBLASTn; tree-placed in trematode clade, UFBoot 100)",JBXGTI010066336.1,Clonorchis_sinensis_G7YT08,2.75e-26,60.44
+Echinostoma caproni,"present (genome tBLASTn; tree-placed in trematode clade, UFBoot 100)",UZAN01064457.1,Fasciola_hepatica_A0A4E0R522,3.7699999999999995e-30,78.313
+Phyllodistomum umblae,"present (genome; tree-placed, UFBoot 100)",,,1.68e-14,40.8
+Trematoda sp. TTU-O2C,"not detected (fragmented assembly, contig N50 ~8 kb)",,,,
+Trematoda sp. TTU-O2S,"not detected (fragmented assembly, contig N50 ~8 kb)",,,,

@@ -1,0 +1,35 @@
+# CHANGELOG - reviewer round 3 / manuscript drafting (30 Nov 2026)
+
+## New analyses
+- **Cross-phylum microsynteny** (`figures/supp_crossphyla_synteny/`, Fig. S2). *Opisthorchis* (Trematoda),
+  *Lottia* (Mollusca), *Helobdella* (Annelida). Focal EGLN is 1:1 across all three, but 0 flanking genes are
+  syntenic, even mollusc vs annelid -> microsynteny is **uninformative** at this depth (neither for nor against HGT).
+- **VHL genome rescan** (`analysis/05_vhl_genome_rescan/`). Genome-only trematodes had never been scanned for VHL.
+  Six VHLs recovered (*Cardicola*, 2x *Diplostomum*, *Phyllodistomum*, *Pleurogonius*, *Echinostoma*), all placed in
+  the trematode VHL clade (99.9/100). **VHL: 12 -> 18/109.** *Echinostoma* checked for *Fasciola* contamination
+  (74-80 % nt identity -> genuine).
+
+## Corrected findings
+- VHL is not confined to Plagiorchiida: it extends into Diplostomida (Aporocotylidae, Diplostomidae) and Gorgoderidae.
+- EGLN (14/109, Plagiorchiida only) is a subset of VHL (18/109) -> **EGLN and VHL were lost independently**.
+- *Echinostoma* is EGLN+/VHL+ (the old "EGLN+/VHL-" exception was a proteome-annotation gap).
+- "EGLN intronless" softened to "coding sequence almost entirely in one ~1.27-kb exon" (*Opisthorchis* model has
+  a small 3' exon).
+- Microsynteny removed as evidence for vertical inheritance (now: AU tests + relative-divergence test).
+
+## Figures changed
+- **Fig. 2** (`figures/figure2_vhl_egln/`): VHL strip 18/109; VHL tree rebuilt with 165 proteins
+  (`VHL_165.treefile`, `VHL_taxon_panel_165.csv`, `VHL_165.trim.aln`; `figure2_compose.py` updated).
+  `Figure2_VHL_EGLN.png` and `Figure2_joined.png` regenerated. Panel c wording still to soften.
+- **Summary figure, panel A** (`figures/summary_figure/`): gene-labelled Dollo loss markers (8 EGLN, 8 VHL losses:
+  5 outside Trematoda for both; within Trematoda EGLN = Diplostomida stem, Microphallidae, Gorgoderidae;
+  VHL = Schistosomatidae, Clinostomidae, Microphallidae); VHL dots fixed; HIFa root marker fixed; legend/caption updated.
+
+## Manuscript drafts (`manuscript/`)
+- `Introduction_draft.md` (+ `refs_mbe.json`, Crossref-verified DOIs). Still says microsynteny supports vertical
+  inheritance -> needs the same edit as Results.
+- `Results_draft.md`: Result 1 (Fig. 1) and Result 2 (Fig. 2, corrected).
+
+## Still pending
+- Fig. 2c wording; summary mosaic + Q8 reconstruction (update to VHL 18 if kept); VHL pocket analysis (add 5 VHLs if cited);
+  abstract/intro text edits; add Kim et al. 2019 (Parasitology 146:176-186) to refs; optional CsHIF-1a placement.

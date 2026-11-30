@@ -4,7 +4,7 @@ kept expanded and highlighted orange; same-lineage clades collapsed to triangles
 paralog branches truncated with // marks. Presence reconstructed from the gene's tree panel
 (ortholog recovered) OR proteome_calls==INTACT.
 Inputs: taxon_table_full.csv, proteome_calls.csv,
-        Q26_VHL_159.treefile + Q26_VHL_taxon_panel_159.csv,
+        VHL_165.treefile + VHL_taxon_panel_165.csv (159 UniProt + 6 genome-derived trematode VHLs),
         Q24_EGLN_176.treefile + Q24_taxon_panel_176.csv
 (swap the EGLN treefile+panel here to use the 210-taxon expanded-outgroup version)."""
 import dendropy, matplotlib as mpl, matplotlib.pyplot as plt, numpy as np, pandas as pd, re
@@ -100,11 +100,11 @@ def render_collapsed(treefile,panel_csv,gene,nprot,outfile,root="midpoint",xcap=
 
 if __name__=="__main__":
     tt=pd.read_csv("taxon_table_full.csv"); pc=pd.read_csv("proteome_calls.csv"); sp109=set(tt.species)
-    vp=pd.read_csv("Q26_VHL_taxon_panel_159.csv"); ep=pd.read_csv("Q24_taxon_panel_176.csv")
+    vp=pd.read_csv("VHL_taxon_panel_165.csv"); ep=pd.read_csv("Q24_taxon_panel_176.csv")
     tt["o"]=tt.clade.map({c:i for i,c in enumerate(CLADES)}); tt=tt.sort_values(["o","species"]).reset_index(drop=True)
     strip(tt, present_set("VHL",vp,pc,sp109), "VHL","vhl_strip.png")
     strip(tt, present_set("EGLN",ep,pc,sp109),"EGLN","egln_strip.png")
-    render_collapsed("Q26_VHL_159.treefile","Q26_VHL_taxon_panel_159.csv","VHL",159,"vhl_tree.png","midpoint",None)
+    render_collapsed("VHL_165.treefile","VHL_taxon_panel_165.csv","VHL",165,"vhl_tree.png","midpoint",None)
     render_collapsed("Q24_EGLN_176.treefile","Q24_taxon_panel_176.csv","EGLN",176,"egln_tree.png","paralog",7.0)
     imgs=[Image.open(f) for f in ["vhl_strip.png","vhl_tree.png","egln_strip.png","egln_tree.png"]]
     fig=plt.figure(figsize=(13,14.3))

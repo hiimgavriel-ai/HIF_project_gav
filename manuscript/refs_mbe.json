@@ -1,0 +1,184 @@
+[
+ {
+  "key": "WangSemenza1995",
+  "cite": "Wang et al. 1995",
+  "first": "Wang",
+  "yr": 1995,
+  "s": "Wang GL, Jiang BH, Rue EA, Semenza GL. 1995. Hypoxia-inducible factor 1 is a basic-helix-loop-helix-PAS heterodimer regulated by cellular O2 tension.. Proc Natl Acad Sci USA. 92:5510-5514. doi:10.1073/pnas.92.12.5510"
+ },
+ {
+  "key": "Maxwell1999",
+  "cite": "Maxwell et al. 1999",
+  "first": "Maxwell",
+  "yr": 1999,
+  "s": "Maxwell PH, Wiesener MS, Chang GW, Clifford SC, Vaux EC, Cockman ME, Wykoff CC, Pugh CW, Maher ER, Ratcliffe PJ. 1999. The tumour suppressor protein VHL targets hypoxia-inducible factors for oxygen-dependent proteolysis. Nature. 399:271-275. doi:10.1038/20459"
+ },
+ {
+  "key": "Epstein2001",
+  "cite": "Epstein et al. 2001",
+  "first": "Epstein",
+  "yr": 2001,
+  "s": "Epstein ACR, Gleadle JM, McNeill LA, Hewitson KS, O'Rourke J, Mole DR, Mukherji M, Metzen E, Wilson MI, Dhanda A, et al. 2001. C. elegans EGL-9 and Mammalian Homologs Define a Family of Dioxygenases that Regulate HIF by Prolyl Hydroxylation. Cell. 107:43-54. doi:10.1016/s0092-8674(01)00507-4"
+ },
+ {
+  "key": "Ivan2001",
+  "cite": "Ivan et al. 2001",
+  "first": "Ivan",
+  "yr": 2001,
+  "s": "Ivan M, Kondo K, Yang H, Kim W, Valiando J, Ohh M, Salic A, Asara JM, Lane WS, Kaelin Jr. WG. 2001. HIF\u03b1 Targeted for VHL-Mediated Destruction by Proline Hydroxylation: Implications for O\n                    <sub>2</sub>\n                    Sensing. Science. 292:464-468. doi:10.1126/science.1059817"
+ },
+ {
+  "key": "Jaakkola2001",
+  "cite": "Jaakkola et al. 2001",
+  "first": "Jaakkola",
+  "yr": 2001,
+  "s": "Jaakkola P, Mole DR, Tian YM, Wilson MI, Gielbert J, Gaskell SJ, Kriegsheim Av, Hebestreit HF, Mukherji M, Schofield CJ, et al. 2001. Targeting of HIF-\u03b1 to the von Hippel-Lindau Ubiquitylation Complex by O\n                    <sub>2</sub>\n                    -Regulated Prolyl Hydroxylation. Science. 292:468-472. doi:10.1126/science.1059796"
+ },
+ {
+  "key": "KaelinRatcliffe2008",
+  "cite": "Kaelin and Ratcliffe 2008",
+  "first": "Kaelin",
+  "yr": 2008,
+  "s": "Kaelin WG, Ratcliffe PJ. 2008. Oxygen Sensing by Metazoans: The Central Role of the HIF Hydroxylase Pathway. Mol Cell. 30:393-402. doi:10.1016/j.molcel.2008.04.009"
+ },
+ {
+  "key": "Loenarz2011",
+  "cite": "Loenarz et al. 2011",
+  "first": "Loenarz",
+  "yr": 2011,
+  "s": "Loenarz C, Coleman ML, Boleininger A, Schierwater B, Holland PWH, Ratcliffe PJ, Schofield CJ. 2011. The hypoxia-inducible transcription factor pathway regulates oxygen sensing in the simplest animal, Trichoplax adhaerens. The EMBO Reports. 12:63-70. doi:10.1038/embor.2010.170"
+ },
+ {
+  "key": "Hashimoto2016",
+  "cite": "Hashimoto et al. 2016",
+  "first": "Hashimoto",
+  "yr": 2016,
+  "s": "Hashimoto T, Horikawa DD, Saito Y, Kuwahara H, Kozuka-Hata H, Shin-I T, Minakuchi Y, Ohishi K, Motoyama A, Aizu T, et al. 2016. Extremotolerant tardigrade genome and improved radiotolerance of human cultured cells by tardigrade-unique protein. Nature. 7:12808. doi:10.1038/ncomms12808"
+ },
+ {
+  "key": "Laumer2015",
+  "cite": "Laumer et al. 2015",
+  "first": "Laumer",
+  "yr": 2015,
+  "s": "Laumer CE, Hejnol A, Giribet G. 2015. Nuclear genomic signals of the \u2018microturbellarian\u2019 roots of platyhelminth evolutionary innovation. eLife. 4:e05503. doi:10.7554/elife.05503"
+ },
+ {
+  "key": "Egger2015",
+  "cite": "Egger et al. 2015",
+  "first": "Egger",
+  "yr": 2015,
+  "s": "Egger B, Lapraz F, Tomiczek B, M\u00fcller S, Dessimoz C, Girstmair J, \u0160kunca N, Rawlinson KA, Cameron CB, Beli E, et al. 2015. A Transcriptomic-Phylogenomic Analysis of the Evolutionary Relationships of Flatworms. Curr Biol. 25:1347-1353. doi:10.1016/j.cub.2015.03.034"
+ },
+ {
+  "key": "IHGC2019",
+  "cite": "International Helminth Genomes Consortium 2019",
+  "first": "International Helminth Genomes Consortium",
+  "yr": 2019,
+  "s": "International Helminth Genomes Consortium. 2019. Comparative genomics of the major parasitic worms. Nature. 51:163-174. doi:10.1038/s41588-018-0262-1"
+ },
+ {
+  "key": "Tsai2013",
+  "cite": "The Taenia solium Genome Consortium et al. 2013",
+  "first": "The Taenia solium Genome Consortium",
+  "yr": 2013,
+  "s": "The Taenia solium Genome Consortium. 2013. The genomes of four tapeworm species reveal adaptations to parasitism. Nature. 496:57-63. doi:10.1038/nature12031"
+ },
+ {
+  "key": "Muller2012",
+  "cite": "M\u00fcller et al. 2012",
+  "first": "M\u00fcller",
+  "yr": 2012,
+  "s": "M\u00fcller M, Mentel M, van Hellemond JJ, Henze K, Woehle C, Gould SB, Yu RY, van der Giezen M, Tielens AGM, Martin WF. 2012. Biochemistry and Evolution of Anaerobic Energy Metabolism in Eukaryotes. Microbiol Mol Biol Rev. 76:444-495. doi:10.1128/mmbr.05024-11"
+ },
+ {
+  "key": "Masson2019",
+  "cite": "Masson et al. 2019",
+  "first": "Masson",
+  "yr": 2019,
+  "s": "Masson N, Keeley TP, Giuntoli B, White MD, Puerta ML, Perata P, Hopkinson RJ, Flashman E, Licausi F, Ratcliffe PJ. 2019. Conserved N-terminal cysteine dioxygenases transduce responses to hypoxia in animals and plants. Science. 365:65-69. doi:10.1126/science.aaw0112"
+ },
+ {
+  "key": "Myxozoa2023",
+  "cite": "Graham and Barreto 2023",
+  "first": "Graham",
+  "yr": 2023,
+  "s": "Graham AM, Barreto FS. 2023. Myxozoans (Cnidaria) do not Retain Key Oxygen-Sensing and Homeostasis Toolkit Genes. Genome Biol Evol. 15:evad003. doi:10.1093/gbe/evad003"
+ },
+ {
+  "key": "Simionato2007",
+  "cite": "Simionato et al. 2007",
+  "first": "Simionato",
+  "yr": 2007,
+  "s": "Simionato E, Ledent V, Richards G, Thomas-Chollier M, Kerner P, Coornaert D, Degnan BM, Vervoort M. 2007. Origin and diversification of the basic helix-loop-helix gene family in metazoans: insights from comparative genomics. BMC Evol Biol. 7:33. doi:10.1186/1471-2148-7-33"
+ },
+ {
+  "key": "Bersten2013",
+  "cite": "Bersten et al. 2013",
+  "first": "Bersten",
+  "yr": 2013,
+  "s": "Bersten DC, Sullivan AE, Peet DJ, Whitelaw ML. 2013. bHLH\u2013PAS proteins in cancer. Nature. 13:827-841. doi:10.1038/nrc3621"
+ },
+ {
+  "key": "Wang2011Cs",
+  "cite": "Wang et al. 2011",
+  "first": "Wang",
+  "yr": 2011,
+  "s": "Wang X, Chen W, Huang Y, Sun J, Men J, Liu H, Luo F, Guo L, Lv X, Deng C, et al. 2011. The draft genome of the carcinogenic human liver fluke Clonorchis sinensis. Genome Biol. 12:R107. doi:10.1186/gb-2011-12-10-r107"
+ },
+ {
+  "key": "Berriman2009",
+  "cite": "Berriman et al. 2009",
+  "first": "Berriman",
+  "yr": 2009,
+  "s": "Berriman M, Haas BJ, LoVerde PT, Wilson RA, Dillon GP, Cerqueira GC, Mashiyama ST, Al-Lazikani B, Andrade LF, Ashton PD, et al. 2009. The genome of the blood fluke Schistosoma mansoni. Nature. 460:352-358. doi:10.1038/nature08160"
+ },
+ {
+  "key": "Hammarlund2020",
+  "cite": "Hammarlund et al. 2020",
+  "first": "Hammarlund",
+  "yr": 2020,
+  "s": "Hammarlund EU, Flashman E, Mohlin S, Licausi F. 2020. Oxygen-sensing mechanisms across eukaryotic kingdoms and their roles in complex multicellularity. Science. 370:eaba3512. doi:10.1126/science.aba3512"
+ },
+ {
+  "key": "Tielens1994",
+  "cite": "Tielens 1994",
+  "first": "Tielens",
+  "yr": 1994,
+  "s": "Tielens AGM. 1994. Energy generation in parasitic helminths. Parasitol Today. 10:346-352. doi:10.1016/0169-4758(94)90245-3"
+ },
+ {
+  "key": "Frontiers2022",
+  "cite": "Song et al. 2022",
+  "first": "Song",
+  "yr": 2022,
+  "s": "Song B, Modjewski LD, Kapust N, Mizrahi I, Martin WF. 2022. The origin and distribution of the main oxygen sensing mechanism across metazoans. Front Physiol. 13:977391. doi:10.3389/fphys.2022.977391"
+ },
+ {
+  "key": "Graham2019",
+  "cite": "Graham and Barreto 2019",
+  "first": "Graham",
+  "yr": 2019,
+  "s": "Graham AM, Barreto FS. 2019. Loss of the HIF pathway in a widely distributed intertidal crustacean, the copepod\n                    <i>Tigriopus californicus</i>. Proc Natl Acad Sci USA. 116:12913-12918. doi:10.1073/pnas.1819874116"
+ },
+ {
+  "key": "Rytkonen2011",
+  "cite": "Rytk\u00f6nen et al. 2011",
+  "first": "Rytk\u00f6nen",
+  "yr": 2011,
+  "s": "Rytk\u00f6nen KT, Williams TA, Renshaw GM, Primmer CR, Nikinmaa M. 2011. Molecular Evolution of the Metazoan PHD\u2013HIF Oxygen-Sensing System. Mol Biol Evol. 28:1913-1926. doi:10.1093/molbev/msr012"
+ },
+ {
+  "key": "Mills2018",
+  "cite": "Mills et al. 2018",
+  "first": "Mills",
+  "yr": 2018,
+  "s": "Mills DB, Francis WR, Vargas S, Larsen M, Elemans CP, Canfield DE, W\u00f6rheide G. 2018. The last common ancestor of animals lacked the HIF pathway and respired in low-oxygen environments. eLife. 7:e31176. doi:10.7554/elife.31176"
+ },
+ {
+  "key": "Graham2020",
+  "cite": "Graham and Barreto 2020",
+  "first": "Graham",
+  "yr": 2020,
+  "s": "Graham AM, Barreto FS. 2020. Independent Losses of the Hypoxia-Inducible Factor (HIF) Pathway within Crustacea. Mol Biol Evol. 37:1342-1349. doi:10.1093/molbev/msaa008"
+ }
+]
