@@ -1,0 +1,52 @@
+XP_009011168.1	RecName: Full=MICAL-like protein 2; AltName: Full=Junctional Rab13-binding protein; AltName: Full=Molecule interacting with CasL-like 2; Short=MICAL-L2 [Homo sapiens]	71.429	117
+XP_009011169.1	RecName: Full=Steryl-sulfatase; AltName: Full=Arylsulfatase C; Short=ASC; AltName: Full=Steroid sulfatase; AltName: Full=Steryl-sulfate sulfohydrolase; Flags: Precursor [Rattus norvegicus]	42.048	358
+XP_009011171.1	RecName: Full=Mitochondrial import inner membrane translocase subunit Tim10 B; AltName: Full=Mitochondrial import inner membrane translocase subunit Tim9 B; AltName: Full=TIMM10B; Short=Tim10b [Danio rerio]	40.845	63.2
+XP_009011172.1	RecName: Full=Mitochondrial import inner membrane translocase subunit Tim8 A [Takifugu rubripes]	71.429	106
+XP_009011173.1	RecName: Full=Egl nine homolog 1; AltName: Full=Hypoxia-inducible factor prolyl hydroxylase 2; Short=HIF-PH2; Short=HIF-prolyl hydroxylase 2; Short=HPH-2; AltName: Full=Prolyl hydroxylase domain-containing protein 2; Short=PHD2 [Rattus norvegicus]	47.826	218
+XP_009011174.1	RecName: Full=EH domain-containing protein 1 [Bos taurus]	68.411	758
+XP_009011175.1	RecName: Full=Protein dachsous; AltName: Full=Adherin; Flags: Precursor [Drosophila melanogaster]	38.525	82.8
+XP_009011176.1	RecName: Full=Protocadherin Fat 2; AltName: Full=Multiple epidermal growth factor-like domains protein 1; Short=Multiple EGF-like domains protein 1; Flags: Precursor [Rattus norvegicus]	24.458	69.3
+XP_009011177.1	RecName: Full=Protein dachsous; AltName: Full=Adherin; Flags: Precursor [Drosophila melanogaster]	27.820	119
+XP_009030855.1	RecName: Full=Cholecystokinin receptor; AltName: Full=CCK-XLR [Xenopus laevis]	33.858	87.0
+XP_009030882.1	RecName: Full=Potassium/sodium hyperpolarization-activated cyclic nucleotide-gated channel 2 [Rattus norvegicus]	48.828	494
+XP_009030885.1	RecName: Full=Putative malate dehydrogenase 1B [Branchiostoma floridae]	33.542	173
+XP_009030886.1	RecName: Full=Putative malate dehydrogenase 1B [Branchiostoma floridae]	25.000	51.6
+XP_009030887.1	RecName: Full=von Hippel-Lindau disease tumor suppressor; AltName: Full=pVHL [Mus musculus]	31.410	72.0
+XP_009030888.1	RecName: Full=Diphosphoinositol polyphosphate phosphohydrolase 1; Short=DIPP-1; AltName: Full=Diadenosine hexaphosphate hydrolase; Short=Ap6A hydrolase; AltName: Full=Endopolyphosphatase; AltName: Full=Nucleoside diphosphate-linked moiety X motif 3; Short=Nudix motif 3; AltName: Full=m7GpppN-mRNA hydrolase; AltName: Full=m7GpppX diphosphatase [Homo sapiens]	46.626	174
+XP_009030889.1	RecName: Full=V-type proton ATPase 21 kDa proteolipid subunit c''; Short=V-ATPase 21 kDa proteolipid subunit c''; AltName: Full=Vacuolar proton pump 21 kDa proteolipid subunit c'' [Bos taurus]	70.000	270
+XP_009030890.1	RecName: Full=Female germline-specific tumor suppressor gld-1; AltName: Full=Defective in germ line development protein 1 [Caenorhabditis elegans]	50.661	231
+XP_009030891.1	RecName: Full=Transcriptional adapter 2-beta [Pongo abelii]	34.426	187
+XP_009063676.1	RecName: Full=Vacuolar protein sorting-associated protein 54; AltName: Full=Tumor antigen SLP-8p homolog [Mus musculus]	47.953	869
+XP_009063677.1	RecName: Full=Virulence metalloprotease; AltName: Full=Vibriolysin; Flags: Precursor [Vibrio anguillarum]	33.471	290
+XP_009063678.1	RecName: Full=Potassium voltage-gated channel protein eag; AltName: Full=Ether-a-go-go protein [Drosophila melanogaster]	69.188	1044
+XP_009063681.1	RecName: Full=Egl nine homolog 1; AltName: Full=Hypoxia-inducible factor prolyl hydroxylase 2; Short=HIF-PH2; Short=HIF-prolyl hydroxylase 2; Short=HPH-2; AltName: Full=Prolyl hydroxylase domain-containing protein 2; Short=PHD2; AltName: Full=SM-20 [Mus musculus]	43.611	317
+XP_009063682.1	RecName: Full=Deubiquitinase DESI2; AltName: Full=Desumoylating isopeptidase 2; Short=DeSI-2; AltName: Full=PPPDE peptidase domain-containing protein 1; AltName: Full=Palmitoyl protein thioesterase DESI2; AltName: Full=Protein FAM152A; AltName: Full=S-depalmitoylase DESI2 [Xenopus laevis]	63.924	244
+XP_009063683.1	RecName: Full=KAT8 regulatory NSL complex subunit 1; AltName: Full=NSL complex protein NSL1; AltName: Full=Non-specific lethal 1 homolog [Mus musculus]	30.498	251
+XP_009063684.1	RecName: Full=PP2C-like domain-containing protein CG9801 [Drosophila melanogaster]	48.673	228
+XP_009063685.1	RecName: Full=Endoplasmic reticulum junction formation protein lunapark-B; AltName: Full=ER junction formation factor lunapark [Danio rerio]	40.374	267
+XP_009063686.1	RecName: Full=Zinc finger protein 804A [Mus musculus]	55.000	57.8
+XP_009066883.1	RecName: Full=Beta-hexosaminidase subunit beta; AltName: Full=Beta-N-acetylhexosaminidase subunit beta; Short=Hexosaminidase subunit B; AltName: Full=N-acetyl-beta-glucosaminidase subunit beta; Flags: Precursor [Rattus norvegicus]	46.979	486
+XP_009066884.1	RecName: Full=Aldo-keto reductase family 1 member C15; AltName: Full=RAKc [Rattus norvegicus]	48.113	310
+XP_009066885.1	RecName: Full=DDB1- and CUL4-associated factor 7; AltName: Full=WD repeat-containing protein 68; AltName: Full=WD repeat-containing protein An11 homolog [Homo sapiens]	87.608	644
+XP_009066886.1	RecName: Full=PAX-interacting protein 1; AltName: Full=PAX transactivation activation domain-interacting protein [Bos taurus]	40.782	164
+XP_009066887.1	RecName: Full=PAX-interacting protein 1; AltName: Full=PAX transactivation activation domain-interacting protein [Bos taurus]	39.370	271
+XP_009066888.1	RecName: Full=von Hippel-Lindau disease tumor suppressor; AltName: Full=pVHL [Rattus norvegicus]	34.437	81.6
+XP_009066889.1	RecName: Full=Lipopolysaccharide-induced tumor necrosis factor-alpha factor homolog; Short=LPS-induced TNF-alpha factor homolog; AltName: Full=Estrogen-enhanced transcript protein 1; Short=Eet-1 [Rattus norvegicus]	60.606	88.2
+XP_009066890.1	RecName: Full=Syntaxin-7 [Mus musculus]	38.662	156
+XP_009066891.1	RecName: Full=Testis-expressed protein 52 [Mus musculus]	35.233	108
+XP_009066893.1	RecName: Full=Elevenin; Flags: Precursor [Conus ebraeus]	68.000	45.4
+XP_009161995.1	RecName: Full=E3 ubiquitin-protein ligase RNF146-A; AltName: Full=RING finger protein 146-A; AltName: Full=RING-type E3 ubiquitin transferase RNF146-A [Bos taurus]	41.727	117
+XP_009161996.1	RecName: Full=Ankyrin repeat domain-containing protein 11 [Mus musculus]	50.847	55.5
+XP_009161998.1	RecName: Full=LINE-1 retrotransposable element ORF2 protein; Short=ORF2p; AltName: Full=Long interspersed element-1; Short=L1; AltName: Full=Retrovirus-related Pol polyprotein LINE-1; Includes: RecName: Full=Reverse transcriptase; Includes: RecName: Full=Endonuclease [Mus musculus]	28.000	105
+XP_009161999.1	RecName: Full=Collagen-like protein 2 [Acanthamoeba polyphaga mimivirus]	29.143	54.7
+XP_009162000.1	RecName: Full=Stromal interaction molecule homolog; Flags: Precursor [Drosophila melanogaster]	29.067	185
+XP_009162002.1	RecName: Full=Solute carrier family 41 member 2 [Macaca fascicularis]	24.800	99.0
+XP_009162127.1	RecName: Full=Adenylate kinase isoenzyme 6; Short=AK6; AltName: Full=Coilin-interacting nuclear ATPase protein; AltName: Full=Dual activity adenylate kinase/ATPase; Short=AK/ATPase [Bos taurus]	48.718	84.7
+XP_009170889.1	RecName: Full=PRKCA-binding protein; AltName: Full=Protein interacting with C kinase 1; AltName: Full=Protein kinase C-alpha-binding protein [Rattus norvegicus]	57.258	426
+XP_009170890.1	RecName: Full=ATP synthase subunit d, mitochondrial; Short=ATPase subunit d [Drosophila melanogaster]	37.342	92.8
+XP_009170892.1	RecName: Full=Helicase POLQ-like; AltName: Full=Mus308-like helicase; AltName: Full=POLQ-like helicase [Mus musculus]	43.240	675
+XP_009170894.1	RecName: Full=Hypoxia-inducible factor prolyl hydroxylase; Short=HIF-PH; AltName: Full=Egg-laying defective protein 9; AltName: Full=Hypoxia-inducible factor-proline dioxygenase [Caenorhabditis elegans]	31.228	113
+XP_009170895.1	RecName: Full=Tubulin beta chain; AltName: Full=Beta-tubulin [Paracentrotus lividus]	97.072	918
+XP_009170896.1	RecName: Full=Transportin-1; AltName: Full=Importin beta-2; AltName: Full=Karyopherin beta-2 [Bos taurus]	44.965	468
+XP_009170898.1	RecName: Full=Rho GTPase-activating protein 26; AltName: Full=Rho-type GTPase-activating protein 26 [Xenopus laevis]	34.443	359
+XP_009170904.1	RecName: Full=RNA-binding protein cabeza; AltName: Full=P19; AltName: Full=Sarcoma-associated RNA-binding fly homolog [Drosophila melanogaster]	54.839	53.5
