@@ -33,3 +33,13 @@
 ## Still pending
 - Fig. 2c wording; summary mosaic + Q8 reconstruction (update to VHL 18 if kept); VHL pocket analysis (add 5 VHLs if cited);
   abstract/intro text edits; add Kim et al. 2019 (Parasitology 146:176-186) to refs; optional CsHIF-1a placement.
+
+# Round 4 (1 Dec 2026)
+- **Fig. 3 combined** (`figures/figure3_combined/`): loss tree (a) + VHL/EGLN microsynteny (b, c), 180 mm, PDF/SVG/PNG + script.
+  Dollo losses within Trematoda: EGLN (Diplostomida stem, Microphallidae, Gorgoderidae), VHL (Schistosomatidae,
+  Clinostomidae, Microphallidae). Panel c recoloured; S. mansoni EGLN-window note added; no colons in panel text.
+- **Fig. S4 Phyllodistomum EGLN relic** (`figures/figure3_egln_relic/`): re-runnable `figure_egln_relic.py`;
+  44.6 % identity / 62 % similarity over 74 positions to D. dendriticum CAH8462522.1 (res. 239-309), 2 stops.
+- **analysis/06_smansoni_egln_search/**: no EGLN remnant in 250 kb downstream of Smp_019760 (best E = 2.1; NCBI chr Z OU426848.1).
+- **Fig. 2c** wording softened (single coding exon, ~1.27 kb).
+- **manuscript/Manuscript_draft.md**: compiled Results (1-3, 5, 6; Result 4 pending) + legends (Figs 1, 2, 3, 5, S4) + new refs.
