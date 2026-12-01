@@ -27,15 +27,15 @@ def draw(y,ex,color,h=0.34):
 draw(1.0,egln,EGLN_C); draw(0.0,vhl,VHL_C)
 ax.text(-0.35,1.0,"EGLN",ha="right",va="center",fontsize=12,fontweight="bold",color=EGLN_C)
 ax.text(-0.35,0.0,"VHL",ha="right",va="center",fontsize=12,fontweight="bold",color=VHL_C)
-ax.text(max(e for _,e in egln)/1000+0.15,1.0,"1 exon (intronless), 1.27 kb",va="center",fontsize=8.5,color="#333")
-ax.text(max(e for _,e in vhl)/1000+0.15,0.0,"3 exons, 9.6 kb (2 introns)",va="center",fontsize=8.5,color="#333")
+ax.text(max(e for _,e in egln)/1000+0.15,1.0,"single coding exon, ~1.27 kb",va="center",fontsize=8.5,color="#333")
+ax.text(max(e for _,e in vhl)/1000+0.15,0.0,"multi-exon, 9.6 kb",va="center",fontsize=8.5,color="#333")
 ax.plot([0,1],[-0.75,-0.75],color="k",lw=1.6); ax.text(0.5,-0.98,"1 kb",ha="center",fontsize=8)
 ax.set_xlim(-2.6,13.2); ax.set_ylim(-1.25,1.75); ax.axis("off")
-ax.set_title("Gene architecture in $\\it{Clonorchis}$ $\\it{sinensis}$: EGLN is intronless, VHL is multi-exon",
+ax.set_title("Gene architecture in $\\it{Clonorchis}$ $\\it{sinensis}$: EGLN is a single-exon gene, VHL is multi-exon",
              loc="left",fontsize=10.5,fontweight="normal",x=0.04)
 fig.text(0.012,0.965,"c",fontsize=15,fontweight="bold",va="top")
 fig.text(0.04,0.03,"miniprot projection of C. sinensis EGLN (UniProt H2KRL3) and VHL (G7YT08) onto GCA_003604175.2 "
-         "(identity 99.8%). Intronless EGLN is consistent with retrotransposition or intron loss, not HGT "
+         "(identity 99.8%). Single-exon EGLN is consistent with retrotransposition or intron loss of a vertically inherited gene "
          "(host transfer already rejected).",fontsize=6.3,color="#666")
 for ext in ("png","svg"): fig.savefig(os.path.join(HERE,f"FigS_exon_structure.{ext}"),dpi=220,bbox_inches="tight",facecolor="white")
 if __name__=="__main__": pass
