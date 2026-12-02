@@ -1,0 +1,1 @@
+Reads: 7 of 8 largest RAD-seq runs from PRJNA1282119 (SRR34182229 download failed); k-mer capture (31-mers, region 13800-14700) then BLASTN >=60 bp, >=90% identity. No WGS reads deposited for GCA_056506625.1 (BioSample SAMN49671712 has no SRA runs).

@@ -43,3 +43,11 @@
 - **analysis/06_smansoni_egln_search/**: no EGLN remnant in 250 kb downstream of Smp_019760 (best E = 2.1; NCBI chr Z OU426848.1).
 - **Fig. 2c** wording softened (single coding exon, ~1.27 kb).
 - **manuscript/Manuscript_draft.md**: compiled Results (1-3, 5, 6; Result 4 pending) + legends (Figs 1, 2, 3, 5, S4) + new refs.
+
+## Round 5 (2026-12-02)
+- Fig 2 rebuilt as one vector figure (`figure2_vector.py`): no embedded title; SH-aLRT/UFBoot on trematode nodes (VHL 99.9/100, EGLN 100/100); heatmap key; panel c now shows C. sinensis and O. viverrini. EGLN is 2 exons (1,266 + 117/119 bp; 40/42-bp GT-AG intron) in both species, not single-exon; VHL 3 exons (105 + 247 + 152 bp) in both (`exon_coords.csv`).
+- Fig 3a: Diplostomida topology from the Q3 163-gene tree + Olson et al. 2003; VHL now lost twice within Trematoda (Clinostomidae+Schistosomatidae branch; Microphallidae).
+- Fig 4 (Fasciola scRNA/spatial) rebuilt (`figure4.py`): a = UMAPs, b = enrichment, c = odds ratios; no title.
+- Supplementary S1-S6 finalised under `figures/supplementary/` (S1 in figure1_bhlhpas) as PDF/SVG/PNG, no embedded titles.
+- `analysis/07_round5_checks/`: AU tests (EGLN 7-tree, VHL 4-tree, no-nematode), PMSF LG+C20+F+G, root-to-tip, Syndermata screen (26 genomes), published "HIFa" placement, P. umblae relic RAD-read support, microsynteny RBH, VHL pocket re-run.
+- `data/Q1_absence_audit_trematoda.csv`, `data/Q8_ancestral_state_reconstruction.csv`: Cardicola/Diplostomum rows corrected.

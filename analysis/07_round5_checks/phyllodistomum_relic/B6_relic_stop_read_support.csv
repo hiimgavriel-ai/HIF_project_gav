@@ -1,0 +1,5 @@
+feature,contig_JBPKAA010007847.1,coding_codon,Dicrocoelium_EGLN_position,RAD_reads_spanning_+-10bp,reads_with_stop,independent_biosamples,read_identity_pct,splice_explanation
+stop 1,14401-14403,TAA,~260,3,3,2 (SAMN49621135; SAMN49621133),98.8-100,no - lies in a 6-nt (2-codon) insertion relative to query; far too short for an intron
+stop 2,14284-14286,TAA,~296,13,13,6,99.2-100,no - single-codon substitution in a gap-free alignment block
+stop 3 (new),14087-14089,TAG,368 (catalytic Arg position),0,na,0,na,no - gap-free block; no read coverage
+segment gap,14244-14165,na,310-342,na,na,na,na,no - 80 nt of genome for 99 nt of query coding sequence plus a frame change = deletion/frameshift (an intron would lengthen the gap)

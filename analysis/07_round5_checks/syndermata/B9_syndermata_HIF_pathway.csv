@@ -1,0 +1,27 @@
+clade,species,accession,ARNT_control,HIFa,EGLN,VHL
+Acanthocephala,Echinorhynchus truttae,GCA_055470365.1,present (1 loci),ambiguous PAS-A fragment,not detected,not detected
+Acanthocephala,Neoechinorhynchus agilis,GCA_051530055.1,present (1 loci),not detected,not detected,not detected
+Acanthocephala,Pomphorhynchus laevis,GCA_012934845.2,present (1 loci),not detected,not detected,not detected
+Bdelloidea,Adineta ricciae,GCA_905250025.1,present (6 loci),not detected,not detected,not detected
+Bdelloidea,Adineta steineri,GCA_905250065.1,present (3 loci),not detected,not detected,not detected
+Bdelloidea,Adineta vaga,GCA_021613535.1,present (3 loci),not detected,not detected,not detected
+Bdelloidea,Didymodactylos carnosus,GCA_905250885.1,present (5 loci),not detected,not detected,not detected
+Bdelloidea,Macrotrachela quadricornifera,GCA_022393295.1,present (6 loci),not detected,not detected,not detected
+Bdelloidea,Rotaria macrura,GCA_900239685.1,present (3 loci),not detected,not detected,not detected
+Bdelloidea,Rotaria magnacalcarata,GCA_965140935.1,present (3 loci),not detected,not detected,not detected
+Bdelloidea,Rotaria socialis,GCA_965120315.2,present (2 loci),not detected,not detected,not detected
+Bdelloidea,Rotaria sordida,GCA_905251635.1,present (4 loci),not detected,not detected,not detected
+Bdelloidea,Rotaria sp Silwood1,GCA_905250075.1,present (12 loci),not detected,not detected,not detected
+Bdelloidea,Rotaria sp Silwood2,GCA_905329745.1,present (4 loci),not detected,not detected,not detected
+Monogononta,Brachionus angularis,GCA_021432725.1,present (2 loci),not detected,not detected,not detected
+Monogononta,Brachionus asplanchnoidis,GCA_025491095.1,present (2 loci),not detected,not detected,not detected
+Monogononta,Brachionus calyciflorus,GCA_905250105.1,present (1 loci),not detected,not detected,not detected
+Monogononta,Brachionus koreanus,GCA_016987375.1,present (2 loci),not detected,not detected,not detected
+Monogononta,Brachionus manjavacas,GCA_019054805.1,present (2 loci),not detected,not EGLN (2OG oxygenase),not detected
+Monogononta,Brachionus paranguensis,GCA_016802215.1,present (1 loci),not detected,not EGLN (2OG oxygenase),not detected
+Monogononta,Brachionus plicatilis,GCA_003710015.1,present (3 loci),not detected,not detected,not detected
+Monogononta,Brachionus rotundiformis,GCA_016802295.1,present (1 loci),not detected,not detected,not detected
+Monogononta,Brachionus rubens,GCA_022207745.1,present (2 loci),not detected,not detected,not detected
+Monogononta,Brachionus sp Tiscar,GCA_006352455.1,present (2 loci),not detected,not detected,not detected
+Monogononta,Proales similis,GCA_019059635.1,present (2 loci),not detected,not detected,not detected
+Seisonidea,Seison nebaliae,GCA_023231475.1,present (1 loci),not detected,not detected,not detected

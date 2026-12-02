@@ -1,0 +1,473 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: p3_0.5.faa
+User tree file name: /Users/admin/.claude-science/orgs/96bd52b9-e607-4881-9fb2-dbeed27281aa/workspaces/83306087-d590-44c2-9c50-860291d079a4/q24/big/egln_176.treefile
+Type of analysis: tree reconstruction
+Random seed number: 1
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 176 sequences with 371 amino-acid sites
+Number of constant sites: 7 (= 1.88679% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 7 (= 1.88679% of all sites)
+Number of parsimony informative sites: 352
+Number of distinct site patterns: 371
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: Q.INSECT+R7
+
+State frequencies: (model)
+
+Model of rate heterogeneity: FreeRate with 7 categories
+Site proportion and rates:  (0.1496,0.0597) (0.1253,0.1927) (0.0790,0.3128) (0.1404,0.5961) (0.1670,1.0202) (0.1657,1.5180) (0.1730,2.5241)
+
+ Category  Relative_rate  Proportion
+  1         0.0597         0.1496
+  2         0.1927         0.1253
+  3         0.3128         0.0790
+  4         0.5961         0.1404
+  5         1.0202         0.1670
+  6         1.5180         0.1657
+  7         2.5241         0.1730
+
+USER TREE
+---------
+
+Log-likelihood of the tree: -64958.6892 (s.e. 1684.2030)
+Unconstrained log-likelihood (without tree): -2194.9110
+Number of free parameters (#branches + #model parameters): 361
+Akaike information criterion (AIC) score: 130639.3784
+Corrected Akaike information criterion (AICc) score: 159679.8229
+Bayesian information criterion (BIC) score: 132053.1274
+
+Total tree length (sum of branch lengths): 120.4926
+Sum of internal branch lengths: 40.6114 (33.7045% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0027) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+WARNING: 2 too long branches (>9.8000) should be treated with caution!
+NOTE: Tree is UNROOTED although outgroup taxon 'Opisthorchis_viverrini__A0A075ACC6' is drawn at root
+
++--Opisthorchis_viverrini__A0A075ACC6
+|
+|              +--Fasciolopsis_buskii__A0A8E0VKQ1
+|           +--| (91.1/99)
+|           |  |  +--Fasciola_hepatica__A0A4E0RDC5
+|           |  +--| (100/100)
+|           |     +--Fasciola_gigantica__A0A504Z6Y3
+|        +--| (100/100)
+|        |  +--Echinostoma_caproni__A0A182ZZR0
+|     +--| (93.5/93)
+|     |  |  +--Calicophoron_daubneyi__A0ACE1DBA9
+|     |  +--| (77.6/98)
+|     |     +--Pleurogonius_malaclemys__prev
+|  +--| (92.3/93)
+|  |  |        +--Paragonimus_heterotremus__A0A8J4TJL6
+|  |  |     +--| (79.7/99)
+|  |  |     |  |  +--Paragonimus_skrjabini_miyazakii__A0A8S9Z0K0
+|  |  |     |  +--| (48/100)
+|  |  |     |     +--Paragonimus_kellicotti__prev
+|  |  |  +--| (100/100)
+|  |  |  |  +--Paragonimus_westermani__A0A8T0D2F7
+|  |  +--| (83/98)
+|  |     +--Dicrocoelium_dendriticum__prev
++--| (61/97)
+|  |                                        +--Lymnaea_stagnalis__A0AAV2H2J1
+|  |                                     +--| (98.3/100)
+|  |                                     |  |     +--Elysia_chlorotica__A0A3S0ZL88
+|  |                                     |  |  +--| (65.8/100)
+|  |                                     |  |  |  +--Elysia_marginata__A0AAV4GVS1
+|  |                                     |  +--| (100/100)
+|  |                                     |     +--Plakobranchus_ocellatus__A0AAV4CM94
+|  |                                  +--| (86.6/90)
+|  |                                  |  |  +--Mya_arenaria__A0ABY7FC82
+|  |                                  |  +--| (82.7/91)
+|  |                                  |     +--Magallana_gigas__A0A8W8I341
+|  |                               +--| (89.5/99)
+|  |                               |  +--Paralvinella_palmiformis__A0AAD9JQ04
+|  |                            +--| (97.8/100)
+|  |                            |  |     +--Branchiostoma_belcheri__A0MM13
+|  |                            |  |  +--| (100/100)
+|  |                            |  |  |  |  +--Branchiostoma_lanceolatum__A0A8K0EUG7
+|  |                            |  |  |  +--| (84.9/100)
+|  |                            |  |  |     +--Branchiostoma_floridae__A0A9J7MIP7
+|  |                            |  +--| (92.6/99)
+|  |                            |     |  +--Acanthaster_planci__A0A8B7YXE7
+|  |                            |     +--| (99.5/100)
+|  |                            |        +--Patiria_miniata__A0A914ASD9
+|  |                         +--| (99.1/100)
+|  |                         |  |  +--Pocillopora_meandrina__A0AAU9X357
+|  |                         |  +--| (100/100)
+|  |                         |     +--Desmophyllum_pertusum__A0A9X0CRN7
+|  |                      +--| (51.8/84)
+|  |                      |  |            +--Phallusia_mammillata__A0A6F9DBK4
+|  |                      |  |         +--| (85.2/98)
+|  |                      |  |         |  +--Clavelina_lepadiformis__A0ABP0EWS1
+|  |                      |  |     +---| (100/100)
+|  |                      |  |     |   |  +--Ciona_intestinalis__F7A2P1
+|  |                      |  |     |   +--| (86.3/99)
+|  |                      |  |     |      +--Ciona_savignyi__H2YBV3
+|  |                      |  |  +--| (85/95)
+|  |                      |  |  |  |     +---Clytia_hemisphaerica__A0A7M5X609
+|  |                      |  |  |  |  +**| (0/10)
+|  |                      |  |  |  |  |  +---Hydra_vulgaris__T2M6T3
+|  |                      |  |  |  +--| (63.4/96)
+|  |                      |  |  |     +--------------------------------------OUTGROUP_P4HA1_Homo__P13674
+|  |                      |  +--| (92.6/94)
+|  |                      |     |           +--Porites_evermanni__A0ABN8QEX4
+|  |                      |     |        +--| (83.3/100)
+|  |                      |     |        |  +--Porites_lobata__A0ABN8R586
+|  |                      |     |     +--| (99.6/100)
+|  |                      |     |     |  +--Acropora_cervicornis__A0AAD9V599
+|  |                      |     |  +--| (98.5/100)
+|  |                      |     |  |  +--Nematostella_vectensis__A7T730
+|  |                      |     +--| (75.7/95)
+|  |                      |        +---Trichoplax_adhaerens__I6QVT6
+|  |                   +--| (79.9/82)
+|  |                   |  |                             +--Aplysia_californica__A0ABM0JCV4
+|  |                   |  |                          +--| (90.4/100)
+|  |                   |  |                          |  |  +--Candidula_unifasciata__A0A8S3ZG28
+|  |                   |  |                          |  +--| (94.1/100)
+|  |                   |  |                          |     |  +**Biomphalaria_glabrata__A0A9U8EB14
+|  |                   |  |                          |     +--| (100/100)
+|  |                   |  |                          |        +**Biomphalaria_pfeifferi__A0AAD8BHW0
+|  |                   |  |                       +--| (100/100)
+|  |                   |  |                       |  +--Elysia_crispata__A0AAE1CKH3
+|  |                   |  |                    +--| (42.6/63)
+|  |                   |  |                    |  |  +--Patella_caerulea__A0AAN8JRS0
+|  |                   |  |                    |  +--| (98.7/100)
+|  |                   |  |                    |     +--Lottia_gigantea__V3ZSC5
+|  |                   |  |                 +--| (97.1/99)
+|  |                   |  |                 |  |  +--Littorina_saxatilis__A0AAN9GE99
+|  |                   |  |                 |  +--| (100/100)
+|  |                   |  |                 |     |  +--Pomacea_canaliculata__A0A2T7NWL3
+|  |                   |  |                 |     +--| (87.5/99)
+|  |                   |  |                 |        +--Batillaria_attramentaria__A0ABD0L244
+|  |                   |  |              +--| (53.5/59)
+|  |                   |  |              |  |     +--Tegillarca_granosa__A0ABQ9EXV2
+|  |                   |  |              |  |  +--| (83.7/98)
+|  |                   |  |              |  |  |  +--Crassostrea_virginica__A0A8B8DWJ7
+|  |                   |  |              |  +--| (93.2/67)
+|  |                   |  |              |     +--Mytilus_edulis__A0A8S3RFA2
+|  |                   |  |           +--| (59.2/32)
+|  |                   |  |           |  |  +--Octopus_sinensis__A0A7E6F6V3
+|  |                   |  |           |  +--| (100/100)
+|  |                   |  |           |     +--Octopus_vulgaris__A0AA36FCW5
+|  |                   |  |        +--| (100/79)
+|  |                   |  |        |  |        +--Sinonovacula_constricta__A0AA96EP04
+|  |                   |  |        |  |     +--| (100/100)
+|  |                   |  |        |  |     |  |  +--Dreissena_polymorpha__A0A9D4QX34
+|  |                   |  |        |  |     |  +--| (14.8/66)
+|  |                   |  |        |  |     |     +--Mactra_antiquata__A0ACF7KTI5
+|  |                   |  |        |  |  +--| (91/95)
+|  |                   |  |        |  |  |  +--Sinanodonta_woodiana__A0ABD3WM76
+|  |                   |  |        |  +--| (87.7/88)
+|  |                   |  |        |     +--Solemya_velum__A0ACF8R2X7
+|  |                   |  |     +--| (85.3/87)
+|  |                   |  |     |  |        +--Ridgeia_piscesae__A0AAD9KME6
+|  |                   |  |     |  |     +--| (77.7/100)
+|  |                   |  |     |  |     |  |  +**Capitella_teleta__R7TXX2
+|  |                   |  |     |  |     |  +--| (100/100)
+|  |                   |  |     |  |     |     +--Capitella_teleta__prev
+|  |                   |  |     |  |  +--| (90.4/80)
+|  |                   |  |     |  |  |  +--Dimorphilus_gyrociliatus__A0A7I8VTP2
+|  |                   |  |     |  +--| (41.6/70)
+|  |                   |  |     |     |  +--Owenia_fusiformis__A0A8J1U4U2
+|  |                   |  |     |     +--| (100/100)
+|  |                   |  |     |        +**Owenia_fusiformis__prev
+|  |                   |  |  +--| (94.9/92)
+|  |                   |  |  |  |     +--Lingula_anatina__A0A1S3I943
+|  |                   |  |  |  |  +--| (100/100)
+|  |                   |  |  |  |  |  +**Lingula_anatina__prev
+|  |                   |  |  |  +--| (62.7/67)
+|  |                   |  |  |     |        +--Priapulus_caudatus__A0ABM1F5P9
+|  |                   |  |  |     |     +--| (63.5/72)
+|  |                   |  |  |     |     |  |  +--Holothuria_leucospilota__A0A9Q1CIM3
+|  |                   |  |  |     |     |  +--| (99.7/100)
+|  |                   |  |  |     |     |     +--Apostichopus_japonicus__A0A2G8LR55
+|  |                   |  |  |     |  +--| (58.2/56)
+|  |                   |  |  |     |  |  |                          +--Carlito_syrichta__A0A1U7TNP1
+|  |                   |  |  |     |  |  |                       +--| (91.2/90)
+|  |                   |  |  |     |  |  |                       |  |  +--Callithrix_jacchus__A0A8I3WN51
+|  |                   |  |  |     |  |  |                       |  +--| (87.8/100)
+|  |                   |  |  |     |  |  |                       |     +**Homo_sapiens__Q96KS0
+|  |                   |  |  |     |  |  |                    +--| (21.9/62)
+|  |                   |  |  |     |  |  |                    |  +--Moschus_moschiferus__A0A8C6CGI5
+|  |                   |  |  |     |  |  |                 +--| (100/100)
+|  |                   |  |  |     |  |  |                 |  |  +--Mus_musculus__Q80X29
+|  |                   |  |  |     |  |  |                 |  +--| (90.3/100)
+|  |                   |  |  |     |  |  |                 |     +--Peromyscus_maniculatus_bairdii__A0A6I9M489
+|  |                   |  |  |     |  |  |              +--| (85.3/98)
+|  |                   |  |  |     |  |  |              |  |     +--Megalobrama_amblycephala__A0A140EDB5
+|  |                   |  |  |     |  |  |              |  |  +--| (98/100)
+|  |                   |  |  |     |  |  |              |  |  |  +--Danio_rerio__A0ACD6B6Y6
+|  |                   |  |  |     |  |  |              |  +--| (100/100)
+|  |                   |  |  |     |  |  |              |     |  +--Cynoglossus_semilaevis__A0A3P8VEP8
+|  |                   |  |  |     |  |  |              |     +--| (99.1/100)
+|  |                   |  |  |     |  |  |              |        |  +--Pundamilia_nyererei__A0A3B4GPH5
+|  |                   |  |  |     |  |  |              |        +--| (76.8/100)
+|  |                   |  |  |     |  |  |              |           +--Nothobranchius_furzeri__A0A1A8V8U9
+|  |                   |  |  |     |  |  |           +--| (93.4/99)
+|  |                   |  |  |     |  |  |           |  |        +--Bufotes_viridis__A0ACM8KUL1
+|  |                   |  |  |     |  |  |           |  |     +--| (62.4/99)
+|  |                   |  |  |     |  |  |           |  |     |  +--Pyxicephalus_adspersus__A0AAV3A357
+|  |                   |  |  |     |  |  |           |  |  +--| (96.1/100)
+|  |                   |  |  |     |  |  |           |  |  |  +--Engystomops_pustulosus__A0AAV6ZIP9
+|  |                   |  |  |     |  |  |           |  +--| (98.6/100)
+|  |                   |  |  |     |  |  |           |     +--Xenopus_tropicalis__F6Y265
+|  |                   |  |  |     |  |  |        +--| (100/100)
+|  |                   |  |  |     |  |  |        |  +--Geotrypetes_seraphini__A0A6P8RYP8
+|  |                   |  |  |     |  |  |     +--| (62.2/41)
+|  |                   |  |  |     |  |  |     |  |                 +--Capra_hircus__A0A452ESS8
+|  |                   |  |  |     |  |  |     |  |              +--| (49.5/92)
+|  |                   |  |  |     |  |  |     |  |              |  +--Physeter_macrocephalus__A0A2Y9FNN4
+|  |                   |  |  |     |  |  |     |  |           +--| (87.8/92)
+|  |                   |  |  |     |  |  |     |  |           |  +**Balaenoptera_musculus__A0A8C0DE88
+|  |                   |  |  |     |  |  |     |  |        +--| (99.5/100)
+|  |                   |  |  |     |  |  |     |  |        |  +--Homo_sapiens__Q9GZT9
+|  |                   |  |  |     |  |  |     |  |     +--| (98.2/100)
+|  |                   |  |  |     |  |  |     |  |     |  |     +--Ptilonorhynchus_violaceus__A0A7K6BYP2
+|  |                   |  |  |     |  |  |     |  |     |  |  +--| (95.4/100)
+|  |                   |  |  |     |  |  |     |  |     |  |  |  |  +--Brachypodius_melanocephalos__A0A7K7MP34
+|  |                   |  |  |     |  |  |     |  |     |  |  |  +--| (77.4/100)
+|  |                   |  |  |     |  |  |     |  |     |  |  |     +--Rhadina_sibilatrix__A0A7L2MMR5
+|  |                   |  |  |     |  |  |     |  |     |  +--| (90.7/99)
+|  |                   |  |  |     |  |  |     |  |     |     |     +--Phrynocephalus_forsythii__A0A9Q1B6Z4
+|  |                   |  |  |     |  |  |     |  |     |     |  +--| (97.7/100)
+|  |                   |  |  |     |  |  |     |  |     |     |  |  |  +--Salvator_merianae__A0A8D0E9B5
+|  |                   |  |  |     |  |  |     |  |     |     |  |  +--| (96.1/87)
+|  |                   |  |  |     |  |  |     |  |     |     |  |     |     +--Pantherophis_guttatus__A0A6P9CMX2
+|  |                   |  |  |     |  |  |     |  |     |     |  |     |  +--| (81.7/95)
+|  |                   |  |  |     |  |  |     |  |     |     |  |     |  |  +--Podarcis_muralis__A0A670HMS5
+|  |                   |  |  |     |  |  |     |  |     |     |  |     +--| (54.2/84)
+|  |                   |  |  |     |  |  |     |  |     |     |  |        +--Eublepharis_macularius__A0AA97LCF6
+|  |                   |  |  |     |  |  |     |  |     |     +--| (79.4/99)
+|  |                   |  |  |     |  |  |     |  |     |        |     +--Lepidochelys_kempii__A0ACE2ZSV4
+|  |                   |  |  |     |  |  |     |  |     |        |  +--| (89.2/100)
+|  |                   |  |  |     |  |  |     |  |     |        |  |  +--Gopherus_evgoodei__A0A8C4YB77
+|  |                   |  |  |     |  |  |     |  |     |        +--| (98.2/100)
+|  |                   |  |  |     |  |  |     |  |     |           +--Pelusios_castaneus__A0A8C8S1L3
+|  |                   |  |  |     |  |  |     |  |  +--| (90.7/99)
+|  |                   |  |  |     |  |  |     |  |  |  |  +--Acanthochromis_polyacanthus__A0A3Q1EYL3
+|  |                   |  |  |     |  |  |     |  |  |  +--| (96.9/100)
+|  |                   |  |  |     |  |  |     |  |  |     |  +--Ictalurus_punctatus__A0A2D0RTE8
+|  |                   |  |  |     |  |  |     |  |  |     +--| (29/98)
+|  |                   |  |  |     |  |  |     |  |  |        +--Salmo_salar__A0A1S3PHK7
+|  |                   |  |  |     |  |  |     |  +--| (96.4/99)
+|  |                   |  |  |     |  |  |     |     |  +--Callorhinchus_milii__A0A4W3IJ89
+|  |                   |  |  |     |  |  |     |     +--| (98.7/100)
+|  |                   |  |  |     |  |  |     |        +--Hemiscyllium_ocellatum__G9BLU4
+|  |                   |  |  |     |  |  |  +--| (58.5/37)
+|  |                   |  |  |     |  |  |  |  |  +--Eptatretus_burgeri__A0A8C4QY59
+|  |                   |  |  |     |  |  |  |  +--| (49.1/48)
+|  |                   |  |  |     |  |  |  |     +----Petromyzon_marinus__A0AAJ7WNG4
+|  |                   |  |  |     |  |  +--| (94.9/99)
+|  |                   |  |  |     |  |     |              +**Pampusana_beccarii__A0A7L4G735
+|  |                   |  |  |     |  |     |           +--| (99.2/100)
+|  |                   |  |  |     |  |     |           |  |  +--Oenanthe_oenanthe__A0A7L1E8W7
+|  |                   |  |  |     |  |     |           |  +--| (46.7/100)
+|  |                   |  |  |     |  |     |           |     +**Loxia_curvirostra__A0A7K7IUD5
+|  |                   |  |  |     |  |     |        +--| (96/100)
+|  |                   |  |  |     |  |     |        |  +--Homo_sapiens__Q9H6Z9
+|  |                   |  |  |     |  |     |     +--| (79/99)
+|  |                   |  |  |     |  |     |     |  +--Aquarana_catesbeiana__A0A2G9SFX9
+|  |                   |  |  |     |  |     |  +--| (98.5/100)
+|  |                   |  |  |     |  |     |  |  +--Seriola_lalandi_dorsalis__A0A3B4W9A1
+|  |                   |  |  |     |  |     +--| (91.7/96)
+|  |                   |  |  |     |  |        |  +--Chiloscyllium_punctatum__A0A401S171
+|  |                   |  |  |     |  |        +--| (100/100)
+|  |                   |  |  |     |  |           +--Scyliorhinus_torazame__A0A401PY58
+|  |                   |  |  |     +--| (43.9/67)
+|  |                   |  |  |        +--Saccoglossus_kowalevskii__A0ABM0GJV6
+|  |                   |  +--| (95.7/84)
+|  |                   |     |                    +----Acanthosepion_pharaonis__A0A812CHW0
+|  |                   |     |                 +--| (45.2/96)
+|  |                   |     |                 |  +--Drosophila_willistoni__B4NI63
+|  |                   |     |              +--| (75.7/55)
+|  |                   |     |              |  +**Artemia_franciscana__A0AA88KTV4
+|  |                   |     |           +--| (92.7/61)
+|  |                   |     |           |  |        +--Bombyx_mandarina__A0A6J2JYU3
+|  |                   |     |           |  |     +--| (100/100)
+|  |                   |     |           |  |     |  +--Pieris_brassicae__A0A9P0TGX6
+|  |                   |     |           |  |  +--| (87.9/99)
+|  |                   |     |           |  |  |  |     +--Nicrophorus_vespilloides__A0ABM1M3R1
+|  |                   |     |           |  |  |  |  +--| (92.9/97)
+|  |                   |     |           |  |  |  |  |  +--Psylliodes_chrysocephalus__A0A9P0D155
+|  |                   |     |           |  |  |  +--| (78.9/93)
+|  |                   |     |           |  |  |     |              +--Rhynocoris_fuscipes__A0AAW1CS65
+|  |                   |     |           |  |  |     |           +--| (91.8/90)
+|  |                   |     |           |  |  |     |           |  +--Cotesia_congregata__A0A8J2MTM0
+|  |                   |     |           |  |  |     |        +--| (77.5/69)
+|  |                   |     |           |  |  |     |        |  |     +--Cardiocondyla_obscurior__A0AAW2FX57
+|  |                   |     |           |  |  |     |        |  |  +--| (99/100)
+|  |                   |     |           |  |  |     |        |  |  |  +--Trachymyrmex_cornetzi__A0A195E4X6
+|  |                   |     |           |  |  |     |        |  +--| (3.7/33)
+|  |                   |     |           |  |  |     |        |     +--Acyrthosiphon_pisum__A0A8R2D2Z1
+|  |                   |     |           |  |  |     |     +--| (80.6/69)
+|  |                   |     |           |  |  |     |     |  +--Eretmocerus_hayati__A0ACC2NTC3
+|  |                   |     |           |  |  |     |  +--| (97.9/98)
+|  |                   |     |           |  |  |     |  |  +--Fopius_arisanus__A0A9R1TJ04
+|  |                   |     |           |  |  |     +--| (83.7/97)
+|  |                   |     |           |  |  |        +--Nezara_viridula__A0A9P0EBF1
+|  |                   |     |           |  +--| (70.2/90)
+|  |                   |     |           |     +--Anopheles_merus__A0A182USR6
+|  |                   |     |        +--| (84.5/87)
+|  |                   |     |        |  |     +--Daphnia_galeata__A0A8J2RL44
+|  |                   |     |        |  |  +--| (62.7/99)
+|  |                   |     |        |  |  |  |  +--Daphnia_sinensis__A0AAD5KU67
+|  |                   |     |        |  |  |  +--| (100/100)
+|  |                   |     |        |  |  |     +--Daphnia_magna__A0ABQ9YXU9
+|  |                   |     |        |  +--| (100/100)
+|  |                   |     |        |     +--Daphnia_pulex__E9H863
+|  |                   |     |     +--| (63.8/83)
+|  |                   |     |     |  |              +--Scylla_paramamosain__A0AAW0U0X2
+|  |                   |     |     |  |           +--| (99.5/94)
+|  |                   |     |     |  |           |  +--Cherax_quadricarinatus__A0AAW0WB86
+|  |                   |     |     |  |        +--| (92.2/97)
+|  |                   |     |     |  |        |  |     +--Petrolisthes_cinctipes__A0AAE1FP42
+|  |                   |     |     |  |        |  |  +--| (100/100)
+|  |                   |     |     |  |        |  |  |  +--Petrolisthes_manimaculis__A0AAE1PZG2
+|  |                   |     |     |  |        |  +--| (0/84)
+|  |                   |     |     |  |        |     +--Homarus_americanus__A0A8J5JMT9
+|  |                   |     |     |  |     +--| (62.8/78)
+|  |                   |     |     |  |     |  |  +--Halocaridina_rubra__A0AAN8X3L4
+|  |                   |     |     |  |     |  +--| (57.6/79)
+|  |                   |     |     |  |     |     +--Macrobrachium_nipponense__A0A2I4K801
+|  |                   |     |     |  |  +--| (85.5/100)
+|  |                   |     |     |  |  |  +----Meganyctiphanes_norvegica__A0AAV2SXI1
+|  |                   |     |     |  +--| (100/100)
+|  |                   |     |     |     +--Armadillidium_nasatum__A0A5N5TJE1
+|  |                   |     |  +--| (66.8/75)
+|  |                   |     |  |  |        +---Dermacentor_silvarum__A0ACB8CDC6
+|  |                   |     |  |  |     +--| (95.1/100)
+|  |                   |     |  |  |     |  +--Ixodes_scapularis__A0ACM8DJ14
+|  |                   |     |  |  |  +--| (63.1/96)
+|  |                   |     |  |  |  |  |     +--Larinioides_sclopetarius__A0AAV2BIH5
+|  |                   |     |  |  |  |  |  +--| (94.4/99)
+|  |                   |     |  |  |  |  |  |  +--Trichonephila_inaurata_madagascariensis__A0A8X6YH61
+|  |                   |     |  |  |  |  +--| (100/99)
+|  |                   |     |  |  |  |     +--Stegodyphus_mimosarum__A0A087UT75
+|  |                   |     |  |  +--| (97.7/94)
+|  |                   |     |  |     |     +--Blomia_tropicalis__A0A9Q0M2T3
+|  |                   |     |  |     |  +--| (83.1/95)
+|  |                   |     |  |     |  |  |     +--Dermatophagoides_farinae__A0A922I1R0
+|  |                   |     |  |     |  |  |  +--| (99.7/96)
+|  |                   |     |  |     |  |  |  |  +--Dermatophagoides_pteronyssinus__A0ABQ8JIK2
+|  |                   |     |  |     |  |  +--| (82.6/95)
+|  |                   |     |  |     |  |     +--Sarcoptes_scabiei__A0A834R2U2
+|  |                   |     |  |     +--| (72.2/92)
+|  |                   |     |  |        +-----------------------------------------OUTGROUP_OGFOD1_Homo__Q8N543
+|  |                   |     +--| (83.9/79)
+|  |                   |        +-----Bugula_neritina__A0A7J7JUH4
+|  |                +--| (42/93)
+|  |                |  +-----Medioppia_subpectinata__A0A7R9KFA5
+|  |             +--| (90.7/98)
+|  |             |  +-----Helobdella_robusta__T1G0X1
+|  |          +--| (30.5/86)
+|  |          |  |       +**Trichinella_nelsoni__A0A0V0RLE8
+|  |          |  |    +--| (88.6/99)
+|  |          |  |    |  |  +**Trichinella_patagoniensis__A0A0V1A9D5
+|  |          |  |    |  +--| (94.1/99)
+|  |          |  |    |     |  +--Trichinella_murrelli__A0A0V0UAZ5
+|  |          |  |    |     +--| (37.8/99)
+|  |          |  |    |        +--Trichinella_nativa__A0A0V1LQI2
+|  |          |  +----| (100/100)
+|  |          |       +--Trichinella_pseudospiralis__A0A0V1IUG7
+|  +----------| (100/100)
+|             |        +--Ascaris_lumbricoides__A0A9J2PRR6
+|             |     +--| (100/100)
+|             |     |  +--Parascaris_univalens__A0A914ZS93
+|             |  +--| (88.2/94)
+|             |  |  |        +--Loa_loa__A0A1I7VR23
+|             |  |  |     +--| (91/100)
+|             |  |  |     |  |  +--Wuchereria_bancrofti__A0A3P7E4J5
+|             |  |  |     |  +--| (98.8/100)
+|             |  |  |     |     +--Brugia_malayi__A0A4E9FLW0
+|             |  |  |  +--| (99.7/100)
+|             |  |  |  |  +--Cercopithifilaria_johnstoni__A0A8J2MNH2
+|             |  |  +--| (70.5/94)
+|             |  |     +---Enterobius_vermicularis__A0A0N4V8C9
+|             +--| (97.1/100)
+|                |     +--Haemonchus_contortus__A0A7I4YUP8
+|                |  +--| (98.3/100)
+|                |  |  |  +--Heligmosomoides_polygyrus__A0A183GEW9
+|                |  |  +--| (67.7/95)
+|                |  |     +--Ancylostoma_caninum__A0A368GQ02
+|                +--| (99.4/100)
+|                   +--Caenorhabditis_brenneri__G0N8W1
+|
+|  +--Opisthorchis_felineus__A0A4S2M271
++--| (75.2/98)
+   +--Clonorchis_sinensis__H2KRL3
+
+Tree in newick format:
+
+(Opisthorchis_viverrini__A0A075ACC6:0.0250878065,(((((Fasciolopsis_buskii__A0A8E0VKQ1:0.2053272813,(Fasciola_hepatica__A0A4E0RDC5:0.0338365227,Fasciola_gigantica__A0A504Z6Y3:0.0274768117)100/100:0.1447167746)91.1/99:0.1412232426,Echinostoma_caproni__A0A182ZZR0:0.2322223374)100/100:0.7060594610,(Calicophoron_daubneyi__A0ACE1DBA9:0.4274816042,Pleurogonius_malaclemys__prev:0.4812980289)77.6/98:0.1320591583)93.5/93:0.1386011481,(((Paragonimus_heterotremus__A0A8J4TJL6:0.0459288887,(Paragonimus_skrjabini_miyazakii__A0A8S9Z0K0:0.0391164832,Paragonimus_kellicotti__prev:0.0377388588)48/100:0.0064268064)79.7/99:0.0305239440,Paragonimus_westermani__A0A8T0D2F7:0.0385259392)100/100:0.4324054615,Dicrocoelium_dendriticum__prev:0.7341452081)83/98:0.1440674230)92.3/93:0.3136921798,(((((((((((Lymnaea_stagnalis__A0AAV2H2J1:0.5989884568,((Elysia_chlorotica__A0A3S0ZL88:0.3279228380,Elysia_marginata__A0AAV4GVS1:0.2452147216)65.8/100:0.1028419996,Plakobranchus_ocellatus__A0AAV4CM94:0.3371278158)100/100:0.7778803730)98.3/100:0.4023716018,(Mya_arenaria__A0ABY7FC82:0.9166586244,Magallana_gigas__A0A8W8I341:0.7308038237)82.7/91:0.1384481021)86.6/90:0.1565747611,Paralvinella_palmiformis__A0AAD9JQ04:1.0519363338)89.5/99:0.1303391918,((Branchiostoma_belcheri__A0MM13:0.0351714849,(Branchiostoma_lanceolatum__A0A8K0EUG7:0.0773160826,Branchiostoma_floridae__A0A9J7MIP7:0.1425171413)84.9/100:0.0404432342)100/100:0.8993191097,(Acanthaster_planci__A0A8B7YXE7:0.1370797067,Patiria_miniata__A0A914ASD9:0.2191380919)99.5/100:0.3619585474)92.6/99:0.2041129008)97.8/100:0.2907446410,(Pocillopora_meandrina__A0AAU9X357:0.2285150403,Desmophyllum_pertusum__A0A9X0CRN7:0.1180627614)100/100:0.7678692305)99.1/100:0.2952814194,((((Phallusia_mammillata__A0A6F9DBK4:0.6984638943,Clavelina_lepadiformis__A0ABP0EWS1:0.9472803068)85.2/98:0.2612622688,(Ciona_intestinalis__F7A2P1:0.2239030696,Ciona_savignyi__H2YBV3:0.2839084737)86.3/99:0.1702761591)100/100:1.2330430991,((Clytia_hemisphaerica__A0A7M5X609:1.3490942616,Hydra_vulgaris__T2M6T3:1.2624756937)0/10:0.0000027748,OUTGROUP_P4HA1_Homo__P13674:11.4961123182)63.4/96:0.3343530254)85/95:0.1454225602,((((Porites_evermanni__A0ABN8QEX4:0.0347007685,Porites_lobata__A0ABN8R586:0.0212971809)83.3/100:0.2258681366,Acropora_cervicornis__A0AAD9V599:0.6184633413)99.6/100:0.5921277690,Nematostella_vectensis__A7T730:0.9116625107)98.5/100:0.5396587531,Trichoplax_adhaerens__I6QVT6:1.2293948325)75.7/95:0.1886886529)92.6/94:0.1628280639)51.8/84:0.0446392817,((((((((((Aplysia_californica__A0ABM0JCV4:0.1015168708,(Candidula_unifasciata__A0A8S3ZG28:0.1366255183,(Biomphalaria_glabrata__A0A9U8EB14:0.0000016283,Biomphalaria_pfeifferi__A0AAD8BHW0:0.0000016283)100/100:0.1563400658)94.1/100:0.0554660824)90.4/100:0.0904298069,Elysia_crispata__A0AAE1CKH3:0.3968332047)100/100:0.2773319521,(Patella_caerulea__A0AAN8JRS0:0.2987188725,Lottia_gigantea__V3ZSC5:0.4931262843)98.7/100:0.2611290836)42.6/63:0.0739230910,(Littorina_saxatilis__A0AAN9GE99:0.2271121756,(Pomacea_canaliculata__A0A2T7NWL3:0.2807689499,Batillaria_attramentaria__A0ABD0L244:0.1033007863)87.5/99:0.0804177481)100/100:0.2955749829)97.1/99:0.1326361295,((Tegillarca_granosa__A0ABQ9EXV2:0.5086984068,Crassostrea_virginica__A0A8B8DWJ7:0.6642831102)83.7/98:0.1156278594,Mytilus_edulis__A0A8S3RFA2:0.5865387463)93.2/67:0.1019866368)53.5/59:0.0313577539,(Octopus_sinensis__A0A7E6F6V3:0.0215297538,Octopus_vulgaris__A0AA36FCW5:0.0237545616)100/100:1.0334970933)59.2/32:0.0630393137,(((Sinonovacula_constricta__A0AA96EP04:0.3706482535,(Dreissena_polymorpha__A0A9D4QX34:0.4518419459,Mactra_antiquata__A0ACF7KTI5:0.3087936543)14.8/66:0.1304153675)100/100:0.3962755273,Sinanodonta_woodiana__A0ABD3WM76:0.4168264960)91/95:0.1350017815,Solemya_velum__A0ACF8R2X7:0.5756831983)87.7/88:0.0888791903)100/79:0.2821298749,(((Ridgeia_piscesae__A0AAD9KME6:0.5459465051,(Capitella_teleta__R7TXX2:0.0026352718,Capitella_teleta__prev:0.0154355005)100/100:0.7642359202)77.7/100:0.1178210745,Dimorphilus_gyrociliatus__A0A7I8VTP2:1.1212041883)90.4/80:0.1557028271,(Owenia_fusiformis__A0A8J1U4U2:0.0049081835,Owenia_fusiformis__prev:0.0021134268)100/100:0.7100160459)41.6/70:0.0759937679)85.3/87:0.0838334447,((Lingula_anatina__A0A1S3I943:0.0037976525,Lingula_anatina__prev:0.0000035896)100/100:0.7723943127,(((Priapulus_caudatus__A0ABM1F5P9:1.1613741206,(Holothuria_leucospilota__A0A9Q1CIM3:0.4536230856,Apostichopus_japonicus__A0A2G8LR55:0.5137917689)99.7/100:0.5923875773)63.5/72:0.1545462289,(((((((((Carlito_syrichta__A0A1U7TNP1:0.0303041330,(Callithrix_jacchus__A0A8I3WN51:0.0321302614,Homo_sapiens__Q96KS0:0.0000016283)87.8/100:0.0094192953)91.2/90:0.0160032685,Moschus_moschiferus__A0A8C6CGI5:0.0091667913)21.9/62:0.0163889023,(Mus_musculus__Q80X29:0.0165222630,Peromyscus_maniculatus_bairdii__A0A6I9M489:0.0201587421)90.3/100:0.0356812724)100/100:0.4292466776,((Megalobrama_amblycephala__A0A140EDB5:0.0597726954,Danio_rerio__A0ACD6B6Y6:0.1145097287)98/100:0.1584147310,(Cynoglossus_semilaevis__A0A3P8VEP8:0.2271164570,(Pundamilia_nyererei__A0A3B4GPH5:0.0986462686,Nothobranchius_furzeri__A0A1A8V8U9:0.2367152384)76.8/100:0.0206331750)99.1/100:0.2088233080)100/100:0.3846823613)85.3/98:0.1012175547,(((Bufotes_viridis__A0ACM8KUL1:0.1125411266,Pyxicephalus_adspersus__A0AAV3A357:0.1551952067)62.4/99:0.0372122100,Engystomops_pustulosus__A0AAV6ZIP9:0.0666844509)96.1/100:0.1081868028,Xenopus_tropicalis__F6Y265:0.2102725091)98.6/100:0.1942714976)93.4/99:0.1568107440,Geotrypetes_seraphini__A0A6P8RYP8:0.4355697544)100/100:0.4606812545,((((((Capra_hircus__A0A452ESS8:0.0293746901,Physeter_macrocephalus__A0A2Y9FNN4:0.0033927849)49.5/92:0.0034774226,Balaenoptera_musculus__A0A8C0DE88:0.0000025232)87.8/92:0.0159098962,Homo_sapiens__Q9GZT9:0.0327782840)99.5/100:0.1397167619,((Ptilonorhynchus_violaceus__A0A7K6BYP2:0.0115912971,(Brachypodius_melanocephalos__A0A7K7MP34:0.0306777117,Rhadina_sibilatrix__A0A7L2MMR5:0.0055822759)77.4/100:0.0154455274)95.4/100:0.0830224675,((Phrynocephalus_forsythii__A0A9Q1B6Z4:0.0459230812,(Salvator_merianae__A0A8D0E9B5:0.0442960017,((Pantherophis_guttatus__A0A6P9CMX2:0.0506241091,Podarcis_muralis__A0A670HMS5:0.0924810521)81.7/95:0.0162052839,Eublepharis_macularius__A0AA97LCF6:0.0615854685)54.2/84:0.0148371503)96.1/87:0.0363129760)97.7/100:0.0592307926,((Lepidochelys_kempii__A0ACE2ZSV4:0.0076135234,Gopherus_evgoodei__A0A8C4YB77:0.0101669121)89.2/100:0.0162282621,Pelusios_castaneus__A0A8C8S1L3:0.0281292137)98.2/100:0.0575288163)79.4/99:0.0469670833)90.7/99:0.0716902963)98.2/100:0.1260222483,(Acanthochromis_polyacanthus__A0A3Q1EYL3:0.1859781487,(Ictalurus_punctatus__A0A2D0RTE8:0.2510442502,Salmo_salar__A0A1S3PHK7:0.1890779127)29/98:0.0260495747)96.9/100:0.1368415688)90.7/99:0.0899201806,(Callorhinchus_milii__A0A4W3IJ89:0.1708656275,Hemiscyllium_ocellatum__G9BLU4:0.1522452584)98.7/100:0.1810664837)96.4/99:0.1545164730)62.2/41:0.1462648148,(Eptatretus_burgeri__A0A8C4QY59:0.7090471298,Petromyzon_marinus__A0AAJ7WNG4:1.4782673136)49.1/48:0.0754216028)58.5/37:0.0781176829,(((((Pampusana_beccarii__A0A7L4G735:0.0000026231,(Oenanthe_oenanthe__A0A7L1E8W7:0.1148403887,Loxia_curvirostra__A0A7K7IUD5:0.0000025854)46.7/100:0.0111627618)99.2/100:0.1599206485,Homo_sapiens__Q9H6Z9:0.0965920408)96/100:0.2432856149,Aquarana_catesbeiana__A0A2G9SFX9:0.5305240848)79/99:0.1521846581,Seriola_lalandi_dorsalis__A0A3B4W9A1:0.8503039523)98.5/100:0.3775426755,(Chiloscyllium_punctatum__A0A401S171:0.1171480696,Scyliorhinus_torazame__A0A401PY58:0.1051984004)100/100:1.1251931654)91.7/96:0.1642839573)94.9/99:0.1651550959)58.2/56:0.0438836913,Saccoglossus_kowalevskii__A0ABM0GJV6:0.7466715707)43.9/67:0.0431370907)62.7/67:0.0376742831)94.9/92:0.1069294549,(((((((Acanthosepion_pharaonis__A0A812CHW0:1.6648887214,Drosophila_willistoni__B4NI63:0.7627670397)45.2/96:0.1792333291,Artemia_franciscana__A0AA88KTV4:0.0000026842)75.7/55:0.1666256893,(((Bombyx_mandarina__A0A6J2JYU3:0.1909340744,Pieris_brassicae__A0A9P0TGX6:0.1304603332)100/100:0.5779635390,((Nicrophorus_vespilloides__A0ABM1M3R1:0.3425812384,Psylliodes_chrysocephalus__A0A9P0D155:0.5573900090)92.9/97:0.1356362324,(((((Rhynocoris_fuscipes__A0AAW1CS65:0.7141529952,Cotesia_congregata__A0A8J2MTM0:0.4901480718)91.8/90:0.1769530217,((Cardiocondyla_obscurior__A0AAW2FX57:0.1273900511,Trachymyrmex_cornetzi__A0A195E4X6:0.0732485234)99/100:0.2178476874,Acyrthosiphon_pisum__A0A8R2D2Z1:0.5737506120)3.7/33:0.0352323934)77.5/69:0.0437298463,Eretmocerus_hayati__A0ACC2NTC3:0.2920676086)80.6/69:0.0704974110,Fopius_arisanus__A0A9R1TJ04:0.2163912430)97.9/98:0.1542200511,Nezara_viridula__A0A9P0EBF1:0.5519091864)83.7/97:0.0727447211)78.9/93:0.0845565646)87.9/99:0.0994530757,Anopheles_merus__A0A182USR6:0.5431378730)70.2/90:0.1416643960)92.7/61:0.1011014356,((Daphnia_galeata__A0A8J2RL44:0.1524082594,(Daphnia_sinensis__A0AAD5KU67:0.0673032878,Daphnia_magna__A0ABQ9YXU9:0.0453049541)100/100:0.1428411407)62.7/99:0.0352515060,Daphnia_pulex__E9H863:0.0504127452)100/100:0.7646462108)84.5/87:0.0555778172,(((((Scylla_paramamosain__A0AAW0U0X2:0.3844003492,Cherax_quadricarinatus__A0AAW0WB86:0.2596199615)99.5/94:0.2856911008,((Petrolisthes_cinctipes__A0AAE1FP42:0.0128737128,Petrolisthes_manimaculis__A0AAE1PZG2:0.2789672978)100/100:0.4058041262,Homarus_americanus__A0A8J5JMT9:0.1438407466)0/84:0.0091899408)92.2/97:0.1092992987,(Halocaridina_rubra__A0AAN8X3L4:0.3463246513,Macrobrachium_nipponense__A0A2I4K801:0.4232348169)57.6/79:0.0651178872)62.8/78:0.1242227189,Meganyctiphanes_norvegica__A0AAV2SXI1:1.5176588348)85.5/100:0.1969889810,Armadillidium_nasatum__A0A5N5TJE1:0.5922466700)100/100:0.5932770372)63.8/83:0.1046165790,(((Dermacentor_silvarum__A0ACB8CDC6:1.2257329043,Ixodes_scapularis__A0ACM8DJ14:0.3304942519)95.1/100:0.2955334036,((Larinioides_sclopetarius__A0AAV2BIH5:0.2555551578,Trichonephila_inaurata_madagascariensis__A0A8X6YH61:0.1620284692)94.4/99:0.1720413044,Stegodyphus_mimosarum__A0A087UT75:0.2371098641)100/99:0.8185174386)63.1/96:0.1073840631,((Blomia_tropicalis__A0A9Q0M2T3:0.3612757783,((Dermatophagoides_farinae__A0A922I1R0:0.0623995062,Dermatophagoides_pteronyssinus__A0ABQ8JIK2:0.1495655392)99.7/96:0.2005725460,Sarcoptes_scabiei__A0A834R2U2:0.3216589282)82.6/95:0.0911574659)83.1/95:0.4816915419,OUTGROUP_OGFOD1_Homo__Q8N543:12.5862961851)72.2/92:0.3530956100)97.7/94:0.1804661136)66.8/75:0.0610321764,Bugula_neritina__A0A7J7JUH4:1.8475230023)83.9/79:0.0707995105)95.7/84:0.1304909696)79.9/82:0.0604948335,Medioppia_subpectinata__A0A7R9KFA5:1.9132185075)42/93:0.1094298488,Helobdella_robusta__T1G0X1:2.0359379994)90.7/98:0.2669430949,((Trichinella_nelsoni__A0A0V0RLE8:0.0000034119,(Trichinella_patagoniensis__A0A0V1A9D5:0.0000033181,(Trichinella_murrelli__A0A0V0UAZ5:0.0031835960,Trichinella_nativa__A0A0V1LQI2:0.0031815036)37.8/99:0.0031944360)94.1/99:0.0129024400)88.6/99:0.0632545582,Trichinella_pseudospiralis__A0A0V1IUG7:0.0177034644)100/100:1.6969983155)30.5/86:0.1966501173,(((Ascaris_lumbricoides__A0A9J2PRR6:0.0269484320,Parascaris_univalens__A0A914ZS93:0.0267012748)100/100:0.3140987519,(((Loa_loa__A0A1I7VR23:0.1740740806,(Wuchereria_bancrofti__A0A3P7E4J5:0.0218078889,Brugia_malayi__A0A4E9FLW0:0.0337989511)98.8/100:0.0682510991)91/100:0.0436708722,Cercopithifilaria_johnstoni__A0A8J2MNH2:0.0716304057)99.7/100:0.3518696025,Enterobius_vermicularis__A0A0N4V8C9:1.2569695478)70.5/94:0.1558744555)88.2/94:0.1135779921,((Haemonchus_contortus__A0A7I4YUP8:0.0111044424,(Heligmosomoides_polygyrus__A0A183GEW9:0.1257340103,Ancylostoma_caninum__A0A368GQ02:0.2062654003)67.7/95:0.0135926151)98.3/100:0.2000244658,Caenorhabditis_brenneri__G0N8W1:0.3737379620)99.4/100:0.3829829136)97.1/100:0.5710531021)100/100:3.3579553877)61/97:0.2134849694,(Opisthorchis_felineus__A0A4S2M271:0.0223551527,Clonorchis_sinensis__H2KRL3:0.0149053781)75.2/98:0.0153184748);
+
+
+USER TREES
+----------
+
+See auE.trees for trees with branch lengths.
+
+Tree      logL    deltaL  bp-RELL    p-KH     p-SH       c-ELW       p-AU
+-------------------------------------------------------------------------
+  1 -64958.95521 0.36256   0.242 +   0.49 +  0.897 +     0.242 +    0.499 + 
+  2 -64960.11957  1.5269   0.354 +  0.478 +  0.857 +     0.353 +    0.464 + 
+  3 -64959.63899  1.0463   0.172 +  0.438 +  0.871 +     0.172 +    0.437 + 
+  4 -64958.59265       0   0.232 +   0.51 +      1 +     0.233 +        1 + 
+  5 -65090.70217  132.11       0 - 0.0001 - 0.0002 -  1.91e-22 -  3.1e-05 - 
+  6 -65092.05201  133.46       0 -      0 -      0 -  4.09e-25 - 1.78e-69 - 
+  7  -65079.8973   121.3       0 -      0 - 0.0001 -  4.13e-07 -  0.00171 - 
+
+deltaL  : logL difference from the maximal logl in the set.
+bp-RELL : bootstrap proportion using RELL method (Kishino et al. 1990).
+p-KH    : p-value of one sided Kishino-Hasegawa test (1989).
+p-SH    : p-value of Shimodaira-Hasegawa test (2000).
+c-ELW   : Expected Likelihood Weight (Strimmer & Rambaut 2002).
+p-AU    : p-value of approximately unbiased (AU) test (Shimodaira, 2002).
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+All tests performed 10000 resamplings using the RELL method.
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t auE.treefile -m "Q.INSECT+R7{0.149584,0.0596648,0.125295,0.192704,0.0790421,0.312809,0.140431,0.596074,0.166973,1.02015,0.165679,1.51796,0.172996,2.52414}" --length 371
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s p3_0.5.faa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s p3_0.5.faa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Wed Dec  2 18:30:54 2026
+Total CPU time used: 31.4 seconds (0h:0m:31s)
+Total wall-clock time used: 15.4 seconds (0h:0m:15s)
+

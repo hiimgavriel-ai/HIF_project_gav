@@ -65,8 +65,6 @@ for lab,key in [("identical","id"),("similar (BLOSUM62 > 0)","sim"),("mismatch",
 gr.plot(lx+0.5,ly,marker="v",ms=3.5,color=TEAL,mec="none"); gr.text(lx+1.1,ly,"Fe-binding H272, D274",va="center",fontsize=6,color="#333")
 fig.text(0.38,0.835,"Control residues 239\u2013309 (top) aligned with the $\\mathit{P.\\,umblae}$ fragment (boxes): "
          f"{ident/n:.1%} identity, {sim/n:.0%} similarity over {n} positions",fontsize=7,color="#333",ha="left")
-fig.suptitle("$\\it{Phyllodistomum}$ $\\it{umblae}$ (Gorgoderidae) retains a stop-disrupted fragment of the EGLN catalytic domain",
-             x=0.02,y=0.985,ha="left",fontsize=8,fontweight="normal")
 fig.text(0.005,0.90,"a",fontsize=10,fontweight="bold"); fig.text(0.365,0.90,"b",fontsize=10,fontweight="bold")
-for ext in("png","svg","pdf"): fig.savefig(os.path.join(HERE,f"Figure3_EGLN_relic.{ext}"),dpi=300,bbox_inches="tight",facecolor="white")
+for ext in("png","svg","pdf"): fig.savefig(os.path.join(HERE,"..","supplementary",f"FigS4_Phyllodistomum_EGLN_relic.{ext}"),dpi=300,bbox_inches="tight",facecolor="white")
 print(f"identity {ident}/{n}, similarity {sim}/{n}, stops at control ~{stop_dpos}")

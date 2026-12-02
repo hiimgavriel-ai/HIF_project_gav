@@ -1,0 +1,105 @@
+species,family,n_hsp,n_loci_family,best_E,best_human,loci
+Adineta_vaga,HIFa,27,0,6.93e-29,top query-hit locus -> SIM2,
+Adineta_vaga,EGLN,0,0,,,
+Adineta_vaga,VHL,0,0,,,
+Adineta_vaga,ARNT,7,3,8.59e-72,ARNT2,CP075494.1:11965744-11966685;CP075495.1:5897303-5898214;CP075496.1:11078021-11078425
+Neoechinorhynchus_agilis,HIFa,0,0,,,
+Neoechinorhynchus_agilis,EGLN,0,0,,,
+Neoechinorhynchus_agilis,VHL,0,0,,,
+Neoechinorhynchus_agilis,ARNT,1,1,1.27e-19,ARNT,CM121342.1:11558694-11559242
+Brachionus_paranguensis,HIFa,24,0,3.54e-33,top query-hit locus -> SIM1,
+Brachionus_paranguensis,EGLN,1,1,2.79e-07,EGLN3,JAESIX010000055.1:44155-44718
+Brachionus_paranguensis,VHL,0,0,,,
+Brachionus_paranguensis,ARNT,7,1,1.78e-77,ARNT,JAESIX010000005.1:2674335-2675321
+Brachionus_sp_Tiscar,HIFa,27,0,1.92e-50,top query-hit locus -> SIM1,
+Brachionus_sp_Tiscar,EGLN,0,0,,,
+Brachionus_sp_Tiscar,VHL,0,0,,,
+Brachionus_sp_Tiscar,ARNT,7,2,8.58e-77,ARNT,VANL01000067.1:47442-47762;VANL01000460.1:3174-4166
+Rotaria_socialis,HIFa,25,0,1.24e-25,top query-hit locus -> SIM1,
+Rotaria_socialis,EGLN,0,0,,,
+Rotaria_socialis,VHL,0,0,,,
+Rotaria_socialis,ARNT,6,2,2.62e-69,ARNT,CBCPMT020000098.1:173269-173871;CBCPMT020000109.1:61055-61651
+Brachionus_rubens,HIFa,24,0,1.0700000000000001e-47,top query-hit locus -> SIM1,
+Brachionus_rubens,EGLN,0,0,,,
+Brachionus_rubens,VHL,0,0,,,
+Brachionus_rubens,ARNT,6,2,8.59e-75,ARNT;ARNT2,JAJVHD010000009.1:3265659-3266666;JAJVHD010000019.1:324765-325496
+Brachionus_manjavacas,HIFa,37,0,6.34e-33,top query-hit locus -> SIM1,
+Brachionus_manjavacas,EGLN,5,1,7.56e-07,EGLN1,JAHQIY010000042.1:221829-222386
+Brachionus_manjavacas,VHL,0,0,,,
+Brachionus_manjavacas,ARNT,8,2,7.600000000000001e-78,ARNT,JAHQIY010000004.1:7032603-7033589;JAHQIY010000009.1:1506808-1507158
+Rotaria_macrura,HIFa,27,0,1.53e-26,top query-hit locus -> SIM1,
+Rotaria_macrura,EGLN,0,0,,,
+Rotaria_macrura,VHL,0,0,,,
+Rotaria_macrura,ARNT,9,3,4.92e-47,ARNT;ARNT2,OENT01000006.1:279377-279985;OENT01000114.1:20179-20583;OENT01000340.1:52647-53072
+Adineta_steineri,HIFa,23,0,1.19e-33,top query-hit locus -> SIM1,
+Adineta_steineri,EGLN,0,0,,,
+Adineta_steineri,VHL,0,0,,,
+Adineta_steineri,ARNT,13,3,7.67e-48,ARNT,CAJNON010000214.1:132083-132577;CAJNON010000267.1:28087-28725;CAJNON010000289.1:110979-111428
+Brachionus_koreanus,HIFa,22,0,5.8399999999999994e-52,top query-hit locus -> SIM1,
+Brachionus_koreanus,EGLN,0,0,,,
+Brachionus_koreanus,VHL,0,0,,,
+Brachionus_koreanus,ARNT,7,2,7.48e-76,ARNT,PJRA01000263.1:4373050-4374051;PJRA01000524.1:1320887-1321198
+Echinorhynchus_truttae,HIFa,2,1,2.45e-07,HIF1A,JBTYIT010000359.1:41628-41930
+Echinorhynchus_truttae,EGLN,0,0,,,
+Echinorhynchus_truttae,VHL,0,0,,,
+Echinorhynchus_truttae,ARNT,1,1,3.61e-13,ARNT2,JBTYIT010000445.1:1031193-1031366
+Pomphorhynchus_laevis,HIFa,2,0,5.99e-06,top query-hit locus -> NPAS3,
+Pomphorhynchus_laevis,EGLN,0,0,,,
+Pomphorhynchus_laevis,VHL,0,0,,,
+Pomphorhynchus_laevis,ARNT,1,1,6.62e-12,ARNT,WNNJ02000876.1:120435-120602
+Didymodactylos_carnosus,HIFa,26,0,2.67e-26,top query-hit locus -> SIM1,
+Didymodactylos_carnosus,EGLN,0,0,,,
+Didymodactylos_carnosus,VHL,0,0,,,
+Didymodactylos_carnosus,ARNT,9,5,3.3499999999999997e-60,ARNT;ARNT2,CAJNOQ010001347.1:3743-4297;CAJNOQ010001435.1:18028-18327;CAJNOQ010001580.1:16013-17116;CAJNOQ010004084.1:10658-11050;CAJNOQ010042205.1:431-601
+Seison_nebaliae,HIFa,9,0,2.32e-38,top query-hit locus -> SIM2,
+Seison_nebaliae,EGLN,3,0,1.21e-07,top query-hit locus -> OGFD1,
+Seison_nebaliae,VHL,0,0,,,
+Seison_nebaliae,ARNT,1,1,1.15e-82,ARNT,JALJEE010002538.1:21046-22509
+Proales_similis,HIFa,17,0,5.08e-44,top query-hit locus -> SIM2,
+Proales_similis,EGLN,0,0,,,
+Proales_similis,VHL,0,0,,,
+Proales_similis,ARNT,4,2,3.67e-84,ARNT;ARNT2,JAGVRJ010000005.1:754102-754413;JAGVRJ010000009.1:299131-300270
+Brachionus_plicatilis,HIFa,24,0,8.78e-35,top query-hit locus -> SIM1,
+Brachionus_plicatilis,EGLN,0,0,,,
+Brachionus_plicatilis,VHL,0,0,,,
+Brachionus_plicatilis,ARNT,7,3,9.93e-69,ARNT,REGN01000756.1:60-806;REGN01001893.1:38502-38909;REGN01006871.1:2522-2878
+Brachionus_angularis,HIFa,37,0,9.88e-49,top query-hit locus -> SIM2,
+Brachionus_angularis,EGLN,0,0,,,
+Brachionus_angularis,VHL,0,0,,,
+Brachionus_angularis,ARNT,7,2,8.46e-79,ARNT,JAJVDD010000001.1:3327683-3328723;JAJVDD010000004.1:3580525-3580836
+Rotaria_sordida,HIFa,26,0,8.86e-26,top query-hit locus -> SIM2,
+Rotaria_sordida,EGLN,0,0,,,
+Rotaria_sordida,VHL,0,0,,,
+Rotaria_sordida,ARNT,9,4,1.1300000000000001e-43,ARNT;ARNT2,CAJNOT010000011.1:194529-194975;CAJNOT010001527.1:33816-34235;CAJNOT010001543.1:8945-9349;CAJNOT010002892.1:9080-9505
+Macrotrachela_quadricornifera,HIFa,27,0,1.62e-25,top query-hit locus -> SIM2,
+Macrotrachela_quadricornifera,EGLN,0,0,,,
+Macrotrachela_quadricornifera,VHL,0,0,,,
+Macrotrachela_quadricornifera,ARNT,14,6,4.37e-46,ARNT;ARNT2,JAJEKA010000873.1:118868-119467;JAJEKA010000874.1:119855-120454;JAJEKA010001070.1:150364-150771;JAJEKA010001071.1:146856-147263;JAJEKA010013262.1:31947-32363;JAJEKA010013486.1:40103-40519
+Brachionus_rotundiformis,HIFa,30,0,2.1000000000000002e-48,top query-hit locus -> SIM1,
+Brachionus_rotundiformis,EGLN,0,0,,,
+Brachionus_rotundiformis,VHL,0,0,,,
+Brachionus_rotundiformis,ARNT,8,1,7.83e-76,ARNT,JAESIW010000180.1:3403426-3404412
+Rotaria_sp_Silwood2,HIFa,27,0,9.74e-26,top query-hit locus -> SIM2,
+Rotaria_sp_Silwood2,EGLN,0,0,,,
+Rotaria_sp_Silwood2,VHL,0,0,,,
+Rotaria_sp_Silwood2,ARNT,8,4,3.1599999999999997e-46,ARNT;ARNT2,CAJNSZ010000004.1:712423-713028;CAJNSZ010000016.1:120065-120469;CAJNSZ010000149.1:146572-147039;CAJNSZ010000332.1:46359-46964
+Rotaria_magnacalcarata,HIFa,24,0,1.5400000000000002e-32,top query-hit locus -> SIM1,
+Rotaria_magnacalcarata,EGLN,0,0,,,
+Rotaria_magnacalcarata,VHL,0,0,,,
+Rotaria_magnacalcarata,ARNT,5,3,1.89e-68,ARNT;ARNT2,CBCSLL010000065.1:62813-63409;CBCSLL010000127.1:153708-154097;CBCSLL010000440.1:64766-65371
+Rotaria_sp_Silwood1,HIFa,42,0,8.66e-28,top query-hit locus -> SIM1,
+Rotaria_sp_Silwood1,EGLN,0,0,,,
+Rotaria_sp_Silwood1,VHL,0,0,,,
+Rotaria_sp_Silwood1,ARNT,17,12,1.7999999999999998e-68,ARNT;ARNT2,CAJNOP010000001.1:5321512-5321901;CAJNOP010000001.1:1207378-1207782;CAJNOP010000003.1:5317928-5318317;CAJNOP010000003.1:1204755-1205159;CAJNOP010000018.1:139468-139872;CAJNOP010000019.1:138118-138522;CAJNOP010000157.1:258606-260072;CAJNOP010000160.1:256358-256768;CAJNOP010000207.1:20219-20662;CAJNOP
+Brachionus_calyciflorus,HIFa,19,0,6.88e-50,top query-hit locus -> SIM1,
+Brachionus_calyciflorus,EGLN,0,0,,,
+Brachionus_calyciflorus,VHL,0,0,,,
+Brachionus_calyciflorus,ARNT,6,1,1.37e-78,ARNT,CAJNOC010000551.1:31070-32092
+Adineta_ricciae,HIFa,28,0,5.3e-37,top query-hit locus -> SIM1,
+Adineta_ricciae,EGLN,0,0,,,
+Adineta_ricciae,VHL,0,0,,,
+Adineta_ricciae,ARNT,14,6,1.27e-65,ARNT;ARNT2,CAJNOJ010000002.1:1431720-1432124;CAJNOJ010000015.1:730733-731158;CAJNOJ010000019.1:109547-109957;CAJNOJ010000030.1:549080-550039;CAJNOJ010000053.1:479449-479946;CAJNOJ010000092.1:211554-211970
+Brachionus_asplanchnoidis,HIFa,25,0,8.6e-33,top query-hit locus -> SIM1,
+Brachionus_asplanchnoidis,EGLN,0,0,,,
+Brachionus_asplanchnoidis,VHL,0,0,,,
+Brachionus_asplanchnoidis,ARNT,7,2,1.0900000000000002e-79,ARNT,JAILYF010000003.1:1903945-1904931;JAILYF010000035.1:1570257-1570670

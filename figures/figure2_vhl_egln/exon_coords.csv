@@ -1,0 +1,11 @@
+species,gene,seqid,exon,start,end,strand,source
+Clonorchis sinensis,EGLN,CM030370.1,1,76543964,76545229,+,miniprot O. viverrini XP_009170894.1 -> GCA_003604175.2
+Clonorchis sinensis,EGLN,CM030370.1,2,76545270,76545388,+,miniprot O. viverrini XP_009170894.1 -> GCA_003604175.2 (2 frameshifts)
+Clonorchis sinensis,VHL,CM030369.1,1,142270531,142270635,+,miniprot G7YT08 -> GCA_003604175.2
+Clonorchis sinensis,VHL,CM030369.1,2,142277342,142277588,+,miniprot G7YT08 -> GCA_003604175.2
+Clonorchis sinensis,VHL,CM030369.1,3,142280014,142280165,+,miniprot G7YT08 -> GCA_003604175.2
+Opisthorchis viverrini,EGLN,NW_008751817.1,1,775594,776859,+,RefSeq XP_009170894.1 (confirmed by miniprot)
+Opisthorchis viverrini,EGLN,NW_008751817.1,2,776902,777018,+,RefSeq XP_009170894.1 (confirmed by miniprot)
+Opisthorchis viverrini,VHL,NW_008751657.1,1,4968288,4968392,-,miniprot C. sinensis G7YT08 (RefSeq T265_00077 model fused to downstream gene)
+Opisthorchis viverrini,VHL,NW_008751657.1,2,4962385,4962631,-,miniprot C. sinensis G7YT08
+Opisthorchis viverrini,VHL,NW_008751657.1,3,4959667,4959818,-,miniprot C. sinensis G7YT08

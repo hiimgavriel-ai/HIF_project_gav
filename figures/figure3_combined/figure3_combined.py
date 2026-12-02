@@ -7,6 +7,7 @@ Layout/labelling only: data come unchanged from
   ../summary_figure/summary_figure.py      (tree topology, per-lineage states, species counts)
   ../figure3_microsynteny/Q28_microsynteny_table.csv   (WormBase ParaSite release 19 loci)
 Loss markers (panel a) are placed by Dollo parsimony within Trematoda (no regain).
+Diplostomida topology: Q3 species tree + Olson et al. 2003 (see DIPLO).
 Outputs: Figure3_combined.{pdf,svg,png}
 """
 import os, importlib.util
@@ -21,6 +22,14 @@ FIGS=os.path.dirname(HERE)
 spec=importlib.util.spec_from_file_location("sf",os.path.join(FIGS,"summary_figure","summary_figure.py"))
 sf=importlib.util.module_from_spec(spec); spec.loader.exec_module(sf)
 MS=pd.read_csv(os.path.join(FIGS,"figure3_microsynteny","Q28_microsynteny_table.csv"))
+# Diplostomida topology from our 163-gene species tree (Q3; Clinostomidae + Schistosomatidae 98.2/93, Aporocotylidae
+# outside) and Olson et al. 2003 (Clinostomidae within Schistosomatoidea; Diplostomidae in Diplostomoidea).
+DIPLO=("Diplostomida",[("Diplostomidae",[]),(None,[("Aporocotylidae",[]),("SchistoClino",[("Clinostomidae",[]),("Schistosomatidae",[])])])])
+def _swap(n):
+    name,kids=n
+    if name=="Diplostomida": return DIPLO
+    return (name,[_swap(k) for k in kids])
+TREE=_swap(sf.treeB)
 
 # ---- house style (matches the other main figures: DejaVu Sans, 8/7/6 pt ladder) ----
 BASE,SMALL,TINY=8,7,6
@@ -32,7 +41,7 @@ RED="#c0392b"; OPEN_EC="#8a8a8a"; GREY="#d2d2d2"; LABEL_OR=sf.ORANGE
 # ======================= panel a =======================
 def draw_a(ax):
     ax.axis("off"); nB=len(sf.stB)
-    leafy,tx,ty,XT=sf.draw_tree(ax,sf.treeB,0.0,3.2,0.0,1.0,lw=0.8)
+    leafy,tx,ty,XT=sf.draw_tree(ax,TREE,0.0,3.2,0.0,1.0,lw=0.8)
     name_x=tx(XT)+0.08; col_x0=name_x+2.55; dx=0.48
     RANK={"Cestoda":" (class)","Monogenea":" (class)","Macrostomorpha":" (order)",
           "Polycladida":" (order)","Proseriata/other":" (order)","Tricladida":" (order)"}
@@ -57,7 +66,7 @@ def draw_a(ax):
     # HIFa loss at the root of the platyhelminth tree
     ry=ty(sf.ROOT_Y["y"]); ax.plot(tx(-0.5),ry,marker="X",ms=8,mfc=RED,mec="white",mew=0.6,zorder=9)
     # EGLN (orange X) and VHL (teal inverted triangle) losses within Trematoda, Dollo parsimony
-    EGLN_L=["Diplostomida","Microphallidae","Gorgoderidae"]; VHL_L=["Schistosomatidae","Clinostomidae","Microphallidae"]
+    EGLN_L=["Diplostomida","Microphallidae","Gorgoderidae"]; VHL_L=["SchistoClino","Microphallidae"]
     def pos(nm,shift=0.0):
         px,x,y=sf.NODES[nm]; mx=(x-0.45) if nm in leafy else (px+x)/2
         return tx(mx)+shift, ty(y)

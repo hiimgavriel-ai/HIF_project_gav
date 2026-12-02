@@ -1,0 +1,8 @@
+pos,aa,role,contact
+88,W,other,flanking peptide Ala563
+98,Y,other,flanking peptide Ala563 / Tyr565 / Ile566
+110,H,flank,flanking peptide Tyr565 (2.88 Å) / Pro567 (3.38 Å)
+111,S,hydroxyl,hydroxyl of Hyp564 (2.69 Å)
+112,Y,other,flanking peptide Leu562 / Ala563 / Tyr565
+115,H,hydroxyl,hydroxyl of Hyp564 (2.73 Å) and Leu562
+117,W,other,no peptide contact; buried structural

@@ -15,8 +15,8 @@ Schistosomatidae,Schistosoma turkestanicum,1,GCA_944470395.2,Chromosome,3496,160
 Schistosomatidae,Trichobilharzia regenti,2,GCA_944472135.2,Chromosome,572,3882242,yes,strong,not rechecked (assembly adequate/strong)
 Schistosomatidae,Trichobilharzia szidati,1,GCA_944472155.2,Chromosome,1277,807720,yes,strong,not rechecked (assembly adequate/strong)
 Schistosomatidae,Heterobilharzia americana,2,GCA_944470555.2,Chromosome,393,5116422,yes,strong,not rechecked (assembly adequate/strong)
-Aporocotylidae,Cardicola forsteri,1,GCA_025895645.1,Contig,1532,430422,no,adequate,"rechecked genome-wide (miniprot): 0 EGLN, 0 VHL models - absence CONFIRMED"
+Aporocotylidae,Cardicola forsteri,1,GCA_025895645.1,Contig,1532,430422,no,adequate,"rechecked genome-wide: EGLN 0 gene models (absence confirmed; best EGLN-like hit N-terminal only, E = 0.008); VHL PRESENT - genome tBLASTn JAKXYG010000612.1, E = 4.97e-13, placed in the trematode VHL clade (Round 3 rescan supersedes the earlier 0-VHL result)"
 Clinostomidae,Clinostomum complanatum,1,GCA_040967615.1,Scaffold,109718,4711,no,WEAK - recheck,"rechecked genome-wide (miniprot): 0 EGLN, 0 VHL models - absence CONFIRMED"
-Diplostomidae,Diplostomum pseudospathaceum,0,-,-,-,-,-,NO GENOME,SPECIES NAME ASSUMED - not verified against the project's taxon list
-Diplostomidae,Diplostomum spathaceum,0,-,-,-,-,-,NO GENOME,SPECIES NAME ASSUMED - not verified against the project's taxon list
+Diplostomidae,Diplostomum huronense,1,GCA_040967515.1,Scaffold,287780,3052,no,WEAK - fragmented,"EGLN not detected (best EGLN-like hit N-terminal only, E = 0.021); VHL PRESENT - genome tBLASTn JBEUCF010001754.1, E = 1.22e-20 (replaces placeholder row 'D. pseudospathaceum, no genome')"
+Diplostomidae,Diplostomum indistinctum,1,GCA_040967495.1,Scaffold,121416,8182,no,WEAK - fragmented,"EGLN not detected (best EGLN-like hit N-terminal only, E = 0.022); VHL PRESENT - genome tBLASTn JBEUCG010074424.1, E = 7.56e-21 (replaces placeholder row 'D. spathaceum, no genome')"
 Microphallidae,Atriophallophorus winterbourni,1,GCA_013407085.1,Scaffold,26114,33380,no,WEAK - recheck,rechecked genome-wide (tblastn + miniprot): 0 models - absence stands but assembly weak

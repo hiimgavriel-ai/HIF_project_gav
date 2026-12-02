@@ -1,0 +1,15 @@
+q	s	pid	len	e	bits	cat	sp	desc
+GAA50153.1	N9606_7_HIF1B_7|HIF1B	37.082	329	1.34e-55	198.0	HIF1B	C. sinensis	hypoxia-inducible factor 1 beta, partial [Clonorchis sinensi
+GAA56007.1	K1676925_1_HIF1A_130|HIF1A	44.304	79	5.17e-15	68.9	HIF1A	C. sinensis	hypoxia-inducible factor 1 alpha [Clonorchis sinensis]
+XP_024356020.1	K10090_1_HIF1B_11|HIF1B	37.4	500	1.06e-83	275.0	HIF1B	E. granulosus	Aryl hydrocarbon receptor nuclear translocator [Echinococcus
+XP_024350129.1	K106582_1_HIF1A_146|HIF1A	31.034	348	1.34e-46	170.0	HIF1A	E. granulosus	Single-minded [Echinococcus granulosus]
+XP_024352406.1	K7955_1_HIF1A_21|HIF1A	33.333	138	1.51e-09	55.8	HIF1A	E. granulosus	asparagine-rich antigen [Echinococcus granulosus]
+XP_024351053.1	K8355_1_HIF2B_1|HIF2B	34.177	79	8.82e-08	49.7	HIF2B	E. granulosus	Transcription factor EB [Echinococcus granulosus]
+XP_009171903.1	K7868_1_HIF1A_85|HIF1A	38.462	195	1.0399999999999998e-42	161.0	HIF1A	O. viverrini	hypothetical protein T265_14441, partial [Opisthorchis viver
+XP_009166295.1	K8355_2_HIF1B_10|HIF1B	31.09	312	1.3e-36	144.0	HIF1B	O. viverrini	hypothetical protein T265_03519 [Opisthorchis viverrini]
+XP_009174430.1	K8005_1_HIF1A_82|HIF1A	25.081	307	2.55e-20	91.3	HIF1A	O. viverrini	hypothetical protein T265_15005, partial [Opisthorchis viver
+XP_009174110.1	K7897_1_HIF1A_84|HIF1A	45.57	79	2.79e-16	73.9	HIF1A	O. viverrini	hypothetical protein T265_14934, partial [Opisthorchis viver
+XP_009168591.1	K9606_1_HIF1B_1|HIF1B	28.859	149	5.75e-08	50.1	HIF1B	O. viverrini	hypothetical protein T265_05336 [Opisthorchis viverrini]
+XP_018645300.1	N9606_5_HIF1B_5|HIF1B	42.991	428	1.79e-99	320.0	HIF1B	S. mansoni	aryl hydrocarbon receptor nuclear translocator homolog (darn
+XP_018654571.1	K8355_2_HIF1A_9|HIF1A	38.281	256	3.9900000000000003e-57	202.0	HIF1A	S. mansoni	meso-ectoderm gene expression control protein [Schistosoma m
+XP_018654570.1	K259920_1_HIF1A_119|HIF1A	63.793	58	2.87e-19	74.7	HIF1A	S. mansoni	putative single-minded [Schistosoma mansoni]

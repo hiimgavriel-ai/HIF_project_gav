@@ -42,7 +42,7 @@ for A in sps:
             for l in open(p):
                 ff=l.split(); bh[(A,B)][ff[2]]=float(ff[4])
 has_o=lambda sp,pid: any(bh[(sp,B)].get(pid,0)>50 for B in sps if B!=sp)
-plt.rcParams.update({"font.family":"DejaVu Sans","font.size":10,"svg.fonttype":"none"})
+plt.rcParams.update({"font.family":"DejaVu Sans","font.size":10,"svg.fonttype":"none","pdf.fonttype":42})
 EGLN_C="#e07b20"; VHL_C="#1b8a7a"; GREY="#9e9e9e"; LGREY="#dcdcdc"
 fig,axes=plt.subplots(2,1,figsize=(13,9.4))
 def arrow(ax,x,y,st,color,w=0.74,h=0.30):
@@ -72,11 +72,9 @@ leg=[Patch(fc=EGLN_C,label="focal EGLN"),Patch(fc=VHL_C,label="focal VHL"),
      Patch(fc=GREY,label="flanking gene \u2014 ortholog present in another phylum (but not syntenic)"),
      Patch(fc=LGREY,label="flanking gene \u2014 no confident ortholog")]
 fig.legend(handles=leg,loc="lower center",ncol=2,frameon=False,fontsize=8,bbox_to_anchor=(0.5,0.055))
-fig.suptitle("Microsynteny of EGLN and VHL is not conserved across phyla \u2014 only the gene itself is shared",
-             x=0.015,ha="left",fontsize=13,fontweight="bold",y=0.99)
 fig.text(0.015,0.015,"Three phyla that all retain EGLN/VHL. Of 20 flanking genes per locus, 11\u201315 have orthologs in each other phylum "
          "but 0 are syntenic \u2014 gene order is scrambled in every lineage. Gene labels: best SwissProt match (blastp, E<1e-5).",
          fontsize=6.8,color="#555")
 fig.subplots_adjust(left=0.01,right=0.99,top=0.93,bottom=0.12,hspace=0.30)
-for e in ("png","svg"): fig.savefig(os.path.join(HERE,f"FigS_crossphyla_synteny.{e}"),dpi=220,bbox_inches="tight",facecolor="white")
+for e in ("pdf","svg","png"): fig.savefig(os.path.join(HERE,"..","supplementary",f"FigS2_crossphyla_synteny.{e}"),dpi=300,bbox_inches="tight",facecolor="white")
 if __name__=="__main__": pass
