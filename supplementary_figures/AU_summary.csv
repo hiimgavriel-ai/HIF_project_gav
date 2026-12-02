@@ -1,0 +1,14 @@
+gene,dataset,model,tree,constraint,logL,deltaL,p_AU,verdict,source
+EGLN,176 proteins (371 cols),Q.INSECT+R7,1,unconstrained ML,-64958.955,0.363,0.499,not rejected,auE.iqtree
+EGLN,176 proteins,Q.INSECT+R7,2,Trematoda within Nematoda,-64960.120,1.527,0.464,not rejected,auE.iqtree
+EGLN,176 proteins,Q.INSECT+R7,3,Trematoda within Chromadorea,-64959.639,1.046,0.437,not rejected,auE.iqtree
+EGLN,176 proteins,Q.INSECT+R7,4,Trematoda within Enoplea,-64958.593,0,1.0,not rejected,auE.iqtree
+EGLN,176 proteins,Q.INSECT+R7,5,Trematoda within Gastropoda,-65090.702,132.11,3.1e-05,rejected,auE.iqtree
+EGLN,176 proteins,Q.INSECT+R7,6,Trematoda within Mollusca,-65092.052,133.46,1.78e-69,rejected,auE.iqtree
+EGLN,176 proteins,Q.INSECT+R7,7,Lophotrochozoa monophyletic,-65079.897,121.30,0.00171,rejected,auE.iqtree
+EGLN,160 proteins (nematodes removed),Q.INSECT+R7,1,unconstrained ML,-60493.018,0,1.0,not rejected,auNN.iqtree
+EGLN,160 proteins (nematodes removed),Q.INSECT+R7,2,Lophotrochozoa monophyletic,-60594.951,101.93,0.000106,rejected,auNN.iqtree
+VHL,165 proteins (163 cols),Q.INSECT+R7,1,unconstrained ML,-31730.440,0,1.0,not rejected,auV.iqtree
+VHL,165 proteins,Q.INSECT+R7,2,Trematoda within Gastropoda,-31840.915,110.47,0.00334,rejected,auV.iqtree
+VHL,165 proteins,Q.INSECT+R7,3,Trematoda within Mollusca,-31806.791,76.35,0.00341,rejected,auV.iqtree
+VHL,165 proteins,Q.INSECT+R7,4,Lophotrochozoa monophyletic,-31755.781,25.34,0.161,not rejected,auV.iqtree
