@@ -1,0 +1,6 @@
+species,clade,NPAS_old,NPAS_new,NPAS_evidence,CLOCK_old,CLOCK_new,PER_old,PER_new,other_changes
+Opisthorchis_viverrini,Trematoda,absent,absent,"only a bHLH fragment (78 bits, SIM ratio 0.85; likely orthologue of the Clonorchis GAA56007-type fragment)",absent,absent,absent,absent,"AHR: absent -> PRESENT (genome locus KL596938.1, 379 bits, bHLH+PAS-A+PAS-B; missed by the 2014 proteome)"
+Schistosoma_margrebowiei,Trematoda,absent,absent,no NPAS-type locus,absent,absent,absent,absent,"none (ARNT, SIM, AHR all recovered as before)"
+Schistosoma_mattheei,Trematoda,absent,absent,no NPAS-type locus,absent,absent,absent,absent,none
+Echinococcus_granulosus,Cestoda,absent,absent,no NPAS-type locus,absent,absent,absent,absent,none (SIM still absent: only a weak 68-bit bHLH hit)
+Taenia_pisiformis,Cestoda,absent,absent,no NPAS-type locus,absent,absent,absent,absent,none

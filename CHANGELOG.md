@@ -51,3 +51,9 @@
 - Supplementary S1-S6 finalised under `figures/supplementary/` (S1 in figure1_bhlhpas) as PDF/SVG/PNG, no embedded titles.
 - `analysis/07_round5_checks/`: AU tests (EGLN 7-tree, VHL 4-tree, no-nematode), PMSF LG+C20+F+G, root-to-tip, Syndermata screen (26 genomes), published "HIFa" placement, P. umblae relic RAD-read support, microsynteny RBH, VHL pocket re-run.
 - `data/Q1_absence_audit_trematoda.csv`, `data/Q8_ancestral_state_reconstruction.csv`: Cardicola/Diplostomum rows corrected.
+
+## Round 6 — flatworm-query bHLH-PAS rescan, Fig 1 v2
+- New `analysis/08_flatworm_query_rescan/`: all 109 genomes re-searched with flatworm queries (tBLASTn + miniprot), competitive locus calling, tree validation.
+- Fig 1 panel a v2 (`figures/figure1_bhlhpas/Figure1_matrix_v2.png`, `data/bhlhpas_presence_absence_v2.csv`): upgrade-only merge, 91 cells changed. HIFa still 0/109. NPAS1/3 8 present (planarians), CLOCK 4 present (*Macrostomum*), BMAL 6 present (polyclads/proseriates), PER 2 tentative (free-living). No present NPAS1/3/CLOCK/BMAL or any PER in parasites.
+- New `analysis/09_collaborator_claims_check/`: NPAS/CLOCK/PER claims checked (Schmidtea NPAS and Macrostomum CLOCK confirmed; Clonorchis NPAS and PER claims not supported).
+- Panel b tree not yet updated.

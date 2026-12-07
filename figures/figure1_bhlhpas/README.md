@@ -20,3 +20,11 @@ Run `bhlhpas_tree_render.py` to regenerate the tree panel from the treefile; the
   clade (walk-out from the loci: NPAS query -> NPAS reference -> SIM -> HIFa, every
   node 100). Output `FigS_HIFa_loci_placement.png`. Supports complete HIFa loss
   (the four candidates are NPAS paralogs / false positives).
+
+## v2 (reviewer round 6) — flatworm-query genome rescan
+- `figure1_matrix_v2.py` renders panel a from `data/bhlhpas_presence_absence_v2.csv` → `Figure1_matrix_v2.png`
+  (bottom rows: present/tentative counts for v2 and, in grey, v1).
+- `bhlhpas_presence_absence_v2.csv` (copy of `data/…_v2.csv`) and `Fig1_v2_changed_cells.csv` (91 cells, old→new + basis).
+- Built by `analysis/08_flatworm_query_rescan/scripts/build_matrix_v2.py`; see that folder's README.
+- Panel b (family tree) is NOT yet updated with the new NPAS/CLOCK/BMAL/PER sequences.
+- Run from repo root: `python analysis/08_flatworm_query_rescan/scripts/build_matrix_v2.py && python figures/figure1_bhlhpas/figure1_matrix_v2.py`
