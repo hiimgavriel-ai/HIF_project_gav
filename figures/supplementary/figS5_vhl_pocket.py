@@ -1,52 +1,40 @@
-#!/usr/bin/env python3
-"""Fig. S5 - VHL hydroxyproline-binding pocket conservation.
-a  alignment of VHL residues 84-120 (human numbering) in HIFa-bearing invertebrates and trematodes (HIFa absent)
-b  what each pocket residue contacts in the HIF-1a degron (PDB 1LM8; distances from Q17/Q18 analysis)
-Inputs: S5_vhl_pocket_panel.aln (Q17 MAFFT alignment), S5_pocket_contacts.csv."""
-import os, collections, pandas as pd, matplotlib as mpl
+"""Fig. S5 - VHL hydroxyproline-binding pocket. Data: S5_vhl_pocket_panel.aln (MAFFT L-INS-i; X = intron read-through masked), S5_groups.csv, S5_pocket_contacts.csv"""
+import os, csv, numpy as np, matplotlib as mpl
 mpl.use("Agg"); import matplotlib.pyplot as plt
-from matplotlib.patches import Rectangle
-from Bio import AlignIO
+from matplotlib.patches import Patch, Rectangle, Circle, Wedge
 HERE=os.path.dirname(os.path.abspath(__file__))
-mpl.rcParams.update({"font.family":"DejaVu Sans","svg.fonttype":"none","pdf.fonttype":42})
-aln=AlignIO.read(os.path.join(HERE,"S5_vhl_pocket_panel.aln"),"fasta"); S={r.id:str(r.seq) for r in aln}; ids=[r.id for r in aln]
-hum=S["Homo_sapiens"]; pos={}; k=0
-for i,c in enumerate(hum):
-    if c!="-": k+=1; pos[i]=k
-c0=[i for i,p in pos.items() if p==84][0]; c1=[i for i,p in pos.items() if p==120][0]; cols=list(range(c0,c1+1))
-TREM=("Opisthorchis","Clonorchis","Fasciola","Paragonimus","Calicophoron","Phyllodistomum")
-grpA=[i for i in ids if not i.startswith(TREM)]; grpB=[i for i in ids if i.startswith(TREM)]
-ct=pd.read_csv(os.path.join(HERE,"S5_pocket_contacts.csv")); ROLE=dict(zip(ct.pos,ct.role))
-COL={"hydroxyl":"#d2691e","flank":"#8e3b7a","other":"#1b6f6a"}; BG={"hydroxyl":"#f6dcc6","flank":"#e8d3e3","other":"#e6e6e6"}
-def cons(g): return "".join(collections.Counter(S[t][c] for t in g).most_common(1)[0][0] for c in cols)
-def nm(i):
-    p=i.split("_"); 
-    return " ".join(p[:2])+(" "+" ".join(p[2:]) if len(p)>2 else "")
-rows=[(nm(i),[S[i][c] for c in cols],False) for i in grpA]+[("consensus, HIFα present",list(cons(grpA)),True)]
-rows+=[(nm(i),[S[i][c] for c in cols],False) for i in grpB]+[("consensus, trematodes",list(cons(grpB)),True)]
-fig=plt.figure(figsize=(180/25.4,165/25.4)); ax=fig.add_axes([0.33,0.31,0.62,0.63])
-n=len(rows); dx=1.0
+mpl.rcParams.update({"font.family":"DejaVu Sans","font.size":8,"axes.labelsize":9,"xtick.labelsize":7,"ytick.labelsize":7,"axes.spines.top":False,"axes.spines.right":False,"axes.linewidth":0.8})
+A={}
+for l in open(os.path.join(HERE,"S5_vhl_pocket_panel.aln")):
+    l=l.strip()
+    if l.startswith(">"): k=l[1:]; A[k]=""
+    else: A[k]+=l
+G=list(csv.DictReader(open(os.path.join(HERE,"S5_groups.csv")))); ct=list(csv.DictReader(open(os.path.join(HERE,"S5_pocket_contacts.csv"))))
+COL={"hydroxyl":"#b35410","flank":"#7d3c8c","other":"#1b6f6a"}; BG={"hydroxyl":"#f6dcc6","flank":"#e8d3e3","other":"#e4ecec"}; ROLE={int(r["pos"]):r["role"] for r in ct}
+pos={}; k=0
+for i,c in enumerate(A["Homo_sapiens"]):
+    if c!="-": k+=1; pos[k]=i
+cols=[c for c in range(pos[84],pos[120]+1) if sum(A[r["tag"]][c] not in "-X" for r in G)>1]; at={pos[p]:p for p in ROLE}
+fig=plt.figure(figsize=(7.2,8.6)); ax=fig.add_axes([0.30,0.245,0.655,0.715]); y=0; names=list(dict.fromkeys(r["group"] for r in G))
+for gi,g in enumerate(names):
+    y0=y
+    for r in [r for r in G if r["group"]==g]:
+        ax.text(-1,y," ".join(r["tag"].split("__")[0].split("_"))+("*" if r["lacks_EGLN"] else ""),ha="right",va="center",fontsize=7,style="italic")
+        for j,c in enumerate(cols):
+            a=A[r["tag"]][c]; p=at.get(c); a="\u00b7" if a=="X" or (a=="-" and r["lacks_first_exon"] and c<pos[94]) else ("\u2013" if a=="-" else a)
+            ax.text(j,y,a,ha="center",va="center",fontsize=7,family="DejaVu Sans Mono",color=COL[ROLE[p]] if p else "#333",fontweight="bold" if p else "normal")
+        y+=1
+    ax.text(len(cols)+0.5,(y0+y-1)/2,g,rotation=90,ha="left",va="center",fontsize=7,color="#444")
+    if gi<len(names)-1: ax.axhline(y-0.1,color="#888",lw=0.6)
+    y+=0.8
 for j,c in enumerate(cols):
-    p=pos.get(c)
-    if p in ROLE:
-        ax.add_patch(Rectangle((j-0.5,-0.5),1,n,color=BG[ROLE[p]],lw=0,zorder=0))
-        ax.text(j,-0.9,str(p),ha="center",va="bottom",fontsize=6,rotation=90,color=COL[ROLE[p]])
-for r,(name,seq,isc) in enumerate(rows):
-    ax.text(-1.0,r,name,ha="right",va="center",fontsize=6.5 if not isc else 6.8,style="normal" if isc else "italic",fontweight="bold" if isc else "normal")
-    for j,a in enumerate(seq):
-        p=pos.get(cols[j]); col=COL[ROLE[p]] if p in ROLE else "#333"
-        ax.text(j,r,a,ha="center",va="center",fontsize=6.5,family="DejaVu Sans Mono",color=col,fontweight="bold" if (isc or p in ROLE) else "normal")
-sep=len(grpA)+0.5; ax.axhline(sep,color="#555",lw=0.6)
-ax.text(len(cols)+0.2,len(grpA)/2,"HIFα present",rotation=90,va="center",fontsize=6.5,color="#555")
-ax.text(len(cols)+0.2,sep+len(grpB)/2+0.5,"HIFα absent (trematodes)",rotation=90,va="center",fontsize=6.5,color="#555")
-ax.set_xlim(-0.6,len(cols)+0.8); ax.set_ylim(n-0.4,-2.2); ax.axis("off")
-fig.text(0.005,0.985,"a",fontsize=10,fontweight="bold",va="top"); fig.text(0.04,0.985,"Hydroxyl-binding residues are invariant; only position 110 changes in kind",fontsize=8,va="top")
-bx=fig.add_axes([0.33,0.02,0.62,0.19]); bx.axis("off")
-fig.text(0.005,0.255,"b",fontsize=10,fontweight="bold",va="top"); fig.text(0.04,0.255,"Contacts of each pocket residue with the HIF-1α degron (PDB 1LM8)",fontsize=8,va="top")
-for i,r in ct.iterrows():
-    y=0.94-i*0.145; c=COL[r.role]
-    bx.text(0.0,y,f"{r.aa}{r.pos}",color=c,fontsize=7,fontweight="bold",va="center",ha="right",transform=bx.transAxes)
-    bx.scatter([0.06],[y],s=30,transform=bx.transAxes,facecolor=c if r.role=="hydroxyl" else "white",edgecolor=c,lw=1.0)
-    bx.text(0.12,y,r.contact,color=c,fontsize=6.5,va="center",transform=bx.transAxes)
-fig.text(0.33,0.292,"orange, hydrogen bonds to the Hyp564 hydroxyl (Ser111, His115); purple, reads flanking residues (110);\nteal, other pocket contacts",fontsize=6,color="#555",va="top")
-for ext in ("pdf","svg","png"): fig.savefig(os.path.join(HERE,f"FigS5_VHL_pocket.{ext}"),dpi=300,facecolor="white")
+    p=at.get(c)
+    if p: ax.add_patch(Rectangle((j-0.5,-0.6),1,y-0.2,color=BG[ROLE[p]],lw=0,zorder=0)); ax.text(j,-0.9,str(p),ha="center",va="bottom",rotation=90,fontsize=7,color=COL[ROLE[p]])
+ax.set_xlim(-0.7,len(cols)); ax.set_ylim(y-0.5,-2.6); ax.axis("off")
+fig.text(0.01,0.975,"a",fontsize=10,fontweight="bold",va="top"); fig.text(0.01,0.222,"b",fontsize=10,fontweight="bold",va="top")
+bx=fig.add_axes([0.30,0.02,0.655,0.195]); bx.axis("off"); bx.set_xlim(0,1); bx.set_ylim(7,-0.7)
+for i,r in enumerate(ct):
+    c=COL[r["role"]]; bx.text(0.02,i,r["aa"]+r["pos"],color=c,fontsize=7,fontweight="bold",va="center",ha="right")
+    bx.scatter([0.06],[i],s=26,facecolor=c if r["role"]=="hydroxyl" else "white",edgecolor=c,lw=1)
+    bx.text(0.10,i,r["contact"].replace("flanking peptide ","flanking peptide, ").replace("hydroxyl of Hyp564","hydroxyl group of hydroxyproline 564"),color="#333",fontsize=7,va="center")
+fig.savefig(os.path.join(HERE,"FigS5_VHL_pocket.png"),dpi=300)

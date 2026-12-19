@@ -1,0 +1,58 @@
+Protein,Species,Group,Domain,Result,Catalytic_residues_H_D_H_R,Upstream_DNA_searched_bp,Evidence
+EGLN,Opisthorchis viverrini,Trematoda,"MYND zinc finger (PF01753, IPR002893)",absent,HDHR,60141,Pfam annotation of UniProt A0A075ACC6
+EGLN,Fasciolopsis buskii,Trematoda,"MYND zinc finger (PF01753, IPR002893)",absent,HDHR,,Pfam annotation of UniProt A0A8E0VKQ1
+EGLN,Calicophoron daubneyi,Trematoda,"MYND zinc finger (PF01753, IPR002893)",absent,HDHR,60018,Pfam annotation of UniProt A0ACE1DBA9
+EGLN,Opisthorchis felineus,Trematoda,"MYND zinc finger (PF01753, IPR002893)",absent,HDHR,58786,Pfam annotation of UniProt A0A4S2M271
+EGLN,Paragonimus heterotremus,Trematoda,"MYND zinc finger (PF01753, IPR002893)",absent,HDHR,58846,Pfam annotation of UniProt A0A8J4TJL6
+EGLN,Paragonimus skrjabini miyazakii,Trematoda,"MYND zinc finger (PF01753, IPR002893)",absent,HDHR,8084,Pfam annotation of UniProt A0A8S9Z0K0
+EGLN,Paragonimus westermani,Trematoda,"MYND zinc finger (PF01753, IPR002893)",absent,HDHR,58846,Pfam annotation of UniProt A0A8T0D2F7
+EGLN,Fasciola hepatica,Trematoda,"MYND zinc finger (PF01753, IPR002893)",absent,HDHR,58825,Pfam annotation of UniProt A0A4E0RDC5
+EGLN,Clonorchis sinensis,Trematoda,"MYND zinc finger (PF01753, IPR002893)",absent,HDHR,60141,Pfam annotation of UniProt H2KRL3
+EGLN,Fasciola gigantica,Trematoda,"MYND zinc finger (PF01753, IPR002893)",absent,HDHR,,Pfam annotation of UniProt A0A504Z6Y3
+EGLN,Echinostoma caproni,Trematoda,"MYND zinc finger (PF01753, IPR002893)",absent,HDHR,,Pfam annotation of UniProt A0A182ZZR0
+EGLN,Dicrocoelium dendriticum,Trematoda,"MYND zinc finger (PF01753, IPR002893)",absent,HDHR,60009,profile search of genome-derived sequence
+EGLN,Paragonimus kellicotti,Trematoda,"MYND zinc finger (PF01753, IPR002893)",absent,HDHR,27708,profile search of genome-derived sequence
+EGLN,Pleurogonius malaclemys,Trematoda,"MYND zinc finger (PF01753, IPR002893)",absent,HDHR,588,profile search of genome-derived sequence
+EGLN copy B (type 2),Parotoplana pacifica,Proseriata,"MYND zinc finger (PF01753, IPR002893)",present,,,"profile search of genome-derived sequence, contig JAUYWI010094442.1"
+EGLN copy B (type 2),Vannuccia rotundouncinata,Proseriata,"MYND zinc finger (PF01753, IPR002893)",present,,,"profile search of genome-derived sequence, contig JAUZNC010048734.1"
+EGLN copy B (type 2),Monocelis spectator,Proseriata,"MYND zinc finger (PF01753, IPR002893)",present,,,"profile search of genome-derived sequence, contig JAYMFX010233746.1"
+EGLN copy B (type 2),Minona dolichovesicula,Proseriata,"MYND zinc finger (PF01753, IPR002893)",present,,,"profile search of genome-derived sequence, contig JAYJLU010036015.1"
+EGLN copy B (type 2),Coelogynopora nodosa,Proseriata,"MYND zinc finger (PF01753, IPR002893)",present,,,"profile search of genome-derived sequence, contig JAUZND010003259.1"
+EGLN copy B (type 2),Invenusta paracnida,Proseriata,"MYND zinc finger (PF01753, IPR002893)",present,,,"profile search of genome-derived sequence, contig JAYRBW010105113.1"
+EGLN copy A (trematode-like),Parotoplana pacifica,Proseriata,"MYND zinc finger (PF01753, IPR002893)",not testable: N-terminus not recovered,,,"profile search of genome-derived sequence, contig JAUYWI010124393.1"
+EGLN copy A (trematode-like),Coelogynopora nodosa,Proseriata,"MYND zinc finger (PF01753, IPR002893)",not testable: N-terminus not recovered,,,"profile search of genome-derived sequence, contig JAUZND010032836.1"
+EGLN copy A (trematode-like),Invenusta paracnida,Proseriata,"MYND zinc finger (PF01753, IPR002893)",not testable: N-terminus not recovered,,,"profile search of genome-derived sequence, contig JAYRBW010110370.1"
+EGLN copy A (trematode-like),Vannuccia rotundouncinata,Proseriata,"MYND zinc finger (PF01753, IPR002893)",not testable: N-terminus not recovered,,,"profile search of genome-derived sequence, contig JAUZNC010005517.1"
+EGLN copy A (trematode-like),Monocelis spectator,Proseriata,"MYND zinc finger (PF01753, IPR002893)",not testable: N-terminus not recovered,,,"profile search of genome-derived sequence, contig JAYMFX010252746.1"
+EGLN copy A (trematode-like),Nematoplana nigrocapitula,Proseriata,"MYND zinc finger (PF01753, IPR002893)",not testable: N-terminus not recovered,,,"profile search of genome-derived sequence, contig JAUYWV010095759.1"
+EGLN copy A (trematode-like),Minona dolichovesicula,Proseriata,"MYND zinc finger (PF01753, IPR002893)",not testable: N-terminus not recovered,,,"profile search of genome-derived sequence, contig JAYJLU010270713.1"
+EGLN copy B (type 2),Nematoplana nigrocapitula,Proseriata,"MYND zinc finger (PF01753, IPR002893)",present,,,"profile search of genome-derived sequence, contig JAUYWV010128518.1"
+EGLN copy B (type 2),Nematoplana nigrocapitula,Proseriata,"MYND zinc finger (PF01753, IPR002893)",not testable: N-terminus not recovered,,,"profile search of genome-derived sequence, contig JAUYWV010034510.1"
+VHL,Calicophoron daubneyi,Trematoda,VHL beta domain (PF01847),present,,,"Pfam annotation and profile search, E = 5.7e-17"
+VHL,Fasciola gigantica,Trematoda,VHL beta domain (PF01847),present,,,"Pfam annotation and profile search, E = 1.5e-17"
+VHL,Fasciola hepatica,Trematoda,VHL beta domain (PF01847),present,,,"Pfam annotation and profile search, E = 4.0e-17"
+VHL,Opisthorchis felineus,Trematoda,VHL beta domain (PF01847),present,,,"Pfam annotation and profile search, E = 1.7e-17"
+VHL,Opisthorchis viverrini,Trematoda,VHL beta domain (PF01847),present,,,"Pfam annotation and profile search, E = 1.6e-17"
+VHL,Paragonimus heterotremus,Trematoda,VHL beta domain (PF01847),present,,,"Pfam annotation and profile search, E = 9.4e-18"
+VHL,Paragonimus skrjabini miyazakii,Trematoda,VHL beta domain (PF01847),present,,,"Pfam annotation and profile search, E = 5.6e-18"
+VHL,Clonorchis sinensis,Trematoda,VHL beta domain (PF01847),present,,,"Pfam annotation and profile search, E = 1.7e-17"
+VHL,Paragonimus westermani,Trematoda,VHL beta domain (PF01847),present,,,"Pfam annotation and profile search, E = 9.2e-18"
+VHL,Cardicola forsteri,Trematoda,VHL beta domain (PF01847),present,,,"profile search, E = 1.3e-15"
+VHL,Diplostomum huronense,Trematoda,VHL beta domain (PF01847),present,,,"profile search, E = 1.7e-07"
+VHL,Diplostomum indistinctum,Trematoda,VHL beta domain (PF01847),present,,,"profile search, E = 3.8e-08"
+VHL,Pleurogonius malaclemys,Trematoda,VHL beta domain (PF01847),present,,,"profile search, E = 1.5e-07"
+VHL,Echinostoma caproni,Trematoda,VHL beta domain (PF01847),present,,,"profile search, E = 2.4e-13"
+VHL,Phyllodistomum umblae,Trematoda,VHL beta domain (PF01847),present,,,"profile search, E = 1.4e-18"
+VHL,Paragonimus kellicotti,Trematoda,VHL beta domain (PF01847),present,,,"profile search, E = 6.4e-18"
+VHL,Fasciolopsis buskii,Trematoda,VHL beta domain (PF01847),present,,,"profile search, E = 1.5e-07"
+VHL,Dicrocoelium dendriticum,Trematoda,VHL beta domain (PF01847),present,,,"profile search, E = 7.8e-16"
+VHL,Coelogynopora nodosa,Proseriata,VHL beta domain (PF01847),present,,,"profile search, E = 1.2e-18"
+VHL,Vannuccia rotundouncinata,Proseriata,VHL beta domain (PF01847),present,,,"profile search, E = 1.3e-16"
+VHL,Monocelis spectator,Proseriata,VHL beta domain (PF01847),present,,,"profile search, E = 9.8e-17"
+VHL,Invenusta paracnida,Proseriata,VHL beta domain (PF01847),present,,,"profile search, E = 8.0e-18"
+VHL,Minona dolichovesicula,Proseriata,VHL beta domain (PF01847),present,,,"profile search, E = 1.0e-16"
+VHL,Prostheceraeus crozeri,Polycladida,VHL beta domain (PF01847),present,,,"profile search, E = 1.1e-23"
+VHL,Pseudoceros maximus,Polycladida,VHL beta domain (PF01847),present,,,"profile search, E = 2.2e-20"
+VHL,Pseudobiceros splendidus,Polycladida,VHL beta domain (PF01847),present,,,"profile search, E = 4.2e-22"
+VHL,Nematoplana nigrocapitula,Proseriata,VHL beta domain (PF01847),present,,,"profile search, E = 1.1e-17"
+VHL,Parotoplana pacifica,Proseriata,VHL beta domain (PF01847),present,,,"profile search, E = 4.3e-19"

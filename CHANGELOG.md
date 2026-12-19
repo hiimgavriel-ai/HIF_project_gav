@@ -81,3 +81,8 @@
 **Still to do**
 - `data/bhlhpas_presence_absence_v2.csv` and `data/taxon_accession_table.csv` are the older 109-species tables.
 - Summary figure, Q4 and Q8 tables and `manuscript/` drafts predate this round.
+
+## Round 8 (19 Dec 2026): domain check, outgroups, supplementary figures
+- `analysis/13_egln_vhl_domains/`: all 28 flatworm VHLs have the beta-domain; all 14 trematode EGLNs lack the MYND zinc finger; proseriate copy B has it.
+- `analysis/14_spiralian_outgroups/`: no HIFa in 26 rotifer and acanthocephalan genomes; HIFa in 2 of 30 gastrotrich genomes. **HIFa loss is not unique to flatworms, but it was not shared with gastrotrichs.** The manuscript no longer calls it the first phylum-wide case.
+- Fig S3: *Phyllodistomum* label corrected (three premature stops). Fig S5: all 18 trematodes, proseriates and polyclads; pocket statistic recomputed with incomplete gene models masked. Fig S6: redrawn for spiralians. Old PDF and SVG versions of these three removed.

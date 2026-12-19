@@ -1,0 +1,31 @@
+species,order,source,assembly_Mb,marker_genes_of_45,HIFa,EGLN,VHL,ADO,best_E_HIFa,best_E_EGLN,best_E_VHL,best_E_ADO,note
+Anandrodasys agadasys,Macrodasyida,Wallnoefer et al. 2026,82,45,no,no,yes,yes,-,-,3e-10,2e-04,"one 45-residue PAS fragment (E = 0.004), family unresolved"
+Aspidiophorus sp.,Chaetonotida,Wallnoefer et al. 2026,179,45,no,no,yes,yes,-,-,2e-11,3e-08,
+Aspidiophorus tentaculatus,Chaetonotida,Wallnoefer et al. 2026,115,45,no,no,yes,yes,-,-,1e-07,1e-16,
+Chaetonotus apolemmus,Chaetonotida,Wallnoefer et al. 2026,79,44,no,no,yes,yes,-,-,4e-08,1e-12,
+Chaetonotus neptuni,Chaetonotida,Wallnoefer et al. 2026,133,44,no,no,yes,yes,-,-,6e-06,8e-15,
+Chaetonotus sp.,Chaetonotida,Wallnoefer et al. 2026,91,45,no,no,yes,yes,-,-,1e-09,1e-11,
+Crasiella sp.,Macrodasyida,Wallnoefer et al. 2026,157,45,no,no,no,yes,-,-,-,1e-10,
+Dasydytes carvalhoae,Chaetonotida,Wallnoefer et al. 2026,145,45,no,no,yes,yes,-,-,5e-10,4e-08,
+Heteroxenotrichula squamosa,Chaetonotida,Wallnoefer et al. 2026,88,45,no,no,no,yes,-,-,-,9e-16,
+Lepidochaetus zelinkai,Chaetonotida,Wallnoefer et al. 2026,219,45,no,no,no,yes,-,-,-,2e-12,
+Lepidodermella sp.,Chaetonotida,Wallnoefer et al. 2026,84,45,no,no,yes,yes,-,-,1e-08,3e-12,
+Litigonotus ghinii,Chaetonotida,Wallnoefer et al. 2026,81,45,no,no,yes,yes,-,-,2e-11,5e-09,HIFa-like hit belongs to a separate gastrotrich PAS gene (tree)
+Macrodasys meristocytalis,Macrodasyida,Wallnoefer et al. 2026,55,45,no,no,yes,yes,-,-,1e-12,2e-24,
+Mesodasys sp.,Macrodasyida,Wallnoefer et al. 2026,469,45,no,no,yes,yes,-,-,5e-07,8e-17,"one PAS fragment, closest to trachealess (E = 0.002)"
+Musellifer delamarei,Chaetonotida,Wallnoefer et al. 2026,94,45,no,no,no,no,-,-,-,-,"HIFa-like hit belongs to the same separate PAS gene as in Musellifer sp.; one ADO exon just below the cut-off (E = 0.002), very fragmented assembly"
+Musellifer sp.,Chaetonotida,Wallnoefer et al. 2026,57,45,no,no,no,yes,-,-,-,6e-04,HIFa-like hit belongs to a separate gastrotrich PAS gene (tree)
+Neodasys sp.,Neodasys (sister to Macrodasyida),Wallnoefer et al. 2026,96,45,yes,no,yes,yes,2e-08,-,1e-06,9e-09,"HIFa bHLH exon with one in-frame stop (about 6 reads, not all agree) and two PAS-B pieces; function unresolved"
+Paradasys sp.,Macrodasyida,Wallnoefer et al. 2026,74,45,no,no,no,yes,-,-,-,3e-29,
+Paraturbanella pallida,Macrodasyida,Wallnoefer et al. 2026,130,45,no,no,no,yes,-,-,-,5e-06,
+Pleurodasys incomptus,Macrodasyida,Wallnoefer et al. 2026,172,45,yes,yes,yes,yes,3e-08,2e-15,6e-13,7e-24,"HIFa on two contigs (bHLH; PAS-A, linker, PAS-B); EGLN catalytic domain with HxD motif on NODE_13684; exon with second iron-binding histidine not recovered"
+Polymerurus nodicaudus,Chaetonotida,Wallnoefer et al. 2026,132,43,no,no,yes,yes,-,-,8e-11,1e-07,
+Redudasys fornerise,Macrodasyida,Wallnoefer et al. 2026,156,45,no,no,yes,yes,-,-,2e-09,2e-10,
+Setopus sp.,Chaetonotida,Wallnoefer et al. 2026,76,45,no,no,yes,yes,-,-,8e-15,7e-10,
+Stylochaeta sp.,Chaetonotida,Wallnoefer et al. 2026,248,45,no,no,yes,yes,-,-,5e-11,7e-07,
+Thaidasys tongiorgii,Macrodasyida,Wallnoefer et al. 2026,139,45,no,no,no,yes,-,-,-,4e-13,
+Turbanella ambronensis,Macrodasyida,Wallnoefer et al. 2026,100,45,no,no,no,yes,-,-,-,6e-13,
+Urodasys acanthostylis,Macrodasyida,Wallnoefer et al. 2026,116,45,no,no,yes,yes,-,-,9e-09,1e-28,
+Urodasys bifidostylis,Macrodasyida,Wallnoefer et al. 2026,131,45,no,no,yes,yes,-,-,2e-10,9e-26,"MYND finger only, not EGLN"
+Xenotrichula intermedia,Chaetonotida,Wallnoefer et al. 2026,125,45,no,no,yes,yes,-,-,6e-14,3e-22,HIFa-like hits belong to a separate gastrotrich PAS gene (tree)
+Lepidodermella squamata,Chaetonotida,GCA_047495785.1,121,45,no,no,yes,yes,-,-,1e-11,2e-11,genome checked earlier

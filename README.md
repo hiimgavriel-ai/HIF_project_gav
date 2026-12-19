@@ -5,6 +5,7 @@ Code for the figures and analyses of the bHLH-PAS / HIF-pathway survey across 10
 ## Layout
 - `analysis/` — the calling + phylogenetics pipeline (run in order 01 → 04). See `analysis/README_analysis.md`.
 - `analysis/10_vhl_egln_genome_search/`, `11_origin_tests/`, `12_catenulid_transcriptome/` — Round 7 analyses, each with its own README.
+- `analysis/13_egln_vhl_domains/`, `14_spiralian_outgroups/` — Round 8 analyses, each with its own README.
 - `figures/figure1_bhlhpas/` — Fig 1: bHLH-PAS presence/absence matrix + family tree (108 species).
 - `figures/figure2_vhl_egln/` — Fig 2: VHL & EGLN presence/absence strips + collapsed gene trees (108 species).
 - `figures/figure3_combined/` — Fig 3: loss tree + VHL/EGLN microsynteny.

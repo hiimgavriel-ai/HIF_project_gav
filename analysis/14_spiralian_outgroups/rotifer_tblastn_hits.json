@@ -1,0 +1,4575 @@
+[
+{
+"acc": "GCA_055470365.1",
+"species": "Echinorhynchus truttae",
+"clade": "Acanthocephala",
+"markers": 45,
+"hits": {
+"HIFa": [
+{
+"q": "HIFa_oyster",
+"loc": "JBTYIT010000359.1:41930-41628",
+"E": "8.12e-09",
+"bits": 60.1,
+"seq": "DSFLLYLNELGRVMYVSESVRTVLGTAQFDLIGHNIFSFTHEEDRNLLTLKLAAFFSNDCEQRRSSPEHRTDSFIVRLKCTSERRIATSSSIKMSSA-YKVV",
+"best_matches": [
+"NP_001292266.1 hypoxia-inducible factor 1-alpha-like [Crassostrea gigas]",
+"NP_001138129.1 uncharacterized protein Dmel_CG45051 [Drosophila melanogaster]",
+"NP_001287599.1 uncharacterized protein Dmel_CG45051 [Drosophila melanogaster]"
+]
+}
+],
+"EGLN": [],
+"VHL": [],
+"ADO": [
+{
+"q": "ADO_oyster",
+"loc": "JBTYIT010000383.1:165251-165730",
+"E": "9.97e-18",
+"bits": 82.8,
+"seq": "PSNYMPILSDAASFSIGLFVVRKGKRIPLHDHPNMFGFIKCIKGHINVRSFTKLIVDCDTY--KQETL----ITLSSQNATQSVA--------TLDPVYQNIHEIDSPVED-SAFVDILCPPYNTKLSIYQMFTDYVFQRPACTCNYYEAFK--------QDEMNEIYKLKRLKSIPD--DYWTD",
+"best_matches": [
+"XP_011417773.2 2-aminoethanethiol dioxygenase [Crassostrea gigas]",
+"XP_009059073.1 hypothetical protein LOTGIDRAFT_123657 [Lottia gigantea]",
+"XP_013383160.1 2-aminoethanethiol dioxygenase [Lingula anatina]"
+]
+}
+],
+"ARNT": [
+{
+"q": "ARNT_oyster",
+"loc": "JBTYIT010000445.1:1031166-1031360",
+"E": "1.11e-15",
+"bits": 82.4,
+"seq": "YCHKTSYSSRFIRENHCAIERRRRIKMASYFSELCDTVPSCGRLSKKPDKLTVLRMATQHVLEMR",
+"best_matches": [
+"XP_011419461.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Crassost",
+"XP_011419460.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Crassost",
+"XP_011419459.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Crassost"
+]
+}
+]
+}
+},
+{
+"acc": "GCA_051530055.1",
+"species": "Neoechinorhynchus agilis",
+"clade": "Acanthocephala",
+"markers": 45,
+"hits": {
+"HIFa": [],
+"EGLN": [],
+"VHL": [],
+"ADO": [
+{
+"q": "ADO_Lingula",
+"loc": "JBMGUZ010000074.1:9010-9432",
+"E": "6.49e-19",
+"bits": 86.3,
+"seq": "FSISLFLIRRGNSIPLHDHPQMFGLIRCLHGDITIQSFTT---DDI--------------LHRSEIIEVKKESLVKLDPDDPEKSISALEPNLRNIHEVSSPSQDGVFLDILSPPYSTAESWNIFKPQRICQYFKEIETNEKVSKLRKLKFV--------PVNYWT",
+"best_matches": [
+"XP_013383160.1 2-aminoethanethiol dioxygenase [Lingula anatina]",
+"XP_011417773.2 2-aminoethanethiol dioxygenase [Crassostrea gigas]",
+"NP_648176.1 uncharacterized protein Dmel_CG7550 [Drosophila melanogaster]"
+]
+},
+{
+"q": "ADO_oyster",
+"loc": "CM121342.1:13891229-13891588",
+"E": "5.44e-16",
+"bits": 77.4,
+"seq": "SISLFLIRRGNGIPLHDHPQMFGLIRCLHGDITIQSFTTDDI-------------LHRFEIIEVKKESLVKLDPDDPERSISALEPNLRNIHEVSSPSQDGVVLDILSPPYSIAESWNILKRQRICQYFKEIE",
+"best_matches": [
+"XP_011417773.2 2-aminoethanethiol dioxygenase [Crassostrea gigas]",
+"XP_013383160.1 2-aminoethanethiol dioxygenase [Lingula anatina]",
+"NP_648176.1 uncharacterized protein Dmel_CG7550 [Drosophila melanogaster]"
+]
+}
+],
+"ARNT": [
+{
+"q": "ARNT_Lingula",
+"loc": "CM121342.1:11559242-11558694",
+"E": "3.73e-22",
+"bits": 102.0,
+"seq": "RENHCEIERRRRVKMTSLFSELCDAVPACSHLSRRPDKLTILRMAAQLVNKIKGTNLLFPKNLIASFFKQSVGNS*TNNK**PSCMKY*SIFFMLTSSFKVTGGFITVIECENGTILFHSRSELILKDTIVSLCQS*LQS*SINQKP---ISSSVYSLIHPDDIAPMRQFLN--EPETSMNRVELKNG",
+"best_matches": [
+"XP_013385136.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Lingula ",
+"XP_013385138.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Lingula ",
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]"
+]
+}
+]
+}
+},
+{
+"acc": "GCA_012934845.2",
+"species": "Pomphorhynchus laevis",
+"clade": "Acanthocephala",
+"markers": 45,
+"hits": {
+"HIFa": [
+{
+"q": "HIFa_Lingula",
+"loc": "WNNJ02002922.1:73404-73571",
+"E": "4.04e-07",
+"bits": 57.0,
+"seq": "RKAKSRIAAKNRRRNENFAFQELAKVIPLSTSVTSLLDKASVIRITVAYLKTREII",
+"best_matches": [
+"XP_016877073.1 neuronal PAS domain-containing protein 3 isoform X7 [Homo sapiens]",
+"XP_011535369.1 neuronal PAS domain-containing protein 3 isoform X8 [Homo sapiens]",
+"XP_016877072.1 neuronal PAS domain-containing protein 3 isoform X3 [Homo sapiens]"
+]
+}
+],
+"EGLN": [],
+"VHL": [],
+"ADO": [
+{
+"q": "ADO_Lingula",
+"loc": "WNNJ02000543.1:163176-162628",
+"E": "4.43e-21",
+"bits": 94.7,
+"seq": "NLTNLIKSVMGILNNGSLQLSSKSKM-EIISALKPITKQDVNLSIFKPTTPVSNQNKNIYI--NSPAPVLWMNILSAKLLSISVFVLRPDQRIPLHDHPGMYGFLKCIHGSLTIEAFT--PKETV--KSDLFICESLPPYNIN------------VENNKVAVLDPSHGNIHQVIGASSPSAFIDVLIPPY--APIKRKCNYFE",
+"best_matches": [
+"XP_013383160.1 2-aminoethanethiol dioxygenase [Lingula anatina]",
+"XP_009059073.1 hypothetical protein LOTGIDRAFT_123657 [Lottia gigantea]",
+"XP_011417773.2 2-aminoethanethiol dioxygenase [Crassostrea gigas]"
+]
+}
+],
+"ARNT": [
+{
+"q": "ARNT_oyster",
+"loc": "WNNJ02000876.1:120444-120596",
+"E": "1.86e-13",
+"bits": 77.0,
+"seq": "ENHCEIERRRRIKMASYFNDLCEMIPACFHLSKRPDKLTILKMATNHISNL",
+"best_matches": [
+"XP_011419462.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Crassost",
+"XP_011419461.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Crassost",
+"XP_011419460.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Crassost"
+]
+}
+]
+}
+},
+{
+"acc": "GCA_905250025.1",
+"species": "Adineta ricciae",
+"clade": "Bdelloidea",
+"markers": 45,
+"hits": {
+"HIFa": [
+{
+"q": "HIFa_HIF1A",
+"loc": "CAJNOJ010000244.1:98889-98209",
+"E": "5.22e-28",
+"bits": 124.0,
+"seq": "LDGFLFVVSPDGKIMYISETASTHLGLSQVELTGNSIYEYIHPIDHEEMAAVLTAPLPSYSQTICANG-EYEIERSFFIRMKCVLAK--RNAGLTASGFKVIHCSGYLKVKQFNLDTLSCYGSTTNNENC-YQNVG---LIAYGYSLPSCSITEIRLYSNMFMFRAGQDLKLLFLDSRCVIQSF*KSIG*YRSIYFRCFDRVAQITGYEPQDLVDRTLYHYVHTQDLMALRWAH",
+"best_matches": [
+"XP_013414169.1 single-minded homolog 2 isoform X3 [Lingula anatina]",
+"XP_013414166.1 single-minded homolog 2 isoform X3 [Lingula anatina]",
+"XP_016883931.1 single-minded homolog 2 isoform X2 [Homo sapiens]"
+]
+},
+{
+"q": "HIFa_Lottia",
+"loc": "CAJNOJ010000129.1:124282-124794",
+"E": "4.75e-36",
+"bits": 118.0,
+"seq": "LDGFLFVIGPDGKIMYISETASTHLGLSQVELTGNSIYEYIHPIDHEEMANVLTAPIPTYCVNNSEYEI-ERSFFIRMKCVLPK--RNAGLTSSGFKVIHCSGYLKVKQFNLDTLSCYGPTNNINSSEGCYQNVGLVAYGYSLPSCSITEIRLHSNMFMFRAGQDMKLLFLDSR",
+"best_matches": [
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"NP_001361698.1 single-minded homolog 1 [Homo sapiens]",
+"NP_005060.1 single-minded homolog 2 long isoform [Homo sapiens]"
+]
+},
+{
+"q": "HIFa_Lottia",
+"loc": "CAJNOJ010000092.1:102153-102332",
+"E": "8.28e-11",
+"bits": 65.5,
+"seq": "NNDDRKAKSRVAAKHRRSAENKEFTDLSKLLPLQQQIAAQLDKASIIRLTISYLRLHEFL",
+"best_matches": [
+"NP_001261207.1 trachealess, isoform D [Drosophila melanogaster]",
+"NP_001261208.1 trachealess, isoform E [Drosophila melanogaster]",
+"NP_001261210.1 trachealess, isoform G [Drosophila melanogaster]"
+]
+},
+{
+"q": "HIFa_HIF3A",
+"loc": "CAJNOJ010000015.1:731571-731948",
+"E": "7.36e-04",
+"bits": 45.1,
+"seq": "LYEVVHVSGYIRNLSTHHPSSSTNNNQVAFVGIARV-----QNSLAANVNDLTAHPLTTMNSVTTEFTCRCHPDTGEVLFIDQRCTSIIGYESQELLHKSIYELIHPNDQMNFQELFKRTVTPSKDLTDAP",
+"best_matches": [
+"XP_011419459.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Crassost",
+"XP_011419461.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Crassost",
+"NP_055677.3 aryl hydrocarbon receptor nuclear translocator 2 [Homo sapiens]"
+]
+}
+],
+"EGLN": [
+{
+"q": "EGLN_Lingula",
+"loc": "CAJNOJ010000378.1:11920-12078",
+"E": "5.81e-04",
+"bits": 44.3,
+"seq": "CEICGKTAS-RMCAKCRVTYYCSEEHQATDSNGIHDKICSTLATIRAKQPFLPS",
+"best_matches": [
+"XP_011434471.1 zinc finger MYND domain-containing protein 12 [Crassostrea gigas]",
+"XP_009058761.1 hypothetical protein LOTGIDRAFT_123333 [Lottia gigantea]",
+"XP_013404320.1 zinc finger MYND domain-containing protein 12 [Lingula anatina]"
+]
+},
+{
+"q": "EGLN_Lingula",
+"loc": "CAJNOJ010000049.1:166824-166666",
+"E": "5.89e-04",
+"bits": 44.3,
+"seq": "CEICGKTAS-RICTKCRVTYYCSEEHQATDSNGIHDKICSTLATIRAKQPFLPS",
+"best_matches": [
+"XP_011434471.1 zinc finger MYND domain-containing protein 12 [Crassostrea gigas]",
+"XP_009058761.1 hypothetical protein LOTGIDRAFT_123333 [Lottia gigantea]",
+"XP_013405282.1 zinc finger MYND domain-containing protein 12-like [Lingula anatina]"
+]
+}
+],
+"VHL": [],
+"ADO": [
+{
+"q": "ADO_oyster",
+"loc": "CAJNOJ010002527.1:45-374",
+"E": "3.46e-22",
+"bits": 91.3,
+"seq": "NAPVFYMKVYEDKIISVGIFIIKSHHRIPLHDHPHMFGLIKVLDGHGHLNAY--------------NVLFEKNANELVCTQHVSSSISCQSETAVLYPNQSNIHEIYASDDDHCAFLDILSPPY",
+"best_matches": [
+"XP_011417773.2 2-aminoethanethiol dioxygenase [Crassostrea gigas]",
+"XP_009059073.1 hypothetical protein LOTGIDRAFT_123657 [Lottia gigantea]",
+"XP_013383160.1 2-aminoethanethiol dioxygenase [Lingula anatina]"
+]
+},
+{
+"q": "ADO_Lingula",
+"loc": "CAJNOJ010002739.1:272-9",
+"E": "2.05e-06",
+"bits": 47.8,
+"seq": "ARQTFANLLSTEEPKSNPSEQIESIKRLMNKITKYEVNFTLFDHIHTNERLSPVEERNLEKFLKSNAPVFYMKVYEDKIISVGIFIIK",
+"best_matches": [
+"XP_013383160.1 2-aminoethanethiol dioxygenase [Lingula anatina]",
+"XP_011417773.2 2-aminoethanethiol dioxygenase [Crassostrea gigas]",
+"XP_009059073.1 hypothetical protein LOTGIDRAFT_123657 [Lottia gigantea]"
+]
+}
+],
+"ARNT": [
+{
+"q": "ARNT_Lingula",
+"loc": "CAJNOJ010000030.1:548610-549020",
+"E": "1.16e-82",
+"bits": 166.0,
+"seq": "DKEKQARENHCEIERRRRIKMATYFAELCDMVPACSNLARKPDKLTILRMAAQFMKTLRTNNNSLSLNPSQVPQQQQLDLHKPSFLNDQELKYLMVESCDAFLFALNCDNLRIIYISDAIQHVLSYTCQDWYSRYFY",
+"best_matches": [
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula ",
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]"
+]
+},
+{
+"q": "ARNT_Lingula",
+"loc": "CAJNOJ010000019.1:109547-109957",
+"E": "9.01e-84",
+"bits": 165.0,
+"seq": "DKEKQARENHCEIERRRRIKMATYFAELCDMVPACSNLARKPDKLTILRMAAQFMKTLRTNNNSLSLNPSQVPQQQQLDLHKPSFLNDQELKYLMVESCDAFLFALNCDNLRIIYISDAIQHILSYTCQDWYSRYFY",
+"best_matches": [
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula ",
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]"
+]
+},
+{
+"q": "ARNT_Lingula",
+"loc": "CAJNOJ010000015.1:730754-731200",
+"E": "2.87e-40",
+"bits": 160.0,
+"seq": "DRGKQARENHCEIERRRRVKMATYFTELCDMVPTCSNLARKPDKLTILRMAAQFMKTLRANNHLLSSNAITTAQQQDSHKPSFLNDQELKYIMVESCDAFLFALDCDNLHVIYVSDAIQHILSYACQDWYSKYFFGMM----IILKREQRKTT",
+"best_matches": [
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula ",
+"XP_013385136.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Lingula "
+]
+},
+{
+"q": "ARNT_Lingula",
+"loc": "CAJNOJ010000092.1:211946-211554",
+"E": "1.10e-78",
+"bits": 159.0,
+"seq": "DRGKQARENHCEIERRRRVKMATYFTELCDMVPTCSNLARKPDKLTILRMAAQFMKTLRANNHLLASNTITTAQQQDSHKPSFLNDQELKYLMMESCDAFLFALDCDNLHVIYVSDAIQHILSYACQDWYS",
+"best_matches": [
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula ",
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]",
+"XP_011419460.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Crassost"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "CAJNOJ010000002.1:1431720-1432664",
+"E": "7.71e-15",
+"bits": 80.5,
+"seq": "REKHTQVEAQRRALEKAHFRELSTLISDRNDSKSAKLHHLDLLKIAAKQITEMNARHK---HDPLRPSNLTDSELNFLTIEASNSFLFVTTVESASFCVIRVTDSINRVLNATPEQWLGHNFLSFIHPEDVLRIQSQL-------------------------VSLNQRVGIKIHFDCRIKQGNSDSYSSVNV---------------DGTTKILDHSLTPLQTNAPGIL-----------------AFIGICHLPLITKYSETNMSIYKNPQLFTFRCRCSPHDWKIFLIDRSVSTLPSTSCDTFRHKSILDFIAKQDQAHVHQTLLRSTTTATDETISCHFIYPNNQSLIPMTLEIKSFFNPVLHRADFIELT",
+"best_matches": [
+"NP_731308.1 tango, isoform A [Drosophila melanogaster]",
+"NP_001262397.1 tango, isoform B [Drosophila melanogaster]",
+"NP_524168.2 cycle [Drosophila melanogaster]"
+]
+},
+{
+"q": "ARNT_Lottia",
+"loc": "CAJNOJ010000244.1:98886-98218",
+"E": "4.70e-10",
+"bits": 63.2,
+"seq": "DGFLFVVSPD-GKIMYISETASTHLGLSQVELTGNSIYEYIHPIDHEEMAAVLTAP--------LPSYSQTICANGEYE-------IERSFFIRMKC---------------VLAKRNAGLTASG--FKVIHCSGYLK-VKQFNLDTLSCYGSTTNNENCYQNVGLIAYGY----SLPSCSITEIRLYSNMFMFRAGQDLKLLFLDSRCVIQSF*KSIG*YRSIYFRCFDRVAQITGYEPQDLVDRTLYHYVHTQDLMALR",
+"best_matches": [
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"NP_001361698.1 single-minded homolog 1 [Homo sapiens]",
+"NP_033664.2 single-minded homolog 2 short isoform [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_Hs",
+"loc": "CAJNOJ010000053.1:479946-479449",
+"E": "1.29e-08",
+"bits": 60.8,
+"seq": "SNDNKRRNSHDDSDTSDGDERPVRGKQPGNPKQHRRIEERRRKFEQKLLEELKSLVSSVQ-FGQTTAKLTQLNVLQIAKDLIEEIDTRNGNQQLLPSYLTAEEDQFLNFEVNNTFMFSVTIQDGIFRILNVNDSIERILDFKPEQWIDQDFLSFVHPNDAHLVRNQI",
+"best_matches": [
+"NP_001337153.1 aryl hydrocarbon receptor nuclear translocator isoform 7 [Homo sapiens]",
+"XP_047276665.1 aryl hydrocarbon receptor nuclear translocator isoform X14 [Homo sapiens]",
+"XP_016856781.1 aryl hydrocarbon receptor nuclear translocator isoform X8 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_Hs",
+"loc": "CAJNOJ010000037.1:338653-338808",
+"E": "2.05e-07",
+"bits": 57.0,
+"seq": "RISHSEIERRRREKMNRYIDEIAQLLPIDA--AKKLDKLTVLKVAVETIKYLKG",
+"best_matches": [
+"XP_016873227.1 basic helix-loop-helix ARNT-like protein 1 isoform X1 [Homo sapiens]",
+"XP_011518407.2 basic helix-loop-helix ARNT-like protein 1 isoform X2 [Homo sapiens]",
+"XP_024304290.1 basic helix-loop-helix ARNT-like protein 1 isoform X7 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "CAJNOJ010000129.1:124285-124842",
+"E": "4.62e-07",
+"bits": 55.5,
+"seq": "DGFLFVIGPD-GKIMYISETASTHLGLSQVELTGNSIYEYIHPIDHEEMANVLTA----------PIPTYCVNNSEYE--------IERSFFIRMKC--------------VLPKRNA-GLTSSG--FKVIHCSGYLKVKQFNLDTLSCYGPTNNINSSEGCYQNVGLVAYGY-SLPSCSITEIRLHSNM--FMFRAGQDMKLLFLDSR*VNDQFLLIY*LTNLL",
+"best_matches": [
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"NP_001361698.1 single-minded homolog 1 [Homo sapiens]",
+"NP_005060.1 single-minded homolog 2 long isoform [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "CAJNOJ010000092.1:102609-102782",
+"E": "6.61e-04",
+"bits": 45.1,
+"seq": "KSLDGFIFALSSD-GRILYISESVSSSLGLSMVEMTGNFIFNYLHEDDKKVFADALGFE",
+"best_matches": [
+"XP_013394282.1 protein trachealess [Lingula anatina]",
+"XP_009061621.1 hypothetical protein LOTGIDRAFT_127403, partial [Lottia gigantea]",
+"NP_001261210.1 trachealess, isoform G [Drosophila melanogaster]"
+]
+}
+]
+}
+},
+{
+"acc": "GCA_905250065.1",
+"species": "Adineta steineri",
+"clade": "Bdelloidea",
+"markers": 45,
+"hits": {
+"HIFa": [
+{
+"q": "HIFa_HIF1A",
+"loc": "CAJNON010000233.1:126042-126857",
+"E": "1.19e-33",
+"bits": 142.0,
+"seq": "LDGFLFVVGPDGKIMYISETASTHLGLSQVELTGNSIYEYIHPVDHEEMANVLTAPLPTYCTNNSEYEIERSFFIRMKCVLAK--RNAGLTASGFKVIHCSGYLKVKQFNLDTISCYGSTNNVNSTDGGGCYQNVGLVAYGYSIPSCSITEIRLHSNMFMFRAGQDLKLLFLDSR**EKQKLNN*FEKKIFLFRVLQITGYEPQDLVDRSLYHYVHTQDLMALRWAHQVCMYLEKIDGFIFHGLKFIYLFLVLTKGQVTTRYYRFLAKNGGWIW",
+"best_matches": [
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"NP_001361698.1 single-minded homolog 1 [Homo sapiens]",
+"XP_013414169.1 single-minded homolog 2 isoform X3 [Lingula anatina]"
+]
+},
+{
+"q": "HIFa_HIF1A",
+"loc": "CAJNON010000616.1:56505-56855",
+"E": "4.93e-20",
+"bits": 98.6,
+"seq": "LDGFLFVVSPDGKIMYISETASTHLGLSQVELTGNSIYEYIHPIDHEEMANVLTAPLPTYSQTLCANG-EYEIERSFFIRMKCVLAK--RNAGLTTNGFKVIHCSGYLKIKQFNFDTISC",
+"best_matches": [
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"NP_001361698.1 single-minded homolog 1 [Homo sapiens]",
+"NP_033664.2 single-minded homolog 2 short isoform [Homo sapiens]"
+]
+},
+{
+"q": "HIFa_HIF3A",
+"loc": "CAJNON010000514.1:3925-3728",
+"E": "5.39e-10",
+"bits": 65.1,
+"seq": "RSNNDDRKAKSRVAAKHRRSAENKEFTDLSKLLPLQQQIAAQLDKASIIRLTISYLRLHEFLLHGD",
+"best_matches": [
+"NP_001261207.1 trachealess, isoform D [Drosophila melanogaster]",
+"NP_001261208.1 trachealess, isoform E [Drosophila melanogaster]",
+"NP_001261210.1 trachealess, isoform G [Drosophila melanogaster]"
+]
+},
+{
+"q": "HIFa_HIF1A",
+"loc": "CAJNON010000573.1:2468-2647",
+"E": "3.48e-05",
+"bits": 50.1,
+"seq": "TKGQVTTRYYRFLTRNGGWIWSKYLFNFY*I*FILILVQSYATLVHNSRSSRPEVIVSVN",
+"best_matches": [
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"NP_001361698.1 single-minded homolog 1 [Homo sapiens]",
+"XP_013414163.1 single-minded homolog 2 isoform X1 [Lingula anatina]"
+]
+},
+{
+"q": "HIFa_EPAS1",
+"loc": "CAJNON010000267.1:28641-28111",
+"E": "4.95e-05",
+"bits": 49.7,
+"seq": "RRRRVKMATYFAELCDMVPACSNLARKPDKLTILRMAAQFMKNLRANNNSLSLNSTQVPQQDLHKPSFLNDQELKYLMIESCDAFLFALNCDNLRIIYISDAIQQILSYTCQDWYSRYFYGIKDFKILNISHCMFLFSILDFVHPDDVEKVREQLNLQSQDGSPNGGAGGRVLDLKT",
+"best_matches": [
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula ",
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]"
+]
+}
+],
+"EGLN": [
+{
+"q": "EGLN_oyster",
+"loc": "CAJNON010000144.1:8623-8495",
+"E": "6.61e-04",
+"bits": 44.3,
+"seq": "CRCCGISNALHVCSKCKQARYCTKECQTMDWKLYEHKLICKKL",
+"best_matches": [
+"NP_071334.1 egl nine homolog 1 isoform 1 [Homo sapiens]",
+"NP_001364189.1 egl nine homolog 1 isoform 2 [Homo sapiens]",
+"XP_034299516.1 uncharacterized protein LOC105324660 isoform X1 [Crassostrea gigas]"
+]
+}
+],
+"VHL": [],
+"ADO": [
+{
+"q": "ADO_Lingula",
+"loc": "CAJNON010000501.1:68677-67997",
+"E": "3.61e-25",
+"bits": 105.0,
+"seq": "ARQTFSNLLSNNDHNLNQNDHIDSLKRLMNKITKYDLNFTLFDNIQNTSSLNTIDEKNLEKFLKSNAPVFYMKLYEDKIISVGIFIIKSHHRIPLHDHPHMFGLIKVLDGHGHLNAYNVLFEKD-----------------SSELICTK-HTSTTINSQSETAVIYPNQSNIHEIYAINNEHCAFLDILSPPYSNEND---CTCYIAIPSSQSTTDIN-DNERNYILKRIFDDEYYTESLQYTGPTISL",
+"best_matches": [
+"XP_013383160.1 2-aminoethanethiol dioxygenase [Lingula anatina]",
+"XP_011417773.2 2-aminoethanethiol dioxygenase [Crassostrea gigas]",
+"XP_009059073.1 hypothetical protein LOTGIDRAFT_123657 [Lottia gigantea]"
+]
+}
+],
+"ARNT": [
+{
+"q": "ARNT_Lingula",
+"loc": "CAJNON010000267.1:28683-28069",
+"E": "3.16e-58",
+"bits": 214.0,
+"seq": "DKEKQARENHCEIERRRRVKMATYFAELCDMVPACSNLARKPDKLTILRMAAQFMKNLRANNNSLSLNSTQVPQQDLHKPSFLNDQELKYLMIESCDAFLFALNCDNLRIIYISDAIQQILSYTCQDWYSRYFYGIKDFKILNISHCMFLFSILDFVHPDDVEKVREQLNLQSQDGSPNGGAGGRVLDLKTGTVKKDGHTSSTRL",
+"best_matches": [
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula ",
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]"
+]
+},
+{
+"q": "ARNT_Lingula",
+"loc": "CAJNON010000214.1:132173-132577",
+"E": "1.62e-50",
+"bits": 159.0,
+"seq": "DKEKQARENHCEIERRRRIKMATYFAELCDMVPACSNLARKPDKLTILRMAAQFMKNLRTSNNSLSLNSSQMTQQVDLHKPSFLNDQELKYLMVESCDAFLFALNCDNLRIIYISDAIQHILSYTCQDWYSRYFY",
+"best_matches": [
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]",
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula "
+]
+},
+{
+"q": "ARNT_oyster",
+"loc": "CAJNON010000267.1:25608-25165",
+"E": "7.66e-18",
+"bits": 90.9,
+"seq": "SSSNSTGQMAFVAIARIQNSSSPNVNDLTNGPTATANSLTTEFTCRCHWETGEILFIDQRCTPIIGYKSHELLHKIIYEQIHPDDQMKFQDLYKRTVTQKNLPNTSANLANIMIRFHTNIDNEYISLKTSIYAFCNPCTDETEFLIVT",
+"best_matches": [
+"XP_009061758.1 hypothetical protein LOTGIDRAFT_179263 [Lottia gigantea]",
+"XP_011419460.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Crassost",
+"XP_011419459.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Crassost"
+]
+},
+{
+"q": "ARNT_Lottia",
+"loc": "CAJNON010000233.1:126045-126875",
+"E": "3.91e-15",
+"bits": 79.0,
+"seq": "DGFLFVVGPD-GKIMYISETASTHLGLSQVELTGNSIYEYIHPVDHEEMANVLTA----------PLPTYCTNNSEYEI--------ERSFFIRMKC---------------VLAKRNAGLTASG--FKVIHCSGYLKVKQFNLDTISCYGSTNNVNSTDGGGCYQNVGLVAYGY----SIPSCSITEIRLHSNMFMFRAGQDLKLLFLDSR**EKQKLNN*FEKKIFLFRVLQITGYEPQDLVDRSLYHYVHTQDLMALRWAHQVCMYLEKIDGFIFHGLKFIYLFLVLTKGQVTTRYYRFLAKNGGWIWSKFSKY",
+"best_matches": [
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"NP_001361698.1 single-minded homolog 1 [Homo sapiens]",
+"XP_013414169.1 single-minded homolog 2 isoform X3 [Lingula anatina]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "CAJNON010000026.1:416395-416886",
+"E": "2.28e-13",
+"bits": 76.3,
+"seq": "REKHTQVEAQRRALEKAHFRELSTLIGGRNDSKSSKLHHLDLLRIAADLITKM---NERHKHDPLRPSNLTDNELNFLTIEASNSFLFVTTIESSAFCIIRVTDSIHRVLNITPDQWLGQNFLAFLHPEDKLHVQSQL-------------------------MSLNQRVGTKIHFDCRLQQGNSDSYSSVS",
+"best_matches": [
+"NP_731308.1 tango, isoform A [Drosophila melanogaster]",
+"NP_001262397.1 tango, isoform B [Drosophila melanogaster]",
+"XP_024304290.1 basic helix-loop-helix ARNT-like protein 1 isoform X7 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_oyster",
+"loc": "CAJNON010000289.1:111443-110979",
+"E": "2.04e-10",
+"bits": 66.6,
+"seq": "KKQGGRKRAASERHKLIERNRRMIWSKHMKELSTLIKQQYITKSSKISQVNLVKIAGDLLNNINLRYE---NESVLPSYLTKDENHFLNVEVSNSFLFMTTIESSIYRIIHVTDSIDRVLHITPEQWLDHNLLSFIHSADLFQVQNQLISLTNDTTRK",
+"best_matches": [
+"XP_011419460.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Crassost",
+"XP_011419461.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Crassost",
+"XP_011419459.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Crassost"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "CAJNON010000616.1:56448-56822",
+"E": "2.04e-08",
+"bits": 60.1,
+"seq": "LSIQNISLLILSYIFLY*ILDGFLFVVSPD-GKIMYISETASTHLGLSQVELTGNSIYEYIHPIDHEEMANVLTAP--------LPTYSQTLCANGEYE-------IERSFFIRMKC--------------VLAKRNA-GLTTNG--FKVIHCSGYLK",
+"best_matches": [
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"NP_001361698.1 single-minded homolog 1 [Homo sapiens]",
+"NP_005060.1 single-minded homolog 2 long isoform [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_oyster",
+"loc": "CAJNON010000419.1:19908-20066",
+"E": "6.56e-13",
+"bits": 58.9,
+"seq": "RYIRITHSEIERRRREKMNRYIDEIAQLLPIDA--AKKLDKLTVLRVAVDTIKYL",
+"best_matches": [
+"NP_001338751.1 basic helix-loop-helix ARNT-like protein 1 isoform d [Homo sapiens]",
+"NP_001338750.1 basic helix-loop-helix ARNT-like protein 1 isoform d [Homo sapiens]",
+"NP_001338749.1 basic helix-loop-helix ARNT-like protein 1 isoform d [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_Lingula",
+"loc": "CAJNON010000048.1:229114-229524",
+"E": "1.39e-07",
+"bits": 57.4,
+"seq": "TEEFITYLNIQGKFVYVDSKFERNI*RHFIYMFISRARQILGYDPFEMIERTYFDFVHPDDLSVIVRAYKLCKIIEY*IQKFI*IV*GKENGNEKSEPYRFLTKDDQWILLQTSSQAHINAWTGKVESYICTTYIVQ",
+"best_matches": [
+"XP_047300469.1 neuronal PAS domain-containing protein 2 isoform X7 [Homo sapiens]",
+"XP_047300467.1 neuronal PAS domain-containing protein 2 isoform X9 [Homo sapiens]",
+"XP_047300466.1 neuronal PAS domain-containing protein 2 isoform X6 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_Lottia",
+"loc": "CAJNON010000048.1:235268-234879",
+"E": "7.21e-08",
+"bits": 56.6,
+"seq": "EFITYLNTQGKFVYIDSKFDRKN*KTFYLYFYFRARQMLGYDPFELIGRTYLDFVHPDDLSVIVRAYKLCKIIEY*I*KFI*IV*GKENGNEKSEPYRFLTKDNQWILLQTSSQAHINTWTGKVESYICT",
+"best_matches": [
+"XP_047300467.1 neuronal PAS domain-containing protein 2 isoform X9 [Homo sapiens]",
+"XP_047300469.1 neuronal PAS domain-containing protein 2 isoform X7 [Homo sapiens]",
+"XP_016859705.2 neuronal PAS domain-containing protein 2 isoform X7 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_Lottia",
+"loc": "CAJNON010000048.1:223443-223147",
+"E": "7.17e-08",
+"bits": 54.7,
+"seq": "RARQILGYNPFDLIGRTYFDFVHPDDLAVIVRAYKLCKIIEY*I*KFFSCFIFQGKENGNEKSEPYRFLTKDDQWILLQTSSQAHINAWTGKVESYICT",
+"best_matches": [
+"XP_013385693.1 circadian locomoter output cycles protein kaput isoform X2 [Lingula anatina",
+"XP_013385692.1 circadian locomoter output cycles protein kaput isoform X2 [Lingula anatina",
+"XP_013385691.1 circadian locomoter output cycles protein kaput isoform X2 [Lingula anatina"
+]
+},
+{
+"q": "ARNT_Lingula",
+"loc": "CAJNON010000790.1:10112-9798",
+"E": "5.41e-06",
+"bits": 52.0,
+"seq": "RARQILGYSPFEIIGHTYFDFVHPDDLAVIVRAYKLCKIIERIKHKNVFFCLIFEGKENGNGKSEPYRFLTKDDQWILLETSSQAHMNTWTGKVESYICTTHIIE",
+"best_matches": [
+"XP_047300466.1 neuronal PAS domain-containing protein 2 isoform X6 [Homo sapiens]",
+"XP_047300469.1 neuronal PAS domain-containing protein 2 isoform X7 [Homo sapiens]",
+"XP_047300467.1 neuronal PAS domain-containing protein 2 isoform X9 [Homo sapiens]"
+]
+}
+]
+}
+},
+{
+"acc": "GCA_021613535.1",
+"species": "Adineta vaga",
+"clade": "Bdelloidea",
+"markers": 45,
+"hits": {
+"HIFa": [
+{
+"q": "HIFa_HIF1A",
+"loc": "CP075496.1:6466718-6467386",
+"E": "6.93e-29",
+"bits": 126.0,
+"seq": "LDGFLFVVSPDGKIMYISETASTHLGLSQVELTGNSIYEYIHPIDHEEMAAVLTAPLPTYNQTLCANG-EYEIERSFFIRMKCVLAK--RNAGLTASGFKVIHCSGYLKVKQFNLDALSCYGSQNNNENCYQNVGLIAYGYSLPSCSITEIRLYSNMFMFRAGQDLKLLFLDSRCVIRFYQR*NDRIVIDFYRVAQITGYEPQDLVDRTLYHYVHTQDLMALRWAH",
+"best_matches": [
+"XP_016883931.1 single-minded homolog 2 isoform X2 [Homo sapiens]",
+"NP_005060.1 single-minded homolog 2 long isoform [Homo sapiens]",
+"XP_011420938.2 single-minded homolog 2 isoform X2 [Crassostrea gigas]"
+]
+},
+{
+"q": "HIFa_Lottia",
+"loc": "CP075493.1:6523998-6523486",
+"E": "4.58e-27",
+"bits": 114.0,
+"seq": "LDGFLFVIGPDGKIMYISETASTHLGLSQVELTGNSIYEYIHPIDHEEMANVLTAPLPTYCTNNSEYEI-ERSFFIRMKCVLPK--RNAGLTASGFKVIHCSGYLKVKQFNLDTLSCYGPTNNMNTSDGCYQNV--GLVAYGYSLPSCSITEIRLYSNMFMFRAGQDLKLLFLDSR",
+"best_matches": [
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"NP_001361698.1 single-minded homolog 1 [Homo sapiens]",
+"NP_005060.1 single-minded homolog 2 long isoform [Homo sapiens]"
+]
+},
+{
+"q": "HIFa_HIF3A",
+"loc": "CP075495.1:6025027-6024830",
+"E": "2.16e-10",
+"bits": 65.9,
+"seq": "RSNNDDRKAKSRLAAKHRRSAENKEFTDLSKLLPLQQQIAAQLDKASIIRLTISYLRLHEFLSHGD",
+"best_matches": [
+"NP_523872.2 trachealess, isoform A [Drosophila melanogaster]",
+"NP_001036575.1 trachealess, isoform B [Drosophila melanogaster]",
+"NP_001261207.1 trachealess, isoform D [Drosophila melanogaster]"
+]
+}
+],
+"EGLN": [],
+"VHL": [],
+"ADO": [
+{
+"q": "ADO_Lingula",
+"loc": "CP075494.1:14774963-14774289",
+"E": "2.12e-27",
+"bits": 112.0,
+"seq": "ARQTFSNVLATNEKNFDQNDQIDSLKRLMNKITKYDLNFTLFDHVQTNEKLDTIDERNLEKFLKSNAPVFYMKLYEDKIISVGIFIIKSHHRIPLHDHPHMFGLIKVLDGHGHLNAYNVL----------IEKNSDELVCTRHVSTSINCQSETAV-------LYPNQSNIHEISTINNDHCAFLDILSPPYSNEND---CTCYKAIPISSVDVNG----NEGNYVLKRIFDDEYYTESLQYTGPTIAL",
+"best_matches": [
+"XP_013383160.1 2-aminoethanethiol dioxygenase [Lingula anatina]",
+"XP_011417773.2 2-aminoethanethiol dioxygenase [Crassostrea gigas]",
+"XP_009059073.1 hypothetical protein LOTGIDRAFT_123657 [Lottia gigantea]"
+]
+}
+],
+"ARNT": [
+{
+"q": "ARNT_Lingula",
+"loc": "CP075495.1:5897198-5898214",
+"E": "5.21e-45",
+"bits": 174.0,
+"seq": "CDTKYTLIYVSRLVFKLF-----LWYETNFKVIIQ*DC*FSILDFIHPDDVEKVREQLNLQPVDKSPNGCTVSGRVLDLKSGTVKKDGHTSGTKSSKFLCFYKNSMMFVFAKLSMDIIFVLVSSKRSFICRVRVGSTNPLDHARQNSFINPSTLRRRHRMSLGPSIDGHLYEVVHISGYIRNL---TTHLHENTNHHPSSSSNVNGQMAFVAIARLQNSCLPNVNDLTNTPITTLNSITTEFTCRCHRDSGEILFVDQRCTPIIGYKTYELLNKIIYEQIHPDDQMNFQDFYQRTVAQKDLINTSSNLPNITIRFRTNIDNEYVSLKTSMYPFCNPCTDEIEFLIFT",
+"best_matches": [
+"XP_013385138.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Lingula ",
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula ",
+"XP_013385136.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Lingula "
+]
+},
+{
+"q": "ARNT_Lottia",
+"loc": "CP075494.1:11966694-11965744",
+"E": "1.37e-75",
+"bits": 174.0,
+"seq": "IFLDFVHPDDVEKVREQLNLQPQDGSPNGNNSGRVLDLKTGTVKKDGHSTGARLGKLFFLVER*IWTKIYEDLSFKKFNCLCCTYNITFLFILVSSKRSFICRLRVGSTNPLDPTHQNPFINPCILRRRHRTSLGPSIDGNLYEVVHISGYIRNLNIHHHPSS-HHDNPSSSSNSNGQMAFIAIARIQNSCAPNVNDLTNSSISSLNSITTEFTCRCHSDTGEILFIDQRCTPIIGYKTHELLHKIIYEQIHPDDQIKFQELYKRTVTQKNMSNTSSNLTNIIIRFRSNIDTEYVSLKTSTYAFCNPCTDEIEFIIVT",
+"best_matches": [
+"XP_009061758.1 hypothetical protein LOTGIDRAFT_179263 [Lottia gigantea]",
+"XP_011419459.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Crassost",
+"XP_011419460.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Crassost"
+]
+},
+{
+"q": "ARNT_Hs",
+"loc": "CP075496.1:11078425-11078021",
+"E": "5.98e-15",
+"bits": 81.3,
+"seq": "REKHTQVEAQRRALEKAHFRELSSLIADRNDSKSAKLHHLDLLRIAA---KQITEMNVRHKHDPLRPSNLTDNELNFLTIEASNAFLFVTTVESSSFCIIHVTDSINRVLNVPPDQWLGQNLLSFVHPEDLLRIQSQL",
+"best_matches": [
+"XP_047276665.1 aryl hydrocarbon receptor nuclear translocator isoform X14 [Homo sapiens]",
+"NP_001337155.1 aryl hydrocarbon receptor nuclear translocator isoform 9 [Homo sapiens]",
+"XP_011507845.1 aryl hydrocarbon receptor nuclear translocator isoform X13 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "CP075495.1:3527316-3526927",
+"E": "1.00e-13",
+"bits": 76.6,
+"seq": "NRISHSEIERRRREKMNRYIDEIAQLLPIDA--AKRLDKLTVLRVAVETIKYLKGKNPKTIKDKILLDNFTGTTSKVLSTGFGKQVYLNDDELLQLTLATIDQIGTYIFLIIECQKGRICYASSSTELILGY",
+"best_matches": [
+"NP_001338751.1 basic helix-loop-helix ARNT-like protein 1 isoform d [Homo sapiens]",
+"NP_001338750.1 basic helix-loop-helix ARNT-like protein 1 isoform d [Homo sapiens]",
+"NP_001338747.1 basic helix-loop-helix ARNT-like protein 1 isoform b [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_Lottia",
+"loc": "CP075496.1:6466721-6467377",
+"E": "3.42e-11",
+"bits": 66.2,
+"seq": "DGFLFVVSPD-GKIMYISETASTHLGLSQVELTGNSIYEYIHPIDHEEMAAVLTAP--------LPTYNQTLCANGEYE-------IERSFFIRMKC---------------VLAKRNAGLTASG--FKVIHCSGYLKVKQFNLDALSCYGSQNN-NENCYQNVGLIAYGY----SLPSCSITEIRLYSNMFMFRAGQDLKLLFLDSRCVIRFYQR*NDRIVIDFYRVAQITGYEPQDLVDRTLYHYVHTQDLMALR",
+"best_matches": [
+"NP_005060.1 single-minded homolog 2 long isoform [Homo sapiens]",
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"XP_016883931.1 single-minded homolog 2 isoform X2 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_Hs",
+"loc": "CP075493.1:3216740-3217219",
+"E": "2.07e-08",
+"bits": 59.7,
+"seq": "LRFDIDIMATQ----SNSKKKRNNWTKEDMDR--HREIEKKRRELEQKLLKELKSLISNWDGQTSANLTQLNVLQFAKDKLEKI---NQQYANQEVLPSFLTTEENHFLNLETNNTFIFIITIQDGMFRIRYVNESINRILQFSPEQWINQNFLSFIHEDDLHLFQYQM",
+"best_matches": [
+"NP_001338751.1 basic helix-loop-helix ARNT-like protein 1 isoform d [Homo sapiens]",
+"NP_001338750.1 basic helix-loop-helix ARNT-like protein 1 isoform d [Homo sapiens]",
+"NP_001338749.1 basic helix-loop-helix ARNT-like protein 1 isoform d [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "CP075493.1:6523995-6523486",
+"E": "7.51e-07",
+"bits": 54.3,
+"seq": "DGFLFVIGPD-GKIMYISETASTHLGLSQVELTGNSIYEYIHPIDHEEMANVLTAP----------LPTYCTNNSEYE--------IERSFFIRMKC--------------VLPKRNA-GLTASG--FKVIHCSGYLKVKQFNLDTLSCYGPTNNMNTSDGCYQNVGLVAYGY-SLPSCSITEIRLYSNM--FMFRAGQDLKLLFLDSR",
+"best_matches": [
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"NP_001361698.1 single-minded homolog 1 [Homo sapiens]",
+"XP_016883931.1 single-minded homolog 2 isoform X2 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "CP075495.1:6024561-6024397",
+"E": "4.37e-04",
+"bits": 45.1,
+"seq": "KSLDGFIFALSSD-GRILYISESVSSSLGLSMVEMTGNFIFNYLHEDDKKVFADVL",
+"best_matches": [
+"XP_013394282.1 protein trachealess [Lingula anatina]",
+"NP_523872.2 trachealess, isoform A [Drosophila melanogaster]",
+"NP_001261210.1 trachealess, isoform G [Drosophila melanogaster]"
+]
+}
+]
+}
+},
+{
+"acc": "GCA_905250885.1",
+"species": "Didymodactylos carnosus",
+"clade": "Bdelloidea",
+"markers": 45,
+"hits": {
+"HIFa": [
+{
+"q": "HIFa_Lingula",
+"loc": "CAJNOQ010006033.1:10768-10577",
+"E": "2.17e-10",
+"bits": 68.2,
+"seq": "RKAKSRVAAKHRRSAENKEFTDLSKLLPLQQQIAAQLDKASIIRLTISYLRLHSFCQKGDPPWP",
+"best_matches": [
+"XP_016877073.1 neuronal PAS domain-containing protein 3 isoform X7 [Homo sapiens]",
+"XP_005268049.2 neuronal PAS domain-containing protein 3 isoform X5 [Homo sapiens]",
+"XP_005268048.2 neuronal PAS domain-containing protein 3 isoform X4 [Homo sapiens]"
+]
+},
+{
+"q": "HIFa_EPAS1",
+"loc": "CAJNOQ010000088.1:22825-22211",
+"E": "3.81e-16",
+"bits": 67.4,
+"seq": "LKILDGFLFVVGPDGKIMYISETASTHLGLSQVCCC*HSLC*YLL*YIFFKG*IDGEQYL*IYPSN*S*RNGNSINSIITIICL**FSRR*DYEL*FLFILLYLSL*F*EYEMERSFFLRMKCVLAKR--NAGLTSSGYKVIHCSGYLKVKQFSLDLTCYDRCYQNVGLVAYGYSLPSCSIT-----------EIKLYSNMFMFRASQDLKLMFLDSR",
+"best_matches": [
+"XP_013414169.1 single-minded homolog 2 isoform X3 [Lingula anatina]",
+"XP_013414166.1 single-minded homolog 2 isoform X3 [Lingula anatina]",
+"XP_013414165.1 single-minded homolog 2 isoform X3 [Lingula anatina]"
+]
+},
+{
+"q": "HIFa_Lingula",
+"loc": "CAJNOQ010000088.1:27800-27516",
+"E": "1.50e-09",
+"bits": 65.5,
+"seq": "CQIMVNVDHYQRKEID*IYYSSRRFKS-------LFVYSRIEAMKEKSKNAARSRREKENAEFYELAKLLPLPHAITDQLDKASVIRLTTSYLKMRAIIPEG",
+"best_matches": [
+"XP_013414163.1 single-minded homolog 2 isoform X1 [Lingula anatina]",
+"XP_013414164.1 single-minded homolog 2 isoform X2 [Lingula anatina]",
+"XP_047296909.1 single-minded homolog 2 isoform X3 [Homo sapiens]"
+]
+},
+{
+"q": "HIFa_Lingula",
+"loc": "CAJNOQ010003482.1:9987-9796",
+"E": "1.73e-09",
+"bits": 65.1,
+"seq": "RKAKSRVAAKHRRSAENKEFTDLSKLLPLQQQIATQLDKASIIRLTISYLRLNTFCQKGDPPWP",
+"best_matches": [
+"XP_011535373.2 neuronal PAS domain-containing protein 3 isoform X10 [Homo sapiens]",
+"XP_016877073.1 neuronal PAS domain-containing protein 3 isoform X7 [Homo sapiens]",
+"XP_005268048.2 neuronal PAS domain-containing protein 3 isoform X4 [Homo sapiens]"
+]
+},
+{
+"q": "HIFa_Lingula",
+"loc": "CAJNOQ010001941.1:19804-19631",
+"E": "3.24e-09",
+"bits": 64.3,
+"seq": "KEKSKNAARSRREKENAEFFELAKLLPLPHAITDQLDKASVIRLTTSYLKMRAIIPEG",
+"best_matches": [
+"XP_016883931.1 single-minded homolog 2 isoform X2 [Homo sapiens]",
+"XP_009060317.1 hypothetical protein LOTGIDRAFT_106747 [Lottia gigantea]",
+"XP_047296909.1 single-minded homolog 2 isoform X3 [Homo sapiens]"
+]
+},
+{
+"q": "HIFa_HIF1A",
+"loc": "CAJNOQ010001941.1:15834-15586",
+"E": "3.00e-23",
+"bits": 61.6,
+"seq": "HLKLFYFKILDGFLFVVGPDGKIMYISETASTHLGLSQVCVWT*FLLISILIYFIFLKIELTGNSIYEYIHPIDHEEMATVLT",
+"best_matches": [
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"NP_001361698.1 single-minded homolog 1 [Homo sapiens]",
+"XP_013414169.1 single-minded homolog 2 isoform X3 [Lingula anatina]"
+]
+},
+{
+"q": "HIFa_Lingula",
+"loc": "CAJNOQ010001347.1:4297-3530",
+"E": "1.01e-05",
+"bits": 52.8,
+"seq": "VEKQRRQLEKSHFREMS--ILLSDSTDSQTAKHRYLDLLNIATKKIIELHTKHTNDPLKPSNLTEKELNYLLIQANTSFVFVLLLEINNQFGDIVYVTDSIQRVLNFTSKQIINKKFYDLIHPDDVEMVRNELNSLSYNLTSGIKCHLKCKIRKSLDNNTYTPIIIDGITKYIRKGLLLSSVADPSSTMFVVVCVAHL-PRIVTFADKNQLQNNDTLRFRCRCS-----------PKDWKIFL----IDRSYSNLD------IGNGINDTIGQCLFNFIH",
+"best_matches": [
+"XP_047276648.1 aryl hydrocarbon receptor nuclear translocator isoform X3 [Homo sapiens]",
+"NP_848514.1 aryl hydrocarbon receptor nuclear translocator isoform 3 [Homo sapiens]",
+"XP_047276671.1 aryl hydrocarbon receptor nuclear translocator isoform X19 [Homo sapiens]"
+]
+}
+],
+"EGLN": [
+{
+"q": "EGLN_Lingula",
+"loc": "CAJNOQ010006598.1:1133-903",
+"E": "5.24e-04",
+"bits": 45.8,
+"seq": "CESCKTTGQKFNRCGRCRSTVYCSKECQIAHWPFHKPKCKPSKQADLVVNYIKYEQQKLKMLMLEDVHEDPTKIPLS",
+"best_matches": [
+"XP_034330237.1 uncharacterized protein LOC105327415 isoform X2 [Crassostrea gigas]",
+"XP_034330236.1 uncharacterized protein LOC105327415 isoform X1 [Crassostrea gigas]",
+"XP_034330238.1 uncharacterized protein LOC105327415 isoform X3 [Crassostrea gigas]"
+]
+}
+],
+"VHL": [
+{
+"q": "VHL_Lottia",
+"loc": "CAJNOQ010005316.1:7796-8044",
+"E": "1.22e-05",
+"bits": 47.4,
+"seq": "CFLILEIQSLTHNTPVNISFVNGLNESIKLYWYGYDGKLYRF-ATIASNGLMRAATYLTHPWSASLSTSNKQLLIDNKQVYYPS",
+"best_matches": [
+"XP_011430096.1 von Hippel-Lindau disease tumor suppressor [Crassostrea gigas]",
+"XP_009066888.1 hypothetical protein LOTGIDRAFT_236999 [Lottia gigantea]",
+"XP_013413376.1 von Hippel-Lindau disease tumor suppressor [Lingula anatina]"
+]
+},
+{
+"q": "VHL_Lottia",
+"loc": "CAJNOQ010003531.1:4960-5208",
+"E": "2.33e-05",
+"bits": 46.2,
+"seq": "CFPILEIKSLNANTPVNVSFVNGLDESINIFWYDYSGELL-YGGTLNANGSSLVMTYLTHAWSASLFSTNKQILIDNNQVYYPS",
+"best_matches": [
+"XP_011430096.1 von Hippel-Lindau disease tumor suppressor [Crassostrea gigas]",
+"XP_009066888.1 hypothetical protein LOTGIDRAFT_236999 [Lottia gigantea]",
+"XP_013397018.1 von Hippel-Lindau disease tumor suppressor [Lingula anatina]"
+]
+}
+],
+"ADO": [
+{
+"q": "ADO_Lingula",
+"loc": "CAJNOQ010038181.1:1384-1866",
+"E": "2.68e-23",
+"bits": 101.0,
+"seq": "APVFYMKLYEDNLISAGIFIIKQNHKMPIHDHPNMYGLIKVLDGHGHINAYSALGQ-----PQTSD---------NENLNCTKTTSTSIHAQSDVAVLYPDRSNIHEIYATNNDHCAFLDILAPPYSNEND---CSFFEVFPNPVDSTN----NATCRYLLKRVYATDYYTESLQYTGPTIS",
+"best_matches": [
+"XP_013383160.1 2-aminoethanethiol dioxygenase [Lingula anatina]",
+"XP_011417773.2 2-aminoethanethiol dioxygenase [Crassostrea gigas]",
+"XP_009059073.1 hypothetical protein LOTGIDRAFT_123657 [Lottia gigantea]"
+]
+}
+],
+"ARNT": [
+{
+"q": "ARNT_Lingula",
+"loc": "CAJNOQ010001580.1:17116-16028",
+"E": "8.23e-79",
+"bits": 194.0,
+"seq": "AFLFALHCDNARIIYVSDAIQYILSYTCQEWYTRLFYDFIHPDDIEKVREQLNLQQQNDTTNGNSSGGGRVLDLKTGTVKKDIHSTGARLGIVF*LILFYKLNYSIVSINEEIEKMSPLQLVVPT*YVKVNFLFLVSCKRSFICRLRLGGSNSVDPHQASYVINPCILRRRHRPSLGPSQDGHLYEVVHVSGYIRNLNGESNSTSLSSSTSTGNSGFPAFVAIARIQNSCSPNINDLNSTSNCNLHTEFTCRCNRETAEILFIDQRCQQIIGYKPHELLHKCIFELIHLDDRSKIQDLFKRAIALKNVPTPTSAATSTISCRVQLSPVVNTADPSNSDYIVLKCSTYAFCNPCTDEIEFVIFT",
+"best_matches": [
+"XP_009061758.1 hypothetical protein LOTGIDRAFT_179263 [Lottia gigantea]",
+"XP_011419461.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Crassost",
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula "
+]
+},
+{
+"q": "ARNT_Lingula",
+"loc": "CAJNOQ010001435.1:18871-19569",
+"E": "4.64e-31",
+"bits": 133.0,
+"seq": "QNSFVILVSCKRSFICRLRLSGSNSLDPHQTSYINPCVLRRRHRSSLGPSQDGHLYEVVHVSGYIRNLNNENNPVSSSSTSSGNSGFP------AFVAIARLQNSCSPNTNDLNSTNNSNLYSEFTCRCHRETAEILFIDQRCQQIIGYKPHELLHKCIFELIHPDDRTKIQDLFKRAIALKNVPTPTSAATSTISCRFQLSAAVNIVDPSNSDFILLKCSTYAFCNPCTDEIEFVIFT",
+"best_matches": [
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula ",
+"XP_013385138.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Lingula ",
+"XP_013385140.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X5 [Lingula "
+]
+},
+{
+"q": "ARNT_Lingula",
+"loc": "CAJNOQ010001347.1:4297-3359",
+"E": "1.86e-13",
+"bits": 77.4,
+"seq": "VEKQRRQLEKSHFREMSILLSDSTDSQTAKHRYLDLLNIATKKIIELHTKH---TNDPLKPSNLTEKELNYLLIQANTSFVFVLLLEINNQFGDIVYVTDSIQRVLNFTSKQIINKKFYDLIHPDDVEMVRNELNSL-----------------------SYNLTSGIKCHLKCKIR------------------------KSLDNNTYTPIIIDGITK-YIRKGLLL--SSVADP-SSTMFVVVCVAHLPRIVTFADKNQLQNNDTLRFRCRCSPKDWKIFLIDRSYSNLDIGNGINDTIGQCLFNFIH--NNQQILQLFEQA-SIRQIVNEQQHKCQLKCNGNLILMNLTIKSHYNPVTHQPDFIECT",
+"best_matches": [
+"NP_055677.3 aryl hydrocarbon receptor nuclear translocator 2 [Homo sapiens]",
+"XP_013385138.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Lingula ",
+"XP_047276696.1 aryl hydrocarbon receptor nuclear translocator isoform X29 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "CAJNOQ010042205.1:431-601",
+"E": "3.63e-22",
+"bits": 72.8,
+"seq": "HKPSFLNDQELKYLLVESCDAFLFALNSENLRVIYISDAIQHILSYTCQDWYSRSFY",
+"best_matches": [
+"NP_731308.1 tango, isoform A [Drosophila melanogaster]",
+"NP_001262397.1 tango, isoform B [Drosophila melanogaster]",
+"XP_013385140.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X5 [Lingula "
+]
+},
+{
+"q": "ARNT_Lingula",
+"loc": "CAJNOQ010004084.1:11050-10658",
+"E": "5.11e-09",
+"bits": 63.2,
+"seq": "VEAQRRQLEKSRFLELHSILCEPTNSGARYHHLDLLQIAGEKINDLNMRN---IDNPIRDSNLTAKEAKYLSIEANNSFIFVQLKEMNNQFDNILYVSESVRRVLNMTPDQFINEKLYNIIHPDDIERIKSELN",
+"best_matches": [
+"XP_013385138.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Lingula ",
+"XP_013385136.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Lingula ",
+"XP_011419460.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Crassost"
+]
+},
+{
+"q": "ARNT_oyster",
+"loc": "CAJNOQ010011858.1:7468-7325",
+"E": "5.02e-06",
+"bits": 43.1,
+"seq": "LHGKGTLLYYRFLSKGHEWIWLKTKAFVSLNNWTSKPEYFLCNHQVCR",
+"best_matches": [
+"XP_047272396.1 circadian locomoter output cycles protein kaput isoform X1 [Homo sapiens]",
+"XP_047272395.1 circadian locomoter output cycles protein kaput isoform X1 [Homo sapiens]",
+"XP_047272394.1 circadian locomoter output cycles protein kaput isoform X1 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_Lottia",
+"loc": "CAJNOQ010001941.1:15108-15016",
+"E": "3.27e-05",
+"bits": 31.6,
+"seq": "RVSQITGYEPNDLVDKTLYHYVHTNDLMALR",
+"best_matches": [
+"NP_731771.3 single-minded, isoform B [Drosophila melanogaster]",
+"NP_001262528.1 single-minded, isoform D [Drosophila melanogaster]",
+"NP_001262527.1 single-minded, isoform C [Drosophila melanogaster]"
+]
+}
+]
+}
+},
+{
+"acc": "GCA_022393295.1",
+"species": "Macrotrachela quadricornifera",
+"clade": "Bdelloidea",
+"markers": 44,
+"hits": {
+"HIFa": [
+{
+"q": "HIFa_Lottia",
+"loc": "JAJEKA010000691.1:341157-341678",
+"E": "1.79e-24",
+"bits": 108.0,
+"seq": "LDGFLFVVGPDGKIMYISETASTHLGLSQVELTGNSIYEYIHPIDHEEMANVLTAPLPTYTQTLCSNGEYEI-ERSFFIRMKCVLAK--RNAGLTASGFKVIHCSGYLKVKQFNLDTLSCYGPTNNINNTENCYQNVGLVAYGYSLPSCSITEIRLYSNMFMFRAGQDLKLLFLDSR",
+"best_matches": [
+"NP_005060.1 single-minded homolog 2 long isoform [Homo sapiens]",
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"XP_016883931.1 single-minded homolog 2 isoform X2 [Homo sapiens]"
+]
+},
+{
+"q": "HIFa_Lottia",
+"loc": "JAJEKA010000690.1:341788-342309",
+"E": "2.00e-24",
+"bits": 108.0,
+"seq": "LDGFLFVVGPDGKIMYISETASTHLGLSQVELTGNSIYEYIHPIDHEEMANVLTAPLPTYTQTLCSNGEYEI-ERSFFIRMKCVLAK--RNAGLTASGFKVIHCSGYLKVKQFNLDTLSCYGPTNNINNTENCYQNVGLVAYGYSLPSCSITEIRLYSNMFMFRAGQDLKLLFLDSR",
+"best_matches": [
+"NP_005060.1 single-minded homolog 2 long isoform [Homo sapiens]",
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"XP_016883931.1 single-minded homolog 2 isoform X2 [Homo sapiens]"
+]
+},
+{
+"q": "HIFa_HIF3A",
+"loc": "JAJEKA010000307.1:112654-112929",
+"E": "6.07e-10",
+"bits": 66.6,
+"seq": "RSNNDDRKAKSRVAAKHRRSAENKEFTDLSKLLPLQQQIAAQLDKASIIRLTISYLRLHEFLSHGDPFWPNEI--NGKFIFIHFIN-LKNFRLVF",
+"best_matches": [
+"NP_001097461.2 trachealess, isoform C [Drosophila melanogaster]",
+"NP_523872.2 trachealess, isoform A [Drosophila melanogaster]",
+"NP_001261210.1 trachealess, isoform G [Drosophila melanogaster]"
+]
+},
+{
+"q": "HIFa_HIF3A",
+"loc": "JAJEKA010000306.1:111686-111883",
+"E": "9.93e-10",
+"bits": 66.2,
+"seq": "RSNNDDRKAKSRVAAKHRRSAENKEFTDLSKLLPLQQQIAAQLDKASIIRLTISYLRLHEFLSHGD",
+"best_matches": [
+"XP_009061621.1 hypothetical protein LOTGIDRAFT_127403, partial [Lottia gigantea]",
+"NP_001261210.1 trachealess, isoform G [Drosophila melanogaster]",
+"NP_523872.2 trachealess, isoform A [Drosophila melanogaster]"
+]
+},
+{
+"q": "HIFa_EPAS1",
+"loc": "JAJEKA010000873.1:119425-118910",
+"E": "6.13e-04",
+"bits": 47.8,
+"seq": "RRRRVKMATYFAELCDMVPSCSNLARKPDKLTILRMAAQFMKNLRTNNNSLLLNSTQIPQQTDIHKPSFLNDQELKYLMVESCDAFLFALNCDNLRIIYVSDAIQQILSYTCQDWYSRYFYGMDIFLDNKIL**YSFVYFLDFVHPDDVEKVREQLNLQPQDGSPNGNGNGR",
+"best_matches": [
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]",
+"XP_013385136.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Lingula ",
+"XP_013385138.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Lingula "
+]
+},
+{
+"q": "HIFa_EPAS1",
+"loc": "JAJEKA010000874.1:120412-119897",
+"E": "8.52e-04",
+"bits": 47.4,
+"seq": "RRRRVKMATYFAELCDMVPSCSNLARKPDKLTILRMAAQFMKNLRTNNNSLLLNSTQIPQQTDIHKPSFLNDQELKYLMVESCDAFLFALNCDNLRIIYVSDAIQQILSYTCQDWYSRYFYGMDIFLHNKIL**YFVFYFLDFVHPDDVEKVREQLNLQPQDGSPNGNGSGR",
+"best_matches": [
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]",
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula "
+]
+}
+],
+"EGLN": [],
+"VHL": [],
+"ADO": [
+{
+"q": "ADO_Lingula",
+"loc": "JAJEKA010018561.1:3375-2689",
+"E": "1.37e-26",
+"bits": 111.0,
+"seq": "AKQTFSMISSNNDHNYDHNDSIDSLKRLMNKITKNDLNFTLFDNIINSQSLNLIEKRNLEKFLNSNAPVFYMKLYEDNIISVGIFIIKSHHRIPLHDHPHMFGLIKVLDGHGHLNAY------NVLFEK-----------NSNELICTK-HVSTIINSQSETAVLYPNKSNIHEIYASNNEHCAFLDILSPPYSNENDC-TCYIAMPLSSSQSTTDIN-ENEKNYILKRIYDDEYYTESLQYTGPTIIL",
+"best_matches": [
+"XP_013383160.1 2-aminoethanethiol dioxygenase [Lingula anatina]",
+"XP_011417773.2 2-aminoethanethiol dioxygenase [Crassostrea gigas]",
+"XP_009059073.1 hypothetical protein LOTGIDRAFT_123657 [Lottia gigantea]"
+]
+},
+{
+"q": "ADO_Lingula",
+"loc": "JAJEKA010019126.1:64263-63571",
+"E": "2.24e-26",
+"bits": 110.0,
+"seq": "AKQTFSMISSNNDHNSDHNDSIDSLKRLMNKITKTDLNFTLFDNIINSQSLNLIEKRNLEKFLNSNAPVFYMKLYEDNIISVGIFIIKSHHRIPLHDHPHMFGLIKVLDGHGHLNAY------NVLFEK-----------NSNELICTK-HVSTIINSQSETAVLYPNKSNIHEIYASNNEHCAFLDILSPPYSNENDC-TCYIAMPLSSSSSQSTTDINENEKNYILKRIYDDEYYTESLQYTGPTIIL",
+"best_matches": [
+"XP_013383160.1 2-aminoethanethiol dioxygenase [Lingula anatina]",
+"XP_011417773.2 2-aminoethanethiol dioxygenase [Crassostrea gigas]",
+"XP_009059073.1 hypothetical protein LOTGIDRAFT_123657 [Lottia gigantea]"
+]
+}
+],
+"ARNT": [
+{
+"q": "ARNT_Lingula",
+"loc": "JAJEKA010000874.1:120454-119837",
+"E": "3.17e-56",
+"bits": 210.0,
+"seq": "DKEKQARENHCEIERRRRVKMATYFAELCDMVPSCSNLARKPDKLTILRMAAQFMKNLRTNNNSLLLNSTQIPQQTDIHKPSFLNDQELKYLMVESCDAFLFALNCDNLRIIYVSDAIQQILSYTCQDWYSRYFYGMDIFLHNKIL**YFVFYFLDFVHPDDVEKVREQLNLQPQDGSPNGNGSGRVLDLKTGTVKKDGHSSGARL",
+"best_matches": [
+"XP_013385136.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Lingula ",
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_013385138.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Lingula "
+]
+},
+{
+"q": "ARNT_Lingula",
+"loc": "JAJEKA010000873.1:119467-118850",
+"E": "5.81e-56",
+"bits": 209.0,
+"seq": "DKEKQARENHCEIERRRRVKMATYFAELCDMVPSCSNLARKPDKLTILRMAAQFMKNLRTNNNSLLLNSTQIPQQTDIHKPSFLNDQELKYLMVESCDAFLFALNCDNLRIIYVSDAIQQILSYTCQDWYSRYFYGMDIFLDNKIL**YSFVYFLDFVHPDDVEKVREQLNLQPQDGSPNGNGNGRVLDLKTGTVKKDGHSSGARL",
+"best_matches": [
+"XP_013385136.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Lingula ",
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula "
+]
+},
+{
+"q": "ARNT_Lingula",
+"loc": "JAJEKA010013486.1:40103-40549",
+"E": "2.93e-41",
+"bits": 165.0,
+"seq": "DKEKQARENHCEIERRRRIKMATYFAELCDMVPSCSNLARKPDKLTILRMAAQFMKNLRTNNNSLTINSSQIPQQQQQQVDIHKPSFLNDQELKYLMVESCDAFLFALNCDNLRIIYISDAIQHILSYTCQDWYSRYFYGILRQKNTIK",
+"best_matches": [
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]",
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula ",
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula "
+]
+},
+{
+"q": "ARNT_Lingula",
+"loc": "JAJEKA010013262.1:32363-31947",
+"E": "3.25e-41",
+"bits": 165.0,
+"seq": "DKEKQARENHCEIERRRRIKMATYFAELCDMVPSCSNLARKPDKLTILRMAAQFMKNLRTNNNSLTINSSQIPQQQQQQVDIHKPSFLNDQELKYLMVESCDAFLFALNCDNLRVIYISDAIQHILSYTCQDWYSRYFY",
+"best_matches": [
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]",
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula "
+]
+},
+{
+"q": "ARNT_oyster",
+"loc": "JAJEKA010001468.1:60611-61573",
+"E": "2.46e-14",
+"bits": 80.9,
+"seq": "NNQNKNNRKCKRLQHRNIEKQRRQTESKHLHELSSLIKTQYGSKSRKLSQLDLLKTAADLLDNINLCYQY---DSLLPSHLTKDEINFLKFETSNAFLFITTIESLLFHIIYANDSIYRILNSTSEQWINQDLFSFIHPDDLFQVQSQLISLTQQIDNKL--------------------------FIKCRLKNGN--------------------------NSYTSVIVNGMIKKIDHSL----KPVSVNESGILAFIGLCYLPLTSQYNEKNMNLYKNSHGLTFSCRCSPYDWKIFLVDRSISTFPLISFDSFSNKSILDFIHIDDQLNVHQTLLNSILTLQDDL--IICRFIYSSTDILTMVLDIKPFCNSSNKKIDFI",
+"best_matches": [
+"XP_011419459.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Crassost",
+"XP_011419462.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Crassost",
+"XP_011419461.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Crassost"
+]
+},
+{
+"q": "ARNT_oyster",
+"loc": "JAJEKA010001467.1:60899-61861",
+"E": "6.02e-14",
+"bits": 79.7,
+"seq": "NNQNKNNRKCKRLQHRNIEKQRRQIERKHLHELSSLIKTQYGSKSRKLSQLDLLKTAADLLDNINLRYQY---DSLLPSHLTKDEINFLKFETSNAFLFVTTIESLLFHIIYVNDSIYRILNSTSEQWINQDLFSFIHPDDLFQVQSQLISLTQQIDNKL--------------------------FIKCRLKNGN--------------------------NSYTSVIVNGMIKKIDHSL----KPISVNESGILAFIGLCYLPLTSQYNEKNMNLYKNSHGLTFSCRCSPYDWKIFLVDRSISTFPLVSFDSFSNKSILDFIHIDDQRNVHQTLLNSILTLQDDL--IICRFIYSSTDILTMVLDIKPFCNSGNKKIDFI",
+"best_matches": [
+"XP_011419459.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Crassost",
+"XP_011419462.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Crassost",
+"NP_055677.3 aryl hydrocarbon receptor nuclear translocator 2 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_Lingula",
+"loc": "JAJEKA010001070.1:150364-150804",
+"E": "9.50e-12",
+"bits": 72.4,
+"seq": "REKHTQVEAQRRALEKAHFKELSTLISNRNDSKSTKLHHLDLLKIAADQINEMNSRH---KHDPLRPSNLTESEANFLTIEASNSFLFVTTIEPQSVFRIIHVTDSINRILNTAPDQWKRQNLLSFVHPDDFLRTKSQLMSLNQGNGVKI",
+"best_matches": [
+"XP_013385136.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Lingula ",
+"NP_055677.3 aryl hydrocarbon receptor nuclear translocator 2 [Homo sapiens]",
+"XP_013385138.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Lingula "
+]
+},
+{
+"q": "ARNT_Lingula",
+"loc": "JAJEKA010001071.1:146856-147296",
+"E": "2.66e-11",
+"bits": 71.2,
+"seq": "REKHTQVEAQRRALEKAHFKELSTLISNRNDSKSTKLHHLDLLKIAADQINEMNSRH---KHDPLRPSNLTESEANFLTIEASNSFLFVTTIEPQSVFRIIHVTDSINRILNTTPDQWKRQNFLSFVHPDDFLRTKSQLMSLNQGNGVKI",
+"best_matches": [
+"NP_055677.3 aryl hydrocarbon receptor nuclear translocator 2 [Homo sapiens]",
+"XP_013385136.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Lingula ",
+"XP_013385138.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Lingula "
+]
+},
+{
+"q": "ARNT_Hs",
+"loc": "JAJEKA010006923.1:673-281",
+"E": "1.13e-12",
+"bits": 68.6,
+"seq": "RITHSEIERRRREKMNRYIDEIAQLLPIDA--AKKLDKLTVLRVAVDTIKHLKGK*KNYLNRKIKNINFFFSILGTSSKVSSSGFGKQIYLNDNELLELTLATLDQLGTFFFLIIECQKGRICYASSSTQNIL",
+"best_matches": [
+"NP_001338747.1 basic helix-loop-helix ARNT-like protein 1 isoform b [Homo sapiens]",
+"NP_001025444.1 basic helix-loop-helix ARNT-like protein 1 isoform b [Homo sapiens]",
+"XP_047282913.1 basic helix-loop-helix ARNT-like protein 1 isoform X8 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "JAJEKA010000691.1:341160-341684",
+"E": "1.27e-07",
+"bits": 58.9,
+"seq": "DGFLFVVGPD-GKIMYISETASTHLGLSQVELTGNSIYEYIHPIDHEEMANVLTAP--------LPTYTQTLCSNGEYE-------IERSFFIRMKC--------------VLAKRNA-GLTASG--FKVIHCSGYLKVKQFNLDTLSCYGPTNNINNTENCYQNVGLVAYGY-SLPSCSITEIRLYSNM--FMFRAGQDLKLLFLDSRYI",
+"best_matches": [
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"NP_005060.1 single-minded homolog 2 long isoform [Homo sapiens]",
+"XP_016883931.1 single-minded homolog 2 isoform X2 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "JAJEKA010000690.1:341791-342315",
+"E": "1.27e-07",
+"bits": 58.9,
+"seq": "DGFLFVVGPD-GKIMYISETASTHLGLSQVELTGNSIYEYIHPIDHEEMANVLTAP--------LPTYTQTLCSNGEYE-------IERSFFIRMKC--------------VLAKRNA-GLTASG--FKVIHCSGYLKVKQFNLDTLSCYGPTNNINNTENCYQNVGLVAYGY-SLPSCSITEIRLYSNM--FMFRAGQDLKLLFLDSRYI",
+"best_matches": [
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"NP_005060.1 single-minded homolog 2 long isoform [Homo sapiens]",
+"XP_016883931.1 single-minded homolog 2 isoform X2 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_oyster",
+"loc": "JAJEKA010007039.1:688-551",
+"E": "2.68e-06",
+"bits": 53.9,
+"seq": "YIRITHSEIERRRREKMNRYIDEIAQLLPIDA--AKKLDKLTVLRVAV",
+"best_matches": [
+"XP_047282912.1 basic helix-loop-helix ARNT-like protein 1 isoform X5 [Homo sapiens]",
+"XP_016873228.1 basic helix-loop-helix ARNT-like protein 1 isoform X3 [Homo sapiens]",
+"XP_016873227.1 basic helix-loop-helix ARNT-like protein 1 isoform X1 [Homo sapiens]"
+]
+}
+]
+}
+},
+{
+"acc": "GCA_900239685.1",
+"species": "Rotaria macrura",
+"clade": "Bdelloidea",
+"markers": 45,
+"hits": {
+"HIFa": [
+{
+"q": "HIFa_HIF1A",
+"loc": "OENT01001604.1:5204-4527",
+"E": "1.53e-26",
+"bits": 120.0,
+"seq": "LDGFLFVVGPDGKIMYISETASTHLGLSQVELTGNSIYEYIHPIDHEEMAAVLTAPLPTYSQTLCSNSEYEIERSFFIRMKCVLAK--RNAGLTASGFKVIHCSGYLKVKQFNLDTLSYYGSANNLNTNTENC-YQNVG---LVAYGYSLPSCSITEVRLYSNMFMFRAGQDLKLLFLDSRYVYFFLL*FLLI*LLLVRVSQITGYEPQDLVDRTLYHYVHTQDLMALKWAH",
+"best_matches": [
+"XP_011420939.2 single-minded homolog 2 isoform X1 [Crassostrea gigas]",
+"XP_011420938.2 single-minded homolog 2 isoform X2 [Crassostrea gigas]",
+"XP_016883931.1 single-minded homolog 2 isoform X2 [Homo sapiens]"
+]
+},
+{
+"q": "HIFa_Lottia",
+"loc": "OENT01000074.1:227742-227218",
+"E": "7.50e-29",
+"bits": 120.0,
+"seq": "LDGFLFVLGPDGKIMYISETASTHLGLSQVELTGNSIYEYIHPIDHEEMANVLTVPIPTYCTNNSEYEID-RSFFIRMKCVLAK--RNAGLTASGFKVIHCSGYLKIKQFNLDTLSCYGPSNNISSTESCYQNVGLLAYGYSLPSCSITEIRLYSNMFMFRAGQDLKLLFLDSR*LTI",
+"best_matches": [
+"XP_013414169.1 single-minded homolog 2 isoform X3 [Lingula anatina]",
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"NP_001361698.1 single-minded homolog 1 [Homo sapiens]"
+]
+},
+{
+"q": "HIFa_HIF3A",
+"loc": "OENT01000156.1:134087-134284",
+"E": "1.28e-09",
+"bits": 64.7,
+"seq": "RSNNDDRKAKSRVAAKHRRSAENKEFTDLSKLLPLQQQIAAQLDKASIIRLTISYLRLHEFLSHGD",
+"best_matches": [
+"XP_009061621.1 hypothetical protein LOTGIDRAFT_127403, partial [Lottia gigantea]",
+"NP_001261210.1 trachealess, isoform G [Drosophila melanogaster]",
+"NP_523872.2 trachealess, isoform A [Drosophila melanogaster]"
+]
+}
+],
+"EGLN": [
+{
+"q": "EGLN_Lingula",
+"loc": "OENT01000128.1:93566-93724",
+"E": "0.001",
+"bits": 44.3,
+"seq": "CEICGKIAS-RMCSKCRVTYYCSEEHQTADNIGIHDKICSTLASLRLKQPFLPS",
+"best_matches": [
+"XP_011434471.1 zinc finger MYND domain-containing protein 12 [Crassostrea gigas]",
+"XP_009058761.1 hypothetical protein LOTGIDRAFT_123333 [Lottia gigantea]",
+"XP_013404320.1 zinc finger MYND domain-containing protein 12 [Lingula anatina]"
+]
+},
+{
+"q": "EGLN_oyster",
+"loc": "OENT01000239.1:59447-59322",
+"E": "0.001",
+"bits": 44.3,
+"seq": "CRCCGEPNALHACSQCKRARYCSKECQTMDWKLYDHKLICKR",
+"best_matches": [
+"XP_009065807.1 hypothetical protein LOTGIDRAFT_222617 [Lottia gigantea]",
+"XP_034299517.1 uncharacterized protein LOC105324660 isoform X2 [Crassostrea gigas]",
+"XP_034299516.1 uncharacterized protein LOC105324660 isoform X1 [Crassostrea gigas]"
+]
+}
+],
+"VHL": [],
+"ADO": [
+{
+"q": "ADO_oyster",
+"loc": "OENT01000905.1:49729-50361",
+"E": "1.93e-26",
+"bits": 109.0,
+"seq": "DCVDSLRRSMNRITKYDLNFTLFDNIKNFQSLNSSIEQRNADKFLNSNAPVFYMKLYEDNIISVGIFIIKSHHRMPLHDHPRMFGLIKVLDGHGYLNAY--------------NILHENSENELMCSRHTSTSINAQSETAVLYPNQSNIHEIYTINNDHCAFLDILSPPY---SNENDCTCY--LAKPLSSSQSTTDINENERNYILKRIFD-DEYYTESLQYTGPTISL",
+"best_matches": [
+"XP_011417773.2 2-aminoethanethiol dioxygenase [Crassostrea gigas]",
+"XP_013383160.1 2-aminoethanethiol dioxygenase [Lingula anatina]",
+"XP_009059073.1 hypothetical protein LOTGIDRAFT_123657 [Lottia gigantea]"
+]
+}
+],
+"ARNT": [
+{
+"q": "ARNT_Lingula",
+"loc": "OENT01000006.1:279985-279359",
+"E": "4.04e-57",
+"bits": 212.0,
+"seq": "DKEKQARENHCEIERRRRVKMATYFAELCDMVPSCSNLARKPDKLTILRMAAQFMKNLRANNNSLSLNSTPISQQQDLHKPSFLNDHELKYLMVESSDAFLFALNCDNLRVIYISDAIQHILSYTCHDWYSRFFYGINKI*LYCSFNFFSMFCFLFSVDFVHPDDVEKVREQLNLQPQDGSPNANGNGRILDLKTGTVKKDGHSSGTRL",
+"best_matches": [
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_013385138.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Lingula ",
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula "
+]
+},
+{
+"q": "ARNT_Lingula",
+"loc": "OENT01000340.1:53072-52647",
+"E": "1.58e-49",
+"bits": 166.0,
+"seq": "DKEKQARENHCEIERRRRIKMATYFAELCDMVPSCSNLARKPDKLTILRMAAQFMKNLRANNNSLSLNSTQISQQQQPQQQQVDLHKPSFLNDQELKYLMVESCDAFLFALNCDNLRIIYVSDAIQHVLSYSCQDWYSRYFY",
+"best_matches": [
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]",
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula "
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "OENT01000114.1:20583-20179",
+"E": "2.68e-13",
+"bits": 76.3,
+"seq": "REKHTQVEAHRRALEKAHFRELSMLINNRSDSKSTKLHHLDLLKIAADLISQMNARHA------NDPLRPSNLTENELNFLTIEASNSFLFVTNVEPSSFLIVHVTDAINRILNVTPDQWVGQNFLSFIHPDDLARFRSQL",
+"best_matches": [
+"NP_055677.3 aryl hydrocarbon receptor nuclear translocator 2 [Homo sapiens]",
+"XP_016856779.1 aryl hydrocarbon receptor nuclear translocator isoform X4 [Homo sapiens]",
+"XP_047276696.1 aryl hydrocarbon receptor nuclear translocator isoform X29 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_Lottia",
+"loc": "OENT01001604.1:5201-4536",
+"E": "3.08e-12",
+"bits": 70.9,
+"seq": "DGFLFVVGPD-GKIMYISETASTHLGLSQVELTGNSIYEYIHPIDHEEMAAVLTAPLPTYSQT----------------------LCSNSEYEIERSFFIRMKC---------------VLAKRNAGLTASG--FKVIHCSGYLKVKQFNLDTLSYYGSANNLNTNTENCYQNVGLVAYGY----SLPSCSITEVRLYSNMFMFRAGQDLKLLFLDSRYVYFFLL*FLLI*LLLVRVSQITGYEPQDLVDRTLYHYVHTQDLMALK",
+"best_matches": [
+"NP_005060.1 single-minded homolog 2 long isoform [Homo sapiens]",
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"XP_016883931.1 single-minded homolog 2 isoform X2 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "OENT01001108.1:55162-55737",
+"E": "6.30e-08",
+"bits": 58.9,
+"seq": "ETQILDNEDILKNKRRIDGDIERRRSYTTNKFYFEISSFVINSSQVESTRTTKLALLKIAAY---PLDKIYHRYQYGTILPSYLTENELNFLHYEAPNAFLFVTKTDSRSFQIIYVTNSIYRILNSQPEQ*LERNLSFFTHPEDLNQVQ--------------LDLMSLTNRIEKKNVAIK----------CRLKQLNDTYVPLIINDIVK-KTNESLGP",
+"best_matches": [
+"XP_024304290.1 basic helix-loop-helix ARNT-like protein 1 isoform X7 [Homo sapiens]",
+"NP_001338741.1 basic helix-loop-helix ARNT-like protein 1 isoform i [Homo sapiens]",
+"NP_001338738.1 basic helix-loop-helix ARNT-like protein 1 isoform i [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_Hs",
+"loc": "OENT01000794.1:34182-34018",
+"E": "3.57e-13",
+"bits": 57.0,
+"seq": "IIRITHSEIERRRREKMNRYIDEIAQLLPIDA--VKKLDKLTVLRVAVDTIKHLKGI",
+"best_matches": [
+"XP_024304290.1 basic helix-loop-helix ARNT-like protein 1 isoform X7 [Homo sapiens]",
+"NP_001338741.1 basic helix-loop-helix ARNT-like protein 1 isoform i [Homo sapiens]",
+"NP_001338738.1 basic helix-loop-helix ARNT-like protein 1 isoform i [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_oyster",
+"loc": "OENT01000074.1:227739-227230",
+"E": "4.66e-07",
+"bits": 56.2,
+"seq": "DGFLFVLGPD-GKIMYISETASTHLGLSQVELTGNSIYEYIHPIDHEEM------------ANVLTVPIPTYCTNNSEYEI------DRSFFIRMKC--------------VLAKRNA-GLTASG--FKVIHCSGYLKIKQFNLDTLSCYGPSNNISSTESCYQNVGLLAYGYSLPSCSITEIRLYSNMFMFRAGQDLKLLFLDSR",
+"best_matches": [
+"XP_013414169.1 single-minded homolog 2 isoform X3 [Lingula anatina]",
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"NP_001361698.1 single-minded homolog 1 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_Hs",
+"loc": "OENT01000794.1:30760-30434",
+"E": "4.13e-05",
+"bits": 50.1,
+"seq": "RCYSLLGYLSQDLLGMNLKDFIHDDDQKKINEIWNRGKKITIRYIYIWLKIIFLLMD*CFTSVCRERQIVTSGNYRFRTKDNTYIILQTIFEPFVNPWNDEIEIIVARN",
+"best_matches": [
+"NP_055677.3 aryl hydrocarbon receptor nuclear translocator 2 [Homo sapiens]",
+"NP_001338740.1 basic helix-loop-helix ARNT-like protein 1 isoform m [Homo sapiens]",
+"NP_001338747.1 basic helix-loop-helix ARNT-like protein 1 isoform b [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_oyster",
+"loc": "OENT01000646.1:21252-21329",
+"E": "1.34e-05",
+"bits": 33.5,
+"seq": "RARQYLGYSSFELIGRTYFDFVHPDD",
+"best_matches": [
+"XP_047295175.1 hypoxia-inducible factor 3-alpha isoform X16 [Homo sapiens]",
+"XP_016882622.1 hypoxia-inducible factor 3-alpha isoform X2 [Homo sapiens]",
+"XP_005259213.1 hypoxia-inducible factor 3-alpha isoform X15 [Homo sapiens]"
+]
+}
+]
+}
+},
+{
+"acc": "GCA_965140935.1",
+"species": "Rotaria magnacalcarata",
+"clade": "Bdelloidea",
+"markers": 45,
+"hits": {
+"HIFa": [
+{
+"q": "HIFa_Lottia",
+"loc": "CBCSLL010000059.1:212160-212810",
+"E": "6.76e-32",
+"bits": 129.0,
+"seq": "LDGFLFVVGPDGKIMYISETASTHLGLSQVELTGNSIYEYIHPIDHEEMAAVLTAPLPTYNQSLCSNSEYEI-ERSFFIRMKCVLAK--RNAGLTASGFKVIHCSGYLKVKQFNLETLSYYGSTTSVNNTENCYQNVGLVAYGYSLPSCSITEIRLYSNIFMFRAGQDLKLLFLDSR*VIFFMMINFCIYTHF--IRVSQITGYEPQDLVDRTLYHYVHTQD",
+"best_matches": [
+"NP_005060.1 single-minded homolog 2 long isoform [Homo sapiens]",
+"XP_011420938.2 single-minded homolog 2 isoform X2 [Crassostrea gigas]",
+"NP_033664.2 single-minded homolog 2 short isoform [Homo sapiens]"
+]
+},
+{
+"q": "HIFa_Lottia",
+"loc": "CBCSLL010000754.1:24987-25526",
+"E": "8.16e-35",
+"bits": 125.0,
+"seq": "NFSCD*ILDGFLFVLGPDGKIMYISETASTYLGLSQVELTGNSIYEYIHPIDHEEMANVLTVPLPTYCTNNSEYEVD-RSFFIRMKCVLAK--RNAGLTASGFKVIHCSGYLKIKQFNLDTISCYGSTNNLNSTENCYQNIGLLAYGYSLPNSSITEIRLYSNMFMFRAGQDLKLLFLDSR*Q",
+"best_matches": [
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"NP_001361698.1 single-minded homolog 1 [Homo sapiens]",
+"NP_033664.2 single-minded homolog 2 short isoform [Homo sapiens]"
+]
+},
+{
+"q": "HIFa_Lottia",
+"loc": "CBCSLL010000405.1:69760-69939",
+"E": "1.06e-10",
+"bits": 65.5,
+"seq": "NNDDRKAKSRVAAKHRRSAENKEFTDLSKLLPLQQQIAAQLDKASIIRLTISYLRLHEFL",
+"best_matches": [
+"NP_001261207.1 trachealess, isoform D [Drosophila melanogaster]",
+"NP_001261208.1 trachealess, isoform E [Drosophila melanogaster]",
+"NP_001261210.1 trachealess, isoform G [Drosophila melanogaster]"
+]
+},
+{
+"q": "HIFa_Lingula",
+"loc": "CBCSLL010000097.1:15951-15265",
+"E": "1.29e-04",
+"bits": 48.1,
+"seq": "FFC*SLNCFLLVVKSNPYNTEIVYVSKNISSYLGYSQHEILNHSLFKFIFPSYHDRLRDYLLNDHKGSIL*KIKILICHFFTVLESCDVSWKRAISDDYEQCTIIGAFRNSKLEINIGFHFFSSLISFVGLVNENEKYLMSIVKLNTLDRTLIINNESLSEEFVTHL-NIYGKFIFIDAKFVNIFLCFYIYLLF-----SRARQYLGYSSFELIGRTFFDFVHPDDLSIIVRAHQ",
+"best_matches": [
+"NP_001014576.1 clock, isoform D [Drosophila melanogaster]",
+"NP_523964.2 clock, isoform A [Drosophila melanogaster]",
+"NP_001014574.1 clock, isoform F [Drosophila melanogaster]"
+]
+},
+{
+"q": "HIFa_Cel",
+"loc": "CBCSLL010000127.1:154109-153243",
+"E": "6.24e-04",
+"bits": 45.8,
+"seq": "LAHKREKHTQVEAHRRALEKAHFRELSMLITNRSDSKSTKLHHLDLLKIAADQISEMNLRHKNDPLRPSNLTDNEL------NFLTIEASNSFLFVTTIEQATFRIIHVTDAINRILNVTREQWLGQDFLKFIHPEDLTRYQSLIMSLNQRIG-----LPIHFECRLKQPASPDMYSSVIIDGMTKIIDHALRPVQNSTSGFLAFVAICHLP-----------LITKYSETNMRLYKNPQLCTFRCRCSPNDWKIFLVDRSVSTLPSISYDLFRQKSILDFIHNSEQQILHQALSESLRTTTVQTIQCHLI",
+"best_matches": [
+"NP_055677.3 aryl hydrocarbon receptor nuclear translocator 2 [Homo sapiens]",
+"XP_047276683.1 aryl hydrocarbon receptor nuclear translocator isoform X27 [Homo sapiens]",
+"XP_016856780.1 aryl hydrocarbon receptor nuclear translocator isoform X5 [Homo sapiens]"
+]
+}
+],
+"EGLN": [
+{
+"q": "EGLN_oyster",
+"loc": "CBCSLL010003239.1:7302-7427",
+"E": "2.80e-04",
+"bits": 45.8,
+"seq": "CRCCGEPNAVHVCSGCKKARYCSKECQTMDWKLYDHKIICKK",
+"best_matches": [
+"XP_009065807.1 hypothetical protein LOTGIDRAFT_222617 [Lottia gigantea]",
+"NP_001427813.1 deformed epidermal autoregulatory factor 1 homolog isoform e [Homo sapiens]",
+"NP_001280563.1 deformed epidermal autoregulatory factor 1 homolog isoform b [Homo sapiens]"
+]
+},
+{
+"q": "EGLN_Lingula",
+"loc": "CBCSLL010000871.1:10383-10225",
+"E": "5.32e-04",
+"bits": 44.7,
+"seq": "CEICGKTAS-RVCSKCRVTYYCSEEHQAADNIGIHDKICSTLASLRLKQPFLPS",
+"best_matches": [
+"XP_011434471.1 zinc finger MYND domain-containing protein 12 [Crassostrea gigas]",
+"XP_009058761.1 hypothetical protein LOTGIDRAFT_123333 [Lottia gigantea]",
+"XP_013404320.1 zinc finger MYND domain-containing protein 12 [Lingula anatina]"
+]
+}
+],
+"VHL": [],
+"ADO": [
+{
+"q": "ADO_oyster",
+"loc": "CBCSLL010000100.1:171597-170971",
+"E": "3.93e-25",
+"bits": 105.0,
+"seq": "DCVDSLRRSMNRITKHDLNFTLFDNIKNGQSSNPIDQRNQEVFLNSNAPVFYMKLYEDNIISVGIFIIKSHHRMPLHDHPRMFGLIKVLDGQGHLNAYNVL------FEKSENELIGN--------RHISTSINSQSETAVLYPNQSNIHEIYTIDNDHCAFLDILSPPY---SNENDCTCYIA---KPSSAQSATNINENDRNYILKRIFD-DEYYTESLQYTGPIISL",
+"best_matches": [
+"XP_011417773.2 2-aminoethanethiol dioxygenase [Crassostrea gigas]",
+"XP_013383160.1 2-aminoethanethiol dioxygenase [Lingula anatina]",
+"XP_009059073.1 hypothetical protein LOTGIDRAFT_123657 [Lottia gigantea]"
+]
+}
+],
+"ARNT": [
+{
+"q": "ARNT_Lingula",
+"loc": "CBCSLL010000065.1:63409-62795",
+"E": "3.99e-56",
+"bits": 208.0,
+"seq": "DKEKQARENHCEIERRRRVKMATYFAELCDMVPSCSNLARKPDKLTILRMAAQFMKNIRTNNNTLALNSTQISQQQDLHKPSFLNDHELKYLMVESCDAFLFGLNCDSLRVIYVSDAIQHILSYTCHDWYSRFIYGKKCVLVV*MDLPVLIIYLDFVHPDDVEKVREQLNLQPQDGSPNTNGNSRILDLKTGTVKKDGHSSGARL",
+"best_matches": [
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula ",
+"XP_013385136.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Lingula "
+]
+},
+{
+"q": "ARNT_Lingula",
+"loc": "CBCSLL010000440.1:64766-65419",
+"E": "3.00e-54",
+"bits": 203.0,
+"seq": "DKEKQARENHCEIERRRRIKMATYFAELCDMVPACSNLARKPDKLTILRMAAQFMKNLRTNNNSLTLNSTQISQQQQIDLHKPSFLNDQELKYLMVESCDAFLFALNCDNLRVMYVSDAIQHILSYTCQDWYSRYFYGMNIINILLACNNNNRRFFIF*DFVHPDDVEKLREQLNLQAQDGSSNVNGRVLDLKTGTIKKDAHSA------GARSG-----KFGFINIDI",
+"best_matches": [
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula ",
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_013385138.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Lingula "
+]
+},
+{
+"q": "ARNT_Hs",
+"loc": "CBCSLL010000127.1:154097-153708",
+"E": "1.66e-12",
+"bits": 73.9,
+"seq": "REKHTQVEAHRRALEKAHFRELSMLITNRSDSKSTKLHHLDLLKIAADQISEMNLRHK---NDPLRPSNLTDNELNFLTIEASNSFLFVTTIEQATFRIIHVTDAINRILNVTREQWLGQDFLKFIHPEDLTR",
+"best_matches": [
+"XP_034328926.1 protein cycle isoform X4 [Crassostrea gigas]",
+"XP_034328763.1 protein cycle isoform X1 [Crassostrea gigas]",
+"NP_055677.3 aryl hydrocarbon receptor nuclear translocator 2 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_Lottia",
+"loc": "CBCSLL010000059.1:212163-212825",
+"E": "1.00e-10",
+"bits": 65.5,
+"seq": "DGFLFVVGPD-GKIMYISETASTHLGLSQVELTGNSIYEYIHPIDHEEMAAVLTAPLPTYNQS----------------------LCSNSEYEIERSFFIRMKC---------------VLAKRNAGLTASG--FKVIHCSGYLKVKQFNLETLSYYGSTTSVNNTENCYQNVG---LVAYGY----SLPSCSITEIRLYSNIFMFRAGQDLKLLFLDSR*VIFFMMINFCIYTHFIRVSQITGYEPQDLVDRTLYHYVHTQDLMALR",
+"best_matches": [
+"NP_005060.1 single-minded homolog 2 long isoform [Homo sapiens]",
+"XP_011420938.2 single-minded homolog 2 isoform X2 [Crassostrea gigas]",
+"NP_033664.2 single-minded homolog 2 short isoform [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "CBCSLL010000754.1:25011-25520",
+"E": "4.11e-07",
+"bits": 55.8,
+"seq": "DGFLFVLGPD-GKIMYISETASTYLGLSQVELTGNSIYEYIHPIDHEEMANVLTVPLPTYCTNNSEYEVD----------------------RSFFIRMKC--------------VLAKRNA-GLTASG--FKVIHCSGYLKIKQFNLDTISCYGSTNNLNSTENCYQNIGLLAYGYSLPNSSITEIRLYSN---MFMFRAGQDLKLLFLDSR",
+"best_matches": [
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"NP_001361698.1 single-minded homolog 1 [Homo sapiens]",
+"NP_005060.1 single-minded homolog 2 long isoform [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "CBCSLL010000124.1:37007-37147",
+"E": "1.20e-05",
+"bits": 51.2,
+"seq": "FINRVTHSEVERRRREKMNRYIDEIAQLLPIDA--VKKLDKLTVLRVAV",
+"best_matches": [
+"NP_001338751.1 basic helix-loop-helix ARNT-like protein 1 isoform d [Homo sapiens]",
+"NP_001338747.1 basic helix-loop-helix ARNT-like protein 1 isoform b [Homo sapiens]",
+"NP_001338746.1 basic helix-loop-helix ARNT-like protein 1 isoform k [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_Lingula",
+"loc": "CBCSLL010000124.1:40303-40632",
+"E": "8.44e-05",
+"bits": 48.1,
+"seq": "RCYSLVGYLSQDLLGMNLTDFIHEEDRNNISDTWNRGKNEI*Q*KIFFFYLY*IVFFFFPLH*VCRDRQIVTSGNYRFRTKDNSYIILQTIFEPFINPWNNEIEIIVARN",
+"best_matches": [
+"XP_047285129.1 basic helix-loop-helix ARNT-like protein 2 isoform X5 [Homo sapiens]",
+"NP_001381458.1 basic helix-loop-helix ARNT-like protein 2 isoform 11 [Homo sapiens]",
+"NP_001381457.1 basic helix-loop-helix ARNT-like protein 2 isoform 10 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "CBCSLL010000097.1:15489-15286",
+"E": "4.02e-04",
+"bits": 46.2,
+"seq": "NNESLSEEFVTHLNIYGKFIFIDAKFVNIFLCFYIYLLFSRARQYLGYSSFELIGRTFFDFVHPDDLS",
+"best_matches": [
+"NP_731308.1 tango, isoform A [Drosophila melanogaster]",
+"NP_001262397.1 tango, isoform B [Drosophila melanogaster]",
+"XP_011419462.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Crassost"
+]
+}
+]
+}
+},
+{
+"acc": "GCA_965120315.2",
+"species": "Rotaria socialis",
+"clade": "Bdelloidea",
+"markers": 45,
+"hits": {
+"HIFa": [
+{
+"q": "HIFa_Lottia",
+"loc": "CBCPMT020000385.1:17709-18248",
+"E": "2.01e-33",
+"bits": 125.0,
+"seq": "NFSCD*ILDGFLFVLGPDGKIMYISETASTYLGLSQVELTGNSIYEYIHPIDHEEMANVLTVPLPTYCTNNSEYEVD-RSFFIRMKCVLAK--RNAGLTASGFKVIHCSGYLKIKQFNLDTISCYGSTNNLNSTENCYQNIGLLAYGYSLPNSSITEIRLYSNMFMFRAGQDLKLLFLDSR*Q",
+"best_matches": [
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"NP_001361698.1 single-minded homolog 1 [Homo sapiens]",
+"NP_033664.2 single-minded homolog 2 short isoform [Homo sapiens]"
+]
+},
+{
+"q": "HIFa_Lottia",
+"loc": "CBCPMT020000011.1:187067-187597",
+"E": "5.36e-27",
+"bits": 114.0,
+"seq": "NQILDGFLFVVGPDGKIMYISETASTHLGLSQVELTGNSIYEYIHPIDHEEMAAVLTAPLPTYNQSLCSNSEYEI-ERSFFIRMKCVLAK--RNAGLTASGFKVIHCSGYLKVKQFNLETLSYYGSTTSVNNTENCYQNVGLVAYGYSLPSCSITEIRLYSNIFMFRAGQDLKLLFLDSR",
+"best_matches": [
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"NP_001361698.1 single-minded homolog 1 [Homo sapiens]",
+"XP_016883931.1 single-minded homolog 2 isoform X2 [Homo sapiens]"
+]
+},
+{
+"q": "HIFa_HIF3A",
+"loc": "CBCPMT020000237.1:136926-136729",
+"E": "8.92e-10",
+"bits": 64.3,
+"seq": "RANNDDRKAKSRVAAKHRRSAENKEFTDLSKLLPLQQQIAAQLDKASIIRLTISYLRLHEFLSHGD",
+"best_matches": [
+"NP_001261207.1 trachealess, isoform D [Drosophila melanogaster]",
+"NP_523872.2 trachealess, isoform A [Drosophila melanogaster]",
+"NP_001261210.1 trachealess, isoform G [Drosophila melanogaster]"
+]
+},
+{
+"q": "HIFa_HIF1A",
+"loc": "CBCPMT020000265.1:41586-41377",
+"E": "6.25e-04",
+"bits": 45.8,
+"seq": "SLNCFLLVVKSNPYNTEIVYVSKNISSYLGYSQHEILNQSLFKFIFPSYHDRLRDYLINDHRGSILLKIK",
+"best_matches": [
+"NP_001521.1 hypoxia-inducible factor 1-alpha isoform 1 [Homo sapiens]",
+"NP_001230013.1 hypoxia-inducible factor 1-alpha isoform 3 [Homo sapiens]",
+"XP_009065767.1 hypothetical protein LOTGIDRAFT_133221, partial [Lottia gigantea]"
+]
+}
+],
+"EGLN": [
+{
+"q": "EGLN_Lingula",
+"loc": "CBCPMT020000015.1:15308-15150",
+"E": "7.70e-04",
+"bits": 43.9,
+"seq": "CEICGKAAS-RMCSKCRVTYYCSEEHQAADNIGIHDKICSTLASLRLKQPFLPS",
+"best_matches": [
+"XP_011434471.1 zinc finger MYND domain-containing protein 12 [Crassostrea gigas]",
+"XP_009058761.1 hypothetical protein LOTGIDRAFT_123333 [Lottia gigantea]",
+"XP_013404320.1 zinc finger MYND domain-containing protein 12 [Lingula anatina]"
+]
+}
+],
+"VHL": [],
+"ADO": [
+{
+"q": "ADO_oyster",
+"loc": "CBCPMT020000485.1:71259-71885",
+"E": "2.32e-25",
+"bits": 106.0,
+"seq": "DCIDSLRRSMNRITKHDLNFTLFDNIKNGQPSNPIDQRNQEVFLNSNAPVFYMKLYEDNVISVGIFIIKSHHRMPLHDHPRMFGLIKVLDGQGHLNAYN--------VLFEKSE------NELIGTRHISTSINSQSETAVLYPNQSNIHEIYTIDNDHCAFLDILSPPY---SNENDCTCYIA---KPSSVQSATNINENDRNYILKRIFD-DEYYTESLQYTGPIISL",
+"best_matches": [
+"XP_011417773.2 2-aminoethanethiol dioxygenase [Crassostrea gigas]",
+"XP_013383160.1 2-aminoethanethiol dioxygenase [Lingula anatina]",
+"XP_009059073.1 hypothetical protein LOTGIDRAFT_123657 [Lottia gigantea]"
+]
+}
+],
+"ARNT": [
+{
+"q": "ARNT_Lingula",
+"loc": "CBCPMT020000109.1:61651-61037",
+"E": "2.77e-56",
+"bits": 209.0,
+"seq": "DKEKQARENHCEIERRRRVKMATYFAELCDMVPSCSNLARKPDKLTILRMAAQFMKNIRTNNNTLALNSTQISQQQDLHKPSFLNDHELKYLMVESCDAFLFGLNCDSLRVIYVSDAIQHILSYTCHDWYSRFIYGKKCVLVV*MDLLILIIYLDFVHPDDVEKVREQLNLQPQDGSPNTNGNSRILDLKTGTVKKDGHSSGARL",
+"best_matches": [
+"XP_013385136.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Lingula ",
+"XP_013385138.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Lingula ",
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula "
+]
+},
+{
+"q": "ARNT_Lingula",
+"loc": "CBCPMT020000098.1:173871-173254",
+"E": "4.54e-83",
+"bits": 205.0,
+"seq": "DKEKQARENHCEIERRRRIKMATYFAELCDMVPACSNLARKPDKLTILRMAAQFMKNLRTNNNSLTLNSTQMSQQQQVDLHKPSFLNDQELKYLMVESCDAFLFALNCDNLRVIYVSDAIQHILSYTCQDWYSRYFYGMNIINILLIYNNNRKFFYL*DFVHPDDVEKLREQLNLQPQDGNSNVNGRVLDLKTGTIKKDAHSTGAR",
+"best_matches": [
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula ",
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "CBCPMT020000219.1:21903-22283",
+"E": "7.46e-12",
+"bits": 71.2,
+"seq": "REKHTQVEAHRRALEKAHFRELSMLITNRSDSKSTKLHHLDLLKIAADQISEMNLRHK---NDPLRPSNLTDNELNFLTVEASNSFLFVTTVEQATFPIIHVTDAINRILNVTRDQWLGQDFLKFIHPED",
+"best_matches": [
+"XP_034328926.1 protein cycle isoform X4 [Crassostrea gigas]",
+"NP_055677.3 aryl hydrocarbon receptor nuclear translocator 2 [Homo sapiens]",
+"XP_034328823.1 protein cycle isoform X2 [Crassostrea gigas]"
+]
+},
+{
+"q": "ARNT_Hs",
+"loc": "CBCPMT020000004.1:541264-541109",
+"E": "2.11e-07",
+"bits": 57.0,
+"seq": "RITHSEVERRRREKMNHYIDEIAQLLPI--DLVKKLDKLTVLRVAVDTIKHLKG",
+"best_matches": [
+"XP_016873228.1 basic helix-loop-helix ARNT-like protein 1 isoform X3 [Homo sapiens]",
+"XP_011518409.2 basic helix-loop-helix ARNT-like protein 1 isoform X4 [Homo sapiens]",
+"XP_016873227.1 basic helix-loop-helix ARNT-like protein 1 isoform X1 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "CBCPMT020000011.1:187070-187597",
+"E": "3.47e-07",
+"bits": 55.8,
+"seq": "QILDGFLFVVGPD-GKIMYISETASTHLGLSQVELTGNSIYEYIHPIDHEEMAAVL---------------TAPLPTYNQSLCSNSEYEIERSFFIRMKC--------------VLAKRNA-GLTASG--FKVIHCSGYLKVKQFNLETLSYYGSTTSVNNTENCYQNVGLVAYGY-SLPSCSITEIRLYSNI--FMFRAGQDLKLLFLDSR",
+"best_matches": [
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"NP_001361698.1 single-minded homolog 1 [Homo sapiens]",
+"XP_016883931.1 single-minded homolog 2 isoform X2 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "CBCPMT020000385.1:17733-18242",
+"E": "3.55e-07",
+"bits": 55.8,
+"seq": "DGFLFVLGPD-GKIMYISETASTYLGLSQVELTGNSIYEYIHPIDHEEMANVLTVPLPTYCTNNSEYEVD----------------------RSFFIRMKC--------------VLAKRNA-GLTASG--FKVIHCSGYLKIKQFNLDTISCYGSTNNLNSTENCYQNIGLLAYGYSLPNSSITEIRLYSN---MFMFRAGQDLKLLFLDSR",
+"best_matches": [
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"NP_001361698.1 single-minded homolog 1 [Homo sapiens]",
+"NP_005060.1 single-minded homolog 2 long isoform [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_oyster",
+"loc": "CBCPMT020000004.1:537916-537608",
+"E": "8.32e-06",
+"bits": 51.6,
+"seq": "RCYSLLGYLSQDLLGMNLTDFIHEEDRNKINDTWNRGKNEI*Q*NVFFFFPLH*VCRDRQIVTSGNYRFRTQDNSYIVLQTIFEPFINPWNNEIEIIVARNKT",
+"best_matches": [
+"XP_047285127.1 basic helix-loop-helix ARNT-like protein 2 isoform X3 [Homo sapiens]",
+"NP_064568.3 basic helix-loop-helix ARNT-like protein 2 isoform 1 [Homo sapiens]",
+"NP_001381454.1 basic helix-loop-helix ARNT-like protein 2 isoform 7 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "CBCPMT020000237.1:136469-136299",
+"E": "0.001",
+"bits": 44.7,
+"seq": "SLDGFIFALSSD-GRILYISESVSSSLGLSMVEMTGNFIFNYLHEDDKKVFADALGFE",
+"best_matches": [
+"XP_009061621.1 hypothetical protein LOTGIDRAFT_127403, partial [Lottia gigantea]",
+"XP_013394282.1 protein trachealess [Lingula anatina]",
+"NP_001261208.1 trachealess, isoform E [Drosophila melanogaster]"
+]
+},
+{
+"q": "ARNT_Lottia",
+"loc": "CBCPMT020000117.1:15664-15858",
+"E": "4.51e-04",
+"bits": 44.3,
+"seq": "QNDRLRPSNLTNNEYHF*KL*PSNLFLIVTTIEPKSFRIIHVTDAMNCILNVTREDWFGEDFFNL",
+"best_matches": [
+"XP_009061758.1 hypothetical protein LOTGIDRAFT_179263 [Lottia gigantea]",
+"NP_731308.1 tango, isoform A [Drosophila melanogaster]",
+"NP_001262397.1 tango, isoform B [Drosophila melanogaster]"
+]
+}
+]
+}
+},
+{
+"acc": "GCA_905251635.1",
+"species": "Rotaria sordida",
+"clade": "Bdelloidea",
+"markers": 45,
+"hits": {
+"HIFa": [
+{
+"q": "HIFa_Lottia",
+"loc": "CAJNOT010001113.1:48603-49115",
+"E": "1.12e-27",
+"bits": 117.0,
+"seq": "LDGFLFVLGPDGKIMYISETASTHLGLSQVELTGNSIYEYIHPIDHEEMANVLTVPLPTYCTNNSEYEID-RSFFIRMKCVLAK--RNAGLTASGFKVIHCSGYLKIKQFNFDTLSCYNSTNNLNSTENYYQNIGLLAYGYSLPNSSITEVRLYSNMFMFRAGQDLKLLFLDSR",
+"best_matches": [
+"NP_005060.1 single-minded homolog 2 long isoform [Homo sapiens]",
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"XP_016883931.1 single-minded homolog 2 isoform X2 [Homo sapiens]"
+]
+},
+{
+"q": "HIFa_Lottia",
+"loc": "CAJNOT010000281.1:58430-57906",
+"E": "2.08e-24",
+"bits": 107.0,
+"seq": "LDGFLFVVGPDGKIMYISETASTHLGLSQVELTGNSIYEYIHPIDHEEMATVLTAPLPTYSQTLCSNSEYEI-ERSFFIRMKCVLAK--RNAGLTASGFKVIHCSGYLKVKQFNLDTLSYYGSTNNLNNNTENCYQNVGLVAYGYSLPSCSITEVRLYSNMFMFRAGQDLKLLFLDSR",
+"best_matches": [
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"NP_001361698.1 single-minded homolog 1 [Homo sapiens]",
+"NP_005060.1 single-minded homolog 2 long isoform [Homo sapiens]"
+]
+},
+{
+"q": "HIFa_HIF3A",
+"loc": "CAJNOT010001427.1:46220-46417",
+"E": "8.03e-10",
+"bits": 65.5,
+"seq": "RNNNDDRKAKSRVAAKHRRSAENKEFTDLSKLLPLQQQIAAQLDKASIIRLTISYLRLHEFLSHGD",
+"best_matches": [
+"NP_523872.2 trachealess, isoform A [Drosophila melanogaster]",
+"XP_009061621.1 hypothetical protein LOTGIDRAFT_127403, partial [Lottia gigantea]",
+"NP_001261210.1 trachealess, isoform G [Drosophila melanogaster]"
+]
+},
+{
+"q": "HIFa_HIF1A",
+"loc": "CAJNOT010002529.1:9838-10005",
+"E": "3.75e-04",
+"bits": 47.0,
+"seq": "MNCFFLVVKSN-----PYNTEIVYVSRNISSYLGYSQHEVLNHSLFEFIFPSYHDRLRDYL",
+"best_matches": [
+"NP_001230013.1 hypoxia-inducible factor 1-alpha isoform 3 [Homo sapiens]",
+"NP_001521.1 hypoxia-inducible factor 1-alpha isoform 1 [Homo sapiens]",
+"NP_851397.1 hypoxia-inducible factor 1-alpha isoform 2 [Homo sapiens]"
+]
+}
+],
+"EGLN": [],
+"VHL": [],
+"ADO": [
+{
+"q": "ADO_oyster",
+"loc": "CAJNOT010000007.1:8618-8085",
+"E": "8.79e-23",
+"bits": 99.4,
+"seq": "ILTLIKQAKQTFSLISSNNDPN-DCIDSLRRLMNRITKYDLNFTLFDNMKNSQSLNSIDQKNLDKFINSNAPVFYMKLYEDNIISVGIFIIKSHHRMPLHDHPHMFGLIKVLDGHGHLNAY--------------NILFEKNENELICSKHISTSINSQSETAVLYPNKLNIHEIYATNNDHCAFLDILSPPY",
+"best_matches": [
+"XP_011417773.2 2-aminoethanethiol dioxygenase [Crassostrea gigas]",
+"XP_009059073.1 hypothetical protein LOTGIDRAFT_123657 [Lottia gigantea]",
+"XP_013383160.1 2-aminoethanethiol dioxygenase [Lingula anatina]"
+]
+}
+],
+"ARNT": [
+{
+"q": "ARNT_Lingula",
+"loc": "CAJNOT010001543.1:9349-8945",
+"E": "1.00e-52",
+"bits": 166.0,
+"seq": "DKEKQARENHCEIERRRRVKMATYFAELCDMVPACSNLARKPDKLTILRMAAQFMKTLRTNNNSLSLNSAQISQQQDIHKPSFLNDNELKYLMVESCDAFLFALNCDNLRVIYISDAIQHILSYTCHDWYSRFFY",
+"best_matches": [
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]",
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula "
+]
+},
+{
+"q": "ARNT_Lingula",
+"loc": "CAJNOT010001527.1:33816-34235",
+"E": "5.70e-52",
+"bits": 165.0,
+"seq": "DKEKQARENHCEIERRRRIKMATYFAELCDMVPSCSNLARKPDKLTILRMAAQFMKNLRTNNNSLSLNSTQISQQQQQQQVDVHKPSFLNDQELKYLMVESCDAFLFALNCDNLRIIYVSDAIQHILSYTCQDWYSRYFY",
+"best_matches": [
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]",
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula "
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "CAJNOT010000011.1:194975-194442",
+"E": "1.06e-13",
+"bits": 77.8,
+"seq": "REKHTLVEAHRRALEKAHFRELSMLITNRNDSKSTKLHHLDLLKIAAEEISKMNLRH---KNDPLRPSNLTDNELNFLTIEASNSFLFVTTVEPSSFHVIYVTDAINRILNVTCEQWLGQNFLSFIHPDDFIRYRSQL-TALNQRMGMTIHLE------------------------CRLKQGNNDTYSSVIIDGMTKRID--NSLKP",
+"best_matches": [
+"NP_055677.3 aryl hydrocarbon receptor nuclear translocator 2 [Homo sapiens]",
+"XP_011419460.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Crassost",
+"NP_731308.1 tango, isoform A [Drosophila melanogaster]"
+]
+},
+{
+"q": "ARNT_Hs",
+"loc": "CAJNOT010002892.1:9080-9505",
+"E": "1.33e-11",
+"bits": 71.6,
+"seq": "SDDLARKREEHRLVEEHRRAIEQERFTEISMLITNRSDLKST------KLRHIDVLEIAVDEISKI---NL*HKNDPLRPSNLTDNELNFLTIEASNLFLFVTTIESTSFRVIYVTDAINRILNITRDQWLEQDFLLFIHPVDFIRFRSQL",
+"best_matches": [
+"NP_001272965.1 aryl hydrocarbon receptor nuclear translocator isoform 6 [Homo sapiens]",
+"XP_016856777.1 aryl hydrocarbon receptor nuclear translocator isoform X1 [Homo sapiens]",
+"NP_001337153.1 aryl hydrocarbon receptor nuclear translocator isoform 7 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_Hs",
+"loc": "CAJNOT010000220.1:105671-105510",
+"E": "4.57e-07",
+"bits": 56.6,
+"seq": "ILRITHSEIERRRREKMNRYIDEIAQLLPMDA--VKKLDKLTVLRVAVDTIKHLKG",
+"best_matches": [
+"XP_016873228.1 basic helix-loop-helix ARNT-like protein 1 isoform X3 [Homo sapiens]",
+"XP_011518409.2 basic helix-loop-helix ARNT-like protein 1 isoform X4 [Homo sapiens]",
+"NP_001338734.1 basic helix-loop-helix ARNT-like protein 1 isoform g [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "CAJNOT010001113.1:48606-49115",
+"E": "5.00e-07",
+"bits": 56.2,
+"seq": "DGFLFVLGPD-GKIMYISETASTHLGLSQVELTGNSIYEYIHPIDHEEMANVLTVPLPTYCTNNSEYEID----------------------RSFFIRMKC--------------VLAKRNA-GLTASG--FKVIHCSGYLKIKQFNFDTLSCYNSTNNLNSTENYYQNIGLLAYGYSLPNSSITEVRLYSN---MFMFRAGQDLKLLFLDSR",
+"best_matches": [
+"NP_005060.1 single-minded homolog 2 long isoform [Homo sapiens]",
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"XP_016883931.1 single-minded homolog 2 isoform X2 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "CAJNOT010000281.1:58427-58113",
+"E": "3.92e-06",
+"bits": 53.1,
+"seq": "DGFLFVVGPD-GKIMYISETASTHLGLSQVELTGNSIYEYIHPIDHEEMATVLTAP--------LPTYSQTLCSNSEYE-------IERSFFIRMKC--------------VLAKRNA-GLTASG--FKVIHCSGYLK",
+"best_matches": [
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"NP_001361698.1 single-minded homolog 1 [Homo sapiens]",
+"NP_033664.2 single-minded homolog 2 short isoform [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_Lingula",
+"loc": "CAJNOT010000220.1:102268-102164",
+"E": "6.75e-04",
+"bits": 34.3,
+"seq": "YRFRTIDNSYVILQTIFEPFVNPWNDEIEIIVARN",
+"best_matches": [
+"NP_524168.2 cycle [Drosophila melanogaster]",
+"NP_064568.3 basic helix-loop-helix ARNT-like protein 2 isoform 1 [Homo sapiens]",
+"NP_001381454.1 basic helix-loop-helix ARNT-like protein 2 isoform 7 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_Lottia",
+"loc": "CAJNOT010002529.1:10407-10502",
+"E": "6.37e-04",
+"bits": 33.1,
+"seq": "FLS*RARQYLGYSSFELIGRTYFDFVHPDDLS",
+"best_matches": [
+"XP_047295175.1 hypoxia-inducible factor 3-alpha isoform X16 [Homo sapiens]",
+"XP_016882626.1 hypoxia-inducible factor 3-alpha isoform X8 [Homo sapiens]",
+"XP_005259213.1 hypoxia-inducible factor 3-alpha isoform X15 [Homo sapiens]"
+]
+}
+]
+}
+},
+{
+"acc": "GCA_905250075.1",
+"species": "Rotaria sp Silwood1",
+"clade": "Bdelloidea",
+"markers": 45,
+"hits": {
+"HIFa": [
+{
+"q": "HIFa_HIF1A",
+"loc": "CAJNOP010000643.1:57483-56797",
+"E": "8.66e-28",
+"bits": 125.0,
+"seq": "KCKIFFFYT*ILDGFLFVLGPDGKIMYISETASTHLGLSQVELTGNSIYEYIHPIDHEEMANVLTIPLPTYCTNNSEYEIDRSFFIRMKCVLAKRNA--GLTASGFKVIHCSGYLKIKQFNFDTLSCYNSTNNTENC-YQNIG---LLAFGYSLPSCSITEIRLYSNMFMFRAGQDLKLLFLDSR**NIKNTKIIKIYFYFRVSQITGYEPQDLVDRSLYHYVHTQDLMALRWAH",
+"best_matches": [
+"XP_013414163.1 single-minded homolog 2 isoform X1 [Lingula anatina]",
+"XP_013414169.1 single-minded homolog 2 isoform X3 [Lingula anatina]",
+"XP_013414166.1 single-minded homolog 2 isoform X3 [Lingula anatina]"
+]
+},
+{
+"q": "HIFa_Lottia",
+"loc": "CAJNOP010000634.1:58148-57645",
+"E": "2.47e-27",
+"bits": 117.0,
+"seq": "LDGFLFVLGPDGKIMYISETASTHLGLSQVELTGNSIYEYIHPIDHEEMANVLTIPLPTYCTNNSEYEID-RSFFIRMKCVLAK--RNAGLTASGFKVIHCSGYLKIKQFNFDTLSCYNSTNNTENCYQNIGLLAFGYSLPSCSITEIRLYSNMFMFRAGQDLKLLFLDSR",
+"best_matches": [
+"NP_005060.1 single-minded homolog 2 long isoform [Homo sapiens]",
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"NP_033664.2 single-minded homolog 2 short isoform [Homo sapiens]"
+]
+},
+{
+"q": "HIFa_Lottia",
+"loc": "CAJNOP010012123.1:17-562",
+"E": "7.50e-25",
+"bits": 109.0,
+"seq": "LDGFLFVVGPDGKIMYISETASTHLGLSQVELTGNSIYEYIHPIDHEEMSAVLTAPLPTYNQTLCTNNEYEI-ERSFFIRMKCVLAK--RNAGLTASGFKVIHCSGYLKVKQFNLDTLSYYGSINNSNNTENCYQNVGLVAYGYSLPSCSITEIRLYSNMFMFRAGQDLKLLFLDSRYDCFVLLF",
+"best_matches": [
+"NP_005060.1 single-minded homolog 2 long isoform [Homo sapiens]",
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"NP_033664.2 single-minded homolog 2 short isoform [Homo sapiens]"
+]
+},
+{
+"q": "HIFa_Lingula",
+"loc": "CAJNOP010001476.1:829-650",
+"E": "3.12e-09",
+"bits": 64.7,
+"seq": "KEKSKNAARSRREKENAEFFELAKLLPLPHAITDQLDKASVIRLTTSYLKMRAIIPEGKK",
+"best_matches": [
+"XP_016883931.1 single-minded homolog 2 isoform X2 [Homo sapiens]",
+"XP_009060317.1 hypothetical protein LOTGIDRAFT_106747 [Lottia gigantea]",
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]"
+]
+},
+{
+"q": "HIFa_Lottia",
+"loc": "CAJNOP010000003.1:631012-630833",
+"E": "5.66e-10",
+"bits": 64.7,
+"seq": "NNDDRKAKSRVAAKHRRSAENKEFTDLSKLLPLQQQIAAQLDKASIIRLTISYLRLHEFL",
+"best_matches": [
+"NP_001261207.1 trachealess, isoform D [Drosophila melanogaster]",
+"NP_001261208.1 trachealess, isoform E [Drosophila melanogaster]",
+"NP_001261210.1 trachealess, isoform G [Drosophila melanogaster]"
+]
+},
+{
+"q": "HIFa_Lottia",
+"loc": "CAJNOP010000001.1:633025-632846",
+"E": "5.66e-10",
+"bits": 64.7,
+"seq": "NNDDRKAKSRVAAKHRRSAENKEFTDLSKLLPLQQQIAAQLDKASIIRLTISYLRLHEFL",
+"best_matches": [
+"NP_001261207.1 trachealess, isoform D [Drosophila melanogaster]",
+"NP_001261208.1 trachealess, isoform E [Drosophila melanogaster]",
+"NP_001261210.1 trachealess, isoform G [Drosophila melanogaster]"
+]
+},
+{
+"q": "HIFa_Lingula",
+"loc": "CAJNOP010001473.1:828-655",
+"E": "6.63e-09",
+"bits": 63.5,
+"seq": "KEKSKNAARSRREKENAEFFELAKLLPLPHAITDQLDKASVIRLTTSYLKMRAIIPEG",
+"best_matches": [
+"XP_016883931.1 single-minded homolog 2 isoform X2 [Homo sapiens]",
+"XP_009060317.1 hypothetical protein LOTGIDRAFT_106747 [Lottia gigantea]",
+"XP_047296909.1 single-minded homolog 2 isoform X3 [Homo sapiens]"
+]
+}
+],
+"EGLN": [],
+"VHL": [],
+"ADO": [
+{
+"q": "ADO_oyster",
+"loc": "CAJNOP010000021.1:2508516-2507800",
+"E": "1.87e-24",
+"bits": 105.0,
+"seq": "ILTLIKQAKQTFSMILSNNDHNYDSNDCIDSLRRSMNRITKYDLNFTLFDNIKNSQSLNSIDQKNLEKFLNSNAPVFYIKLYEDSIISVGIFIIKSHHRMPLHDHPRMFGLIKVLDGHGHLNAYNV--LFE---KNENERICSKHI---------STSINSQSETAVLYPNKLNIHEIYAINNDHCAFLDILSPPYSNENDC-TC-YIAKPEPTPSSSQSTTDFNENERNYILKRISD-DEYYTESLQYTGPPISL",
+"best_matches": [
+"XP_011417773.2 2-aminoethanethiol dioxygenase [Crassostrea gigas]",
+"XP_009059073.1 hypothetical protein LOTGIDRAFT_123657 [Lottia gigantea]",
+"XP_013383160.1 2-aminoethanethiol dioxygenase [Lingula anatina]"
+]
+},
+{
+"q": "ADO_oyster",
+"loc": "CAJNOP010000022.1:2505905-2505189",
+"E": "3.87e-24",
+"bits": 103.0,
+"seq": "ILTLIRQAKQTFSMILSNNDHNYDSNDCIDSLRRSMNRITKYDLNFTLFDNIKNSQSLNSIDQKNLEKFLNSNAPVFYIKLYEDSIISVGIFIIKSHHRMPLHDHPRMFGLIKVLDGHGHLNAYNV--LFE---KNENERICSKHI---------STSINSQSETAVLYPNKLNIHEIYAINNDHCAFLDILSPPYSNENDC-TC-YIAKPEPTPSSSQSTTDFNENERNYILKRISD-DEYYTESLQYTGPPISL",
+"best_matches": [
+"XP_011417773.2 2-aminoethanethiol dioxygenase [Crassostrea gigas]",
+"XP_009059073.1 hypothetical protein LOTGIDRAFT_123657 [Lottia gigantea]",
+"XP_013383160.1 2-aminoethanethiol dioxygenase [Lingula anatina]"
+]
+}
+],
+"ARNT": [
+{
+"q": "ARNT_Lingula",
+"loc": "CAJNOP010000157.1:260072-258606",
+"E": "2.67e-85",
+"bits": 296.0,
+"seq": "DKEKQARENHCEIERRRRIKMATYFAELCDMVPSCSNLARKPDKLTILRMAAQFMKNLRTNNNSLPLNSTQISQQPQIDLHKPSFLNDQELKYLMVESCDAFLFALNCDNLRIIYVSDAIQNILSYTCQDWYSRYFYGITKKKNKIFIDLFK*IKFLFVFCFKDFVHPDDVEKLREQLNLQPQDGNTNGNGRVLDLKTGTIKKDAHTTGARSGKFFVIIIDF**KKTRLSSKAQTLC*FLVNIFNQIFFSLFIVSSKRSFICRLRVGS--ANPLDHTHQNPFINPCILRRRHRTSLGPSIDGHLYEVVHISGYIRN-----LNIHHHPSSHHDNPSSSTTTTTTATTTSSSNSNGQMAFIAIARIQNSCSPNVNDLTNGSISSLNCLTTEFTCRCNSDTSEILFIDQRCTPIIGYKTHELLHKILYDQIHIDDQIKFQDLFKRTVTQKNLSNTSSNLTNIIVRFRTNIDNEYISLKTSTYAFCNPCTDDIEFIIVT",
+"best_matches": [
+"XP_013385136.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Lingula ",
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula "
+]
+},
+{
+"q": "ARNT_Lingula",
+"loc": "CAJNOP010000160.1:256768-256352",
+"E": "1.37e-78",
+"bits": 165.0,
+"seq": "DKEKQARENHCEIERRRRIKMATYFAELCDMVPSCSNLARKPDKLTILRMAAQFMKNLRTNNNSLPLNSTQISQQPQIDLHKPSFLNDQELKYLMVESCDAFLFALNCDNLRIIYVSDAIQNILSYTCQDWYSRYFYGI",
+"best_matches": [
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]",
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_013385136.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Lingula "
+]
+},
+{
+"q": "ARNT_Lingula",
+"loc": "CAJNOP010000001.1:1207782-1207378",
+"E": "9.41e-53",
+"bits": 165.0,
+"seq": "DKEKQARENHCEIERRRRVKMATYFAELCDMVPACSNLARKPDKLTILRMAAQFMKNLRTNNNSLSLNSTQLSQQQDLHKPSFLNDNELKYLMVESCDAFLFALNCDNLRVIYISDAIQHILSYTCHDWYSRFFY",
+"best_matches": [
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]",
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula "
+]
+},
+{
+"q": "ARNT_Lingula",
+"loc": "CAJNOP010000003.1:1205159-1204755",
+"E": "6.23e-52",
+"bits": 165.0,
+"seq": "DKEKQARENHCEIERRRRVKMATYFAELCDMVPACSNLARKPDKLTILRMAAQFMKNLRTNNNSLSLNSTQLSQQQDLHKPSFLNDNELKYLMVESCDAFLFALNCDNLRVIYISDAIQHILSYTCHDWYSRFFY",
+"best_matches": [
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]",
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula "
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "CAJNOP010000018.1:139468-139872",
+"E": "3.44e-14",
+"bits": 80.5,
+"seq": "REKHTQVEAHRRALEKAHFRELSMLITNRSDSKSTKLHHLDLLKIAADEISKMNLRHK---NDPLRPSNLTDNELNFLTIEASNSFLFVTTIEPLSFRVIHVTDAINRILNITPDQWLGQNFLSFIHPDDLIRFRSQL",
+"best_matches": [
+"NP_055677.3 aryl hydrocarbon receptor nuclear translocator 2 [Homo sapiens]",
+"XP_047276657.1 aryl hydrocarbon receptor nuclear translocator isoform X10 [Homo sapiens]",
+"XP_016856782.1 aryl hydrocarbon receptor nuclear translocator isoform X11 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "CAJNOP010000019.1:138118-138522",
+"E": "3.65e-14",
+"bits": 80.1,
+"seq": "REKHTQVEAHRRALEKAHFRELSMLITNRSDSKSTKLHHLDLLKIAADEISKMNLRHK---NDPLRPSNLTDNELNFLTIEASNSFLFVTTIEPLSFRVIHVTDAINRILNITPDQWLGQNFLSFIHPDDLIRFRSQL",
+"best_matches": [
+"NP_055677.3 aryl hydrocarbon receptor nuclear translocator 2 [Homo sapiens]",
+"XP_047276657.1 aryl hydrocarbon receptor nuclear translocator isoform X10 [Homo sapiens]",
+"XP_016856782.1 aryl hydrocarbon receptor nuclear translocator isoform X11 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_Hs",
+"loc": "CAJNOP010000001.1:5321512-5321901",
+"E": "1.16e-13",
+"bits": 79.3,
+"seq": "IIRITHSEIERRRREKMNRYIDEIAQLLPIDA--VKKLDKLTVLRVAVDTIKHLKGRKEIYFLN*N*RFLLFIGTTSKVSSSGFGKQIYLNDNELLELILATIDQLGTYFFLIIECQKGRICYASSSTETTL",
+"best_matches": [
+"XP_047276675.1 aryl hydrocarbon receptor nuclear translocator isoform X25 [Homo sapiens]",
+"XP_047276656.1 aryl hydrocarbon receptor nuclear translocator isoform X9 [Homo sapiens]",
+"XP_016856784.1 aryl hydrocarbon receptor nuclear translocator isoform X24 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_Hs",
+"loc": "CAJNOP010000003.1:5317928-5318317",
+"E": "9.97e-14",
+"bits": 79.3,
+"seq": "IIRITHSEIERRRREKMNRYIDEIAQLLPIDA--VKKLDKLTVLRVAVDTIKHLKGRKEIYFLN*N*RFLLFIGTTSKVSSSGFGKQIYLNDNELLELILATIDQLGTYFFLIIECQKGRICYASSSTETTL",
+"best_matches": [
+"XP_047276675.1 aryl hydrocarbon receptor nuclear translocator isoform X25 [Homo sapiens]",
+"XP_047276656.1 aryl hydrocarbon receptor nuclear translocator isoform X9 [Homo sapiens]",
+"XP_016856784.1 aryl hydrocarbon receptor nuclear translocator isoform X24 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "CAJNOP010000238.1:234334-234816",
+"E": "5.59e-12",
+"bits": 73.2,
+"seq": "DEAKEQDDDNVRAKKRKIHQEIEERRRQTESKHFCELSSLITHWFPSKSS---KYTQLVSLYLATELLNKINLRDQCSS---LLPSYLTEAEVNFLRFEASKAFLFVTTVDSTLFHIKHVTNSIYRILYFKPEQWLGQNLVSFVHPDDLLQVQSQLISLTKQIDKKI",
+"best_matches": [
+"XP_011419459.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Crassost",
+"XP_011419461.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Crassost",
+"NP_731308.1 tango, isoform A [Drosophila melanogaster]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "CAJNOP010000242.1:231941-232423",
+"E": "1.58e-11",
+"bits": 71.6,
+"seq": "DEAKEQDDDNVRAKKRKIHQEIEERRRQTESKHFRELSSLITHWFPSKSS---KYTQLVSLYLATELLNKINLRDQCSS---LLPSYLTEAEVNFLHFEASKAFLFVTTVDSTLFHIKHVTNSIYRILYFKPEQWLGQNFVSFIHPDDLLQVQSQLISLTKQIDKKI",
+"best_matches": [
+"XP_011419459.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Crassost",
+"XP_011419461.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Crassost",
+"NP_731308.1 tango, isoform A [Drosophila melanogaster]"
+]
+},
+{
+"q": "ARNT_Hs",
+"loc": "CAJNOP010000207.1:20219-20662",
+"E": "2.00e-10",
+"bits": 68.6,
+"seq": "SDEERNSNDLAR-KREAHRKVEEDRLAREKKLFTELLMLITNRSDSKSKKLRHIDVLEKAVDEISKINLRHK---NDPLRPSNLTDNELNFLKIEASNSFLFVTTIEPTSFRVIYVTDTINRVLNVTPDQWLEQDFLSFIHPMDFIRFGSQL",
+"best_matches": [
+"XP_016856777.1 aryl hydrocarbon receptor nuclear translocator isoform X1 [Homo sapiens]",
+"NP_001337153.1 aryl hydrocarbon receptor nuclear translocator isoform 7 [Homo sapiens]",
+"XP_047276675.1 aryl hydrocarbon receptor nuclear translocator isoform X25 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "CAJNOP010000214.1:17042-17446",
+"E": "4.16e-10",
+"bits": 67.0,
+"seq": "REDHRKVEEKRRAIEKKLFRELLMLMTNRSDSKSKKLRHIDVLEKAVHKISKINLRH---KNDPLRPSNLTDNELNFLKIEASNSFLFVTTIEPTSFRVIYVTDTINRVLNVTPDQWLEQDFLSFIHPVDFIRFENQL",
+"best_matches": [
+"XP_011419460.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Crassost",
+"NP_055677.3 aryl hydrocarbon receptor nuclear translocator 2 [Homo sapiens]",
+"NP_731308.1 tango, isoform A [Drosophila melanogaster]"
+]
+}
+]
+}
+},
+{
+"acc": "GCA_905329745.1",
+"species": "Rotaria sp Silwood2",
+"clade": "Bdelloidea",
+"markers": 45,
+"hits": {
+"HIFa": [
+{
+"q": "HIFa_Lottia",
+"loc": "CAJNSZ010000730.1:12031-11519",
+"E": "3.55e-27",
+"bits": 116.0,
+"seq": "LDGFLFVLGPDGKIMYISETASTHLGLSQVELTGNSIYEYIHPIDHEEMANVLTVPLPTYCTNNSEYEID-RSFFIRMKCVLAK--RNAGLTASGFKVIHCSGYLKIKQFNLDTLSCYSSTNNLNSTENCYQNVGLLAYGYSLPSCSITEIRLYSNMFMFRAGQDLKLLFLDSR",
+"best_matches": [
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"NP_001361698.1 single-minded homolog 1 [Homo sapiens]",
+"NP_005060.1 single-minded homolog 2 long isoform [Homo sapiens]"
+]
+},
+{
+"q": "HIFa_Lottia",
+"loc": "CAJNSZ010001517.1:10266-9742",
+"E": "2.97e-24",
+"bits": 107.0,
+"seq": "LDGFLFVVGPDGKIMYISETASTHLGLSQVELTGNSIYEYIHPIDHEEMAAVLTAPLPTYSQTLCSNSEYEI-ERSFFIRMKCVLAK--RNAGLTASGFKVIHCCGYLKVKQFNLDTLSYYGSTNNLNNNTENCYQNVGLVAYGYSLPSCSITEIRLYSNMFMFRAGQDLKLLFLDSR",
+"best_matches": [
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"NP_001361698.1 single-minded homolog 1 [Homo sapiens]",
+"NP_005060.1 single-minded homolog 2 long isoform [Homo sapiens]"
+]
+},
+{
+"q": "HIFa_HIF3A",
+"loc": "CAJNSZ010000004.1:352262-352065",
+"E": "1.14e-09",
+"bits": 65.1,
+"seq": "RSNNDDRKAKSRVAAKHRRSAENKEFTDLSKLLPLQQQIAAQLDKASIIRLTISYLRLHEFLSHGD",
+"best_matches": [
+"XP_009061621.1 hypothetical protein LOTGIDRAFT_127403, partial [Lottia gigantea]",
+"NP_001261210.1 trachealess, isoform G [Drosophila melanogaster]",
+"NP_523872.2 trachealess, isoform A [Drosophila melanogaster]"
+]
+},
+{
+"q": "HIFa_HIF1A",
+"loc": "CAJNSZ010001339.1:29148-28927",
+"E": "1.05e-06",
+"bits": 55.8,
+"seq": "SKGQVTTRYYRFLAKNGGWIWSKYFVFFYIKIFL*LILVQSYATLVHNNRSSRPEVIVSVNYALR--YKFDCIFSL",
+"best_matches": [
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"NP_001361698.1 single-minded homolog 1 [Homo sapiens]",
+"XP_013414168.1 single-minded homolog 1 isoform X4 [Lingula anatina]"
+]
+},
+{
+"q": "HIFa_HIF1A",
+"loc": "CAJNSZ010005260.1:6022-5375",
+"E": "1.60e-05",
+"bits": 52.0,
+"seq": "FLTXNTEIIYVSKNISSYLGYTQHEILNHSLYEFIFPSYHDRLRDYLLNDHKGKILLKIKFLFLISIFYFTVLESCDVSWKRAINDDYEQCTLI--GAFRNSKQET-KI**NFCFGFSFIFLVNENE------KYLMSIVKL--NTLDRTLIINNESSSEEFITHLNIYGKFIFIDAKFDKIEKKIVVYFLFLRARQYLGYSSFELVGRTYFDFVHPDDLSIMVRAH",
+"best_matches": [
+"NP_001230013.1 hypoxia-inducible factor 1-alpha isoform 3 [Homo sapiens]",
+"NP_001521.1 hypoxia-inducible factor 1-alpha isoform 1 [Homo sapiens]",
+"NP_851397.1 hypoxia-inducible factor 1-alpha isoform 2 [Homo sapiens]"
+]
+}
+],
+"EGLN": [],
+"VHL": [],
+"ADO": [
+{
+"q": "ADO_oyster",
+"loc": "CAJNSZ010000019.1:1479559-1478897",
+"E": "1.83e-24",
+"bits": 104.0,
+"seq": "DCIDSLRRSMNRITKYDLNFTLFDNIKNPQSLNSIDQKNLEKFLNSNAPVFYIKLYEDNIISVGIFIIKSHHRMPLHDHPRMFGLIKVLDGHGHLNAY--------------NVLFEKNENELICSKHISTTINSQSEAAVLYPNKLNIHEIYAINNDHCAFLDILSPPYSNENDCTCYIAKPSSTPSSSSSSSSSSSQSTTD-LNENERNYILKRISD-DEYYTESLQYTGPPISL",
+"best_matches": [
+"XP_011417773.2 2-aminoethanethiol dioxygenase [Crassostrea gigas]",
+"XP_013383160.1 2-aminoethanethiol dioxygenase [Lingula anatina]",
+"XP_009059073.1 hypothetical protein LOTGIDRAFT_123657 [Lottia gigantea]"
+]
+}
+],
+"ARNT": [
+{
+"q": "ARNT_Lingula",
+"loc": "CAJNSZ010000332.1:46964-46344",
+"E": "4.75e-56",
+"bits": 209.0,
+"seq": "DKEKQARENHCEIERRRRIKMATYFAELCDMVPSCSNLARKPDKLTILRMAAQFMKNLRTNNNSLSLNSTQISQQQQVELHKPSFLNDQELKYLMVESCDAFLFALNCDNLRIIYVSDAIQHILSYTCQDWYSRYFYGMKNVTFYKFYIESNFCSFYFLDFVHPDDVEKLREQLNLQPQDGNSNGNGRVLDLKTGTIKKDAHATSAR",
+"best_matches": [
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]",
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_013385136.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Lingula "
+]
+},
+{
+"q": "ARNT_Lingula",
+"loc": "CAJNSZ010000004.1:713028-712390",
+"E": "2.07e-55",
+"bits": 207.0,
+"seq": "DKEKQARENHCEIERRRRVKMATYFAELCDMVPSCSNLARKPDKLTILRMAAQFMKNLRTNNNSLTLNSAQLSQQQDLHKPSFLNDNELKYLMVESCDAFLFALNCDNLRVIYISDAIQQILSYTCHDWYSRFFYGMKNKIKQKKRTI*VIECFVLLDFVHPDDVEKVREQLNLQPQDGSPNGNVNSRILDLKTGTVKKDGHSS------GARLGKFIC",
+"best_matches": [
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_013385136.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Lingula ",
+"XP_013385138.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Lingula "
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "CAJNSZ010000016.1:120065-120469",
+"E": "9.38e-14",
+"bits": 78.2,
+"seq": "REKHTQVEAHRRALEKAHFRELSMLITNRSDSKSTKLHHLDLLKIAADEISKMNLRHK---NDPLRPSNLTENELNFLTIEASNSFLFVTTIEPPSFRIIHVTDAINRILNVTPDQWLGQNFLSFIHPDDLIRFRSQL",
+"best_matches": [
+"NP_055677.3 aryl hydrocarbon receptor nuclear translocator 2 [Homo sapiens]",
+"XP_047276683.1 aryl hydrocarbon receptor nuclear translocator isoform X27 [Homo sapiens]",
+"XP_016856782.1 aryl hydrocarbon receptor nuclear translocator isoform X11 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "CAJNSZ010000257.1:109809-110285",
+"E": "5.79e-12",
+"bits": 72.4,
+"seq": "DEVEQDDNVRANKMEIHRNIEKNRRQTERKHFCELSSLVTHWSPSKSSKYTQLVLLQISTDLLNAINLRDQYNS---LLPSYLTESEIKFLHLEASNAFLFVTTIDSTLFHIKHVTNSIHRILYFKPEQWLEQNFFSFIHPDDLFQVQSQLISLTKQIHKKI",
+"best_matches": [
+"XP_011419459.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Crassost",
+"XP_011419461.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Crassost",
+"NP_731308.1 tango, isoform A [Drosophila melanogaster]"
+]
+},
+{
+"q": "ARNT_oyster",
+"loc": "CAJNSZ010000149.1:146635-147111",
+"E": "6.91e-11",
+"bits": 68.9,
+"seq": "RKKHTQVEANRRALEKACFRELLMLITNRSDSKSTKFRHLDLLAIAHDEISKMN-LRHKNN-----RLRPSNLTNNELKFLTIEASNSFLFVTTIEPTSFRIIYVTDAISRIFNVTPDQWLEQNFLSFLHPVDFIRFESQLMSL-SQHTGMSIHLE------------------------CRLKQGNNDI",
+"best_matches": [
+"XP_011419460.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Crassost",
+"XP_011419459.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Crassost",
+"XP_011419461.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Crassost"
+]
+},
+{
+"q": "ARNT_Hs",
+"loc": "CAJNSZ010000004.1:2665805-2665966",
+"E": "3.98e-07",
+"bits": 57.0,
+"seq": "IIRISHSEIERRRREKMNRYIDEIAQLLPIDA--VKKLDKLTVLRVAVDTIKYLKG",
+"best_matches": [
+"XP_024304290.1 basic helix-loop-helix ARNT-like protein 1 isoform X7 [Homo sapiens]",
+"NP_001338741.1 basic helix-loop-helix ARNT-like protein 1 isoform i [Homo sapiens]",
+"NP_001338738.1 basic helix-loop-helix ARNT-like protein 1 isoform i [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "CAJNSZ010000730.1:12028-11519",
+"E": "7.00e-07",
+"bits": 55.8,
+"seq": "DGFLFVLGPD-GKIMYISETASTHLGLSQVELTGNSIYEYIHPIDHEEMANVLTVPLPTYCTNNSEYEID----------------------RSFFIRMKC--------------VLAKRNA-GLTASG--FKVIHCSGYLKIKQFNLDTLSCYSSTNNLNSTENCYQNVGLLAYGY-SLPSCSITEIRLYSNM--FMFRAGQDLKLLFLDSR",
+"best_matches": [
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"NP_001361698.1 single-minded homolog 1 [Homo sapiens]",
+"NP_005060.1 single-minded homolog 2 long isoform [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "CAJNSZ010001517.1:10263-9949",
+"E": "6.02e-06",
+"bits": 52.8,
+"seq": "DGFLFVVGPD-GKIMYISETASTHLGLSQVELTGNSIYEYIHPIDHEEMAAVLTAP--------LPTYSQTLCSNSEYE-------IERSFFIRMKC--------------VLAKRNA-GLTASG--FKVIHCCGYLK",
+"best_matches": [
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"NP_001361698.1 single-minded homolog 1 [Homo sapiens]",
+"NP_033664.2 single-minded homolog 2 short isoform [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_oyster",
+"loc": "CAJNSZ010005260.1:5662-5387",
+"E": "9.83e-06",
+"bits": 45.8,
+"seq": "NENEKYLMSIVKLNTLDRTLIIN-----NESSSEEFITHLNIYGKFIFIDAKFDKIEKKIVVYFLFLRARQYLGYSSFELVGRTYFDFVHPDDLSIM",
+"best_matches": [
+"XP_011419460.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Crassost",
+"XP_011419459.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Crassost",
+"XP_011419462.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Crassost"
+]
+}
+]
+}
+},
+{
+"acc": "GCA_021432725.1",
+"species": "Brachionus angularis",
+"clade": "Monogononta",
+"markers": 45,
+"hits": {
+"HIFa": [
+{
+"q": "HIFa_HIF1A",
+"loc": "JAJVDD010000008.1:2015643-2015056",
+"E": "9.88e-49",
+"bits": 140.0,
+"seq": "DGFLFVVDKDGKIMYISETASVHLGLSQVELTGNSIYEYVHPADHEELNQLLNLSPPSQYLMPQLKQDIEIEKSFFIRMKCVLAKRNA--GLTNAGYKVIHCSGYYKIPYYSMDQSSYESGYTTP---YLVAFGHSLPSSSITEVKMNNNMFMFRASLDLKLIFLDSRVFQLTGYEPQDLIEKTLYQYIHIQDLSSIKLAH",
+"best_matches": [
+"XP_011420938.2 single-minded homolog 2 isoform X2 [Crassostrea gigas]",
+"XP_011420939.2 single-minded homolog 2 isoform X1 [Crassostrea gigas]",
+"XP_009060317.1 hypothetical protein LOTGIDRAFT_106747 [Lottia gigantea]"
+]
+},
+{
+"q": "HIFa_HIF3A",
+"loc": "JAJVDD010000004.1:1723942-1724799",
+"E": "1.82e-15",
+"bits": 81.6,
+"seq": "QKSNPSKRHRERLNAE-LENLASLLPFEQNILTKLDKLSILRLAVSYLRIKSYFQASLKNSLAFPSPNQHTDSPVFYLEPNFSEGNSILESLNGFILIVNTNSEVFYASRTVEQYIGFHQSDIIHQSVFELIHSEDREEFKKHLQWNSKLPAEKSNLTLNEVLSNKEYSKYLERNFTVRFRCLLDNTSGFLTLDIIGRLNVLHGQRAAFQV-NSNGEILNPQAKTYNHKAKNSKLAQNETSQILNDNTSNQEPIIALFAIACPFGP-PSLFELPQRDSVFKTKHKINLE",
+"best_matches": [
+"XP_011449831.2 aryl hydrocarbon receptor protein 1 [Crassostrea gigas]",
+"XP_013383494.1 circadian locomoter output cycles protein kaput isoform X4 [Lingula anatina",
+"XP_013383493.1 circadian locomoter output cycles protein kaput isoform X4 [Lingula anatina"
+]
+},
+{
+"q": "HIFa_EPAS1",
+"loc": "JAJVDD010000005.1:3216607-3216969",
+"E": "2.22e-13",
+"bits": 75.5,
+"seq": "NKREFTTEFSMDLKYTSLDSKATEIIGYSPIEILGTCGYDYCHHDDIEKLIDCHKKLLQNGAVPLIAYRFRTKGQQWLWIQSRFQILYHQLIMKPYAIMANNHIISLNEMIESKDLIDNSD",
+"best_matches": [
+"NP_523964.2 clock, isoform A [Drosophila melanogaster]",
+"NP_001014576.1 clock, isoform D [Drosophila melanogaster]",
+"NP_001014574.1 clock, isoform F [Drosophila melanogaster]"
+]
+},
+{
+"q": "HIFa_Lottia",
+"loc": "JAJVDD010000004.1:4332671-4332162",
+"E": "3.68e-14",
+"bits": 74.7,
+"seq": "EINYFLPFCLDGFMFILGNDGKFLYVSESVSSILGLSQVVMIGTYIFDYVHKEDQSELCKYLALKSQYYSSETRHSPISEYSNQPENDTNFVSDRSSRISLKIRFKSSLIKK--NIFYKSSGWRLLELTGRLIS--SKNKNLPNS------YSGFCGIALAIEYQTLNEIVINKNSFIVK",
+"best_matches": [
+"XP_011432327.2 protein trachealess isoform X2 [Crassostrea gigas]",
+"XP_009061621.1 hypothetical protein LOTGIDRAFT_127403, partial [Lottia gigantea]",
+"XP_011432326.3 protein trachealess isoform X1 [Crassostrea gigas]"
+]
+},
+{
+"q": "HIFa_HIF1A",
+"loc": "JAJVDD010000004.1:3579550-3579236",
+"E": "5.80e-09",
+"bits": 60.8,
+"seq": "FISRHDLDGKFVYIEPSVYTLIGYLPNQLLSDSIFNLVHTDDVSLLKKAFQETVNNSKCKIRTHEYRFKLENNTYINVESVLFALQNPFNQQLEYIVAQNSVRSS",
+"best_matches": [
+"NP_001338740.1 basic helix-loop-helix ARNT-like protein 1 isoform m [Homo sapiens]",
+"NP_001338751.1 basic helix-loop-helix ARNT-like protein 1 isoform d [Homo sapiens]",
+"NP_001338750.1 basic helix-loop-helix ARNT-like protein 1 isoform d [Homo sapiens]"
+]
+},
+{
+"q": "HIFa_EPAS1",
+"loc": "JAJVDD010000001.1:3328681-3327914",
+"E": "1.14e-08",
+"bits": 60.1,
+"seq": "RRRRVKMAAYFNELCVMVPTCNTLQRKPDKLTILRMASSHMRNLRQANSNSSNMNQSMNDNSYKPSFLTDQELKHLILEAADGFLFVAQCDTGNIIYVSDAVQPVLSYMPTEWTNRSLFEFVHPDDLEKVKDQLSTQETSSVNSSGRILDLKTGTVKKEGHPNSVRSHLGSRRSFICRVRIGHSKQGYLDPTNGLTYPTSSGIWSANSRSNRNRNTLQTDLNDQKSSGYSVVHVTGYTKIW---PPNNGSSSGANQNIL",
+"best_matches": [
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula ",
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]"
+]
+}
+],
+"EGLN": [
+{
+"q": "EGLN_oyster",
+"loc": "JAJVDD010000002.1:5002164-5002051",
+"E": "4.44e-04",
+"bits": 43.5,
+"seq": "CASCSNLESKYKCSGCKKVFYCSLECQKKDWQSHKNIC",
+"best_matches": [
+"NP_001280563.1 deformed epidermal autoregulatory factor 1 homolog isoform b [Homo sapiens]",
+"NP_001427813.1 deformed epidermal autoregulatory factor 1 homolog isoform e [Homo sapiens]",
+"NP_066288.2 deformed epidermal autoregulatory factor 1 homolog isoform a [Homo sapiens]"
+]
+}
+],
+"VHL": [],
+"ADO": [],
+"ARNT": [
+{
+"q": "ARNT_Lingula",
+"loc": "JAJVDD010000001.1:3328723-3327680",
+"E": "2.23e-90",
+"bits": 308.0,
+"seq": "EKEKQARENHCEIERRRRVKMAAYFNELCVMVPTCNTLQRKPDKLTILRMASSHMRNLRQANSNSSNMNQSMNDNSYKPSFLTDQELKHLILEAADGFLFVAQCDTGNIIYVSDAVQPVLSYMPTEWTNRSLFEFVHPDDLEKVKDQLSTQETSSVNSSGRILDLKTGTVKKEGHPNSVRSHLGSRRSFICRVRIGHSKQGYLDPTNGLTYPTSSGIWSANSRSNRNRNTLQTDLNDQKSSGYSVVHVTGYTKIWPPNNGSSSGANQNILDQHGLYNNHYSHSFGSNHHLEDQAQNSATNFHLIAIARIQMTSTPN--DLVN-SSNCEFVTRHDQHGNITFVDQRFVKNIF",
+"best_matches": [
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula ",
+"XP_013385136.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Lingula "
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "JAJVDD010000004.1:3580836-3580507",
+"E": "4.24e-21",
+"bits": 99.8,
+"seq": "RATHSEIEKRRRQKMNKHLNELVHHLPLSMNKNKKPDKITILKMAVQHMKNLKASSSILSDSFLCQNYITPFELQSLVLKEAEEFLIIVKCDSSKILYVSESCSNCIGFS",
+"best_matches": [
+"XP_011419459.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Crassost",
+"XP_011419461.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Crassost",
+"XP_011419462.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Crassost"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "JAJVDD010000008.1:2015643-2015065",
+"E": "1.91e-17",
+"bits": 86.3,
+"seq": "DGFLFVVDKD-GKIMYISETASVHLGLSQVELTGNSIYEYVHPADHEELNQLLNL---------------SPPSQYLMPQLKQDIEIEKSFFIRMKC--------------VLAKRNA-GLTNAG--YKVIHCSGYYK-------IPYYSMDQSSYESGYTTPYLVAFGH-SLPSSSITEVKMNNNM--FMFRASLDLKLIFLDSRVFQLTGYEPQDLIEKTLYQYIHIQDLSSIK",
+"best_matches": [
+"XP_011420938.2 single-minded homolog 2 isoform X2 [Crassostrea gigas]",
+"XP_013414169.1 single-minded homolog 2 isoform X3 [Lingula anatina]",
+"XP_009060317.1 hypothetical protein LOTGIDRAFT_106747 [Lottia gigantea]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "JAJVDD010000004.1:1723960-1724370",
+"E": "5.26e-11",
+"bits": 67.0,
+"seq": "KRHRERLNAELENLASLLPFEQNILTKLDKLSILRLAVSYLRIKSYFQASLKNSLAFPSPNQHTDSPVFYLEPNFSEGNSILESLNGFILIVNTNS-EVFYASRTVEQYIGFHQSDIIHQSVFELIHSEDREEFKKHL",
+"best_matches": [
+"XP_011449831.2 aryl hydrocarbon receptor protein 1 [Crassostrea gigas]",
+"XP_013383494.1 circadian locomoter output cycles protein kaput isoform X4 [Lingula anatina",
+"XP_013383493.1 circadian locomoter output cycles protein kaput isoform X4 [Lingula anatina"
+]
+},
+{
+"q": "ARNT_oyster",
+"loc": "JAJVDD010000005.1:3216604-3216852",
+"E": "5.85e-11",
+"bits": 67.0,
+"seq": "NNKREFTTEFSMDLKYTSLDSKATEIIGYSPIEILGTCGYDYCHHDDIEKLIDCHKKLLQ-NGAVPLIAYRFRTKGQQWLWIQS",
+"best_matches": [
+"NP_001014574.1 clock, isoform F [Drosophila melanogaster]",
+"NP_996021.2 clock, isoform H [Drosophila melanogaster]",
+"NP_729294.2 clock, isoform G [Drosophila melanogaster]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "JAJVDD010000004.1:4332689-4332477",
+"E": "6.00e-05",
+"bits": 47.4,
+"seq": "NYKEKF----EINYFLPFCLDGFMFILGND-GKFLYVSESVSSILGLSQVVMIGTYIFDYVHKEDQSELCKYLALK",
+"best_matches": [
+"XP_011432328.2 protein trachealess isoform X3 [Crassostrea gigas]",
+"XP_011432327.2 protein trachealess isoform X2 [Crassostrea gigas]",
+"XP_011432326.3 protein trachealess isoform X1 [Crassostrea gigas]"
+]
+},
+{
+"q": "ARNT_Lottia",
+"loc": "JAJVDD010000004.1:703572-703261",
+"E": "3.05e-04",
+"bits": 43.5,
+"seq": "RVNELLGYLPQDLERRSFIKFIHPDDLIKIKQIHIDSINS*QKIKSKKNLKIIYLKKKNKVFDGKERQNQEIYRWRCYNGCYVSVRTNWSWFIHPWKKQIDFII",
+"best_matches": [
+"XP_013380048.1 protein cycle [Lingula anatina]",
+"XP_013380047.1 protein cycle [Lingula anatina]",
+"NP_525056.2 period, isoform A [Drosophila melanogaster]"
+]
+}
+]
+}
+},
+{
+"acc": "GCA_025491095.1",
+"species": "Brachionus asplanchnoidis",
+"clade": "Monogononta",
+"markers": 45,
+"hits": {
+"HIFa": [
+{
+"q": "HIFa_HIF1A",
+"loc": "JAILYF010000015.1:1999352-1998762",
+"E": "8.60e-33",
+"bits": 140.0,
+"seq": "LDGFLFVIDKDGKIMYISETASVHLGLSQVELTGNSVYEYVHPADHEELNQLLNLAPPPQYLNPNLRQDVE--IEKSFFMRMKCVLAK--RNAGLTNAGYKVIHCSGYYKVPFQSLDQSSYEAGYSTP---YLVAFGHSLPSSSITEVKMNNNMFMFRSSLDLKLIFLDSRVYQLTGYEPQDLIEKTLYQYIHIQDLPSIKLAH",
+"best_matches": [
+"XP_013414169.1 single-minded homolog 2 isoform X3 [Lingula anatina]",
+"XP_011420938.2 single-minded homolog 2 isoform X2 [Crassostrea gigas]",
+"XP_016883931.1 single-minded homolog 2 isoform X2 [Homo sapiens]"
+]
+},
+{
+"q": "HIFa_HIF3A",
+"loc": "JAILYF010000009.1:989993-989154",
+"E": "1.20e-14",
+"bits": 80.9,
+"seq": "NQKSNPSKRHRERLNAE-LENLASLLPFEQNILTKLDKLSILRLAVSYLRIKAYFQANLKNLLTYAPESKNSQIYYMDPHFSEGGSILESLNGFIFIVNTNSEVFYASRTVEQYIGFHQSDIIHQSVFELIHSEDREEFKRHLQWDSKLPAEKSNLSLNEVLSNKEYSKYLERNFTVRFRCLLDNTSGFLTLDIVGRLNVLHGQRGIGENAESVNVPQAKSYNKAKNSKANHDLNTQAESQNSQEPILALFAIACPFGPPSLFELPQRESLFKSKHKVTLE",
+"best_matches": [
+"XP_011449831.2 aryl hydrocarbon receptor protein 1 [Crassostrea gigas]",
+"XP_009054542.1 hypothetical protein LOTGIDRAFT_117861 [Lottia gigantea]",
+"XP_013383494.1 circadian locomoter output cycles protein kaput isoform X4 [Lingula anatina"
+]
+},
+{
+"q": "HIFa_EPAS1",
+"loc": "JAILYF010000003.1:1903987-1904448",
+"E": "1.92e-10",
+"bits": 67.8,
+"seq": "RRRRVKMAAYFNELCLMVPTCNNLQRKPDKLTILRMASSHMRNLRQANSNAISQSMSDSSYKPSFLTDQELKHLILEAADGFLFVAQCDTGNIIFVSEAVQPVLSYMPTEWTNRSLFEFVHPDDLEKVKDQLSTQENS----------------------INTTGRVLDLKTGTVK",
+"best_matches": [
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula ",
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]"
+]
+},
+{
+"q": "HIFa_EPAS1",
+"loc": "JAILYF010000007.1:6746332-6745871",
+"E": "7.99e-10",
+"bits": 65.9,
+"seq": "NKREFRSEFSMDLKYTSLDSKYFFFILKY*YFFILNNLFLKRAIEIIGYSPIEIIGTCSYDYCHLDDLEKLIDCHKKLLQNGAVPLIAYRFRTKGQQWLWIQSRFQILYHQTAMKPYAIMAYNHVIS---LNEVVESKD---------LLDVTSFCESIGNTKFSE",
+"best_matches": [
+"XP_047272396.1 circadian locomoter output cycles protein kaput isoform X1 [Homo sapiens]",
+"XP_047272395.1 circadian locomoter output cycles protein kaput isoform X1 [Homo sapiens]",
+"NP_001014574.1 clock, isoform F [Drosophila melanogaster]"
+]
+},
+{
+"q": "HIFa_sima",
+"loc": "JAILYF010000009.1:2469717-2469568",
+"E": "1.32e-06",
+"bits": 56.2,
+"seq": "SKEAARSRRNRENDEFKFLSALLPLQSEITRQLDKASIIRLTISFLKLKK",
+"best_matches": [
+"NP_523872.2 trachealess, isoform A [Drosophila melanogaster]",
+"NP_001261210.1 trachealess, isoform G [Drosophila melanogaster]",
+"NP_001261208.1 trachealess, isoform E [Drosophila melanogaster]"
+]
+},
+{
+"q": "HIFa_oyster",
+"loc": "JAILYF010000006.1:513140-513430",
+"E": "0.001",
+"bits": 45.4,
+"seq": "RREQLKKEIDVLGKNLPFKFEKNSQL---RIMKAICTYIKKDKHLGHINQLNSCSEPSCCSPNDTNMDQICSGFITCFTNKGDLVYISDNISDYFGINAV",
+"best_matches": [
+"XP_034325681.1 neuronal PAS domain-containing protein 4 [Crassostrea gigas]",
+"NP_733137.3 dysfusion, isoform D [Drosophila melanogaster]",
+"NP_001097936.1 dysfusion, isoform C [Drosophila melanogaster]"
+]
+}
+],
+"EGLN": [],
+"VHL": [],
+"ADO": [],
+"ARNT": [
+{
+"q": "ARNT_Lingula",
+"loc": "JAILYF010000003.1:1903945-1904931",
+"E": "4.53e-93",
+"bits": 317.0,
+"seq": "EKEKQARENHCEIERRRRVKMAAYFNELCLMVPTCNNLQRKPDKLTILRMASSHMRNLRQANSNAISQSMSDSSYKPSFLTDQELKHLILEAADGFLFVAQCDTGNIIFVSEAVQPVLSYMPTEWTNRSLFEFVHPDDLEKVKDQLSTQENSINTTGRVLDLKTGTVKKEGHPNSMRSHIGARRSFICRVRLGHSKPAYIDGMSYATGSGVWSTSSRSNRGINQIQSEDKLGNG--YAVLHVTGYTKIWPPNSSAHQSNNNQNLIDHGLYNSYAGHHGLMGSHLDEQTNFHLIAIARLQMTSTPN--DLIN-NSNLEFVTRHDQNGLITFVDQR",
+"best_matches": [
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula ",
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "JAILYF010000035.1:1570676-1570257",
+"E": "2.60e-21",
+"bits": 102.0,
+"seq": "FSSRATHSEIEKRRRQKMNKHLNELVFHLPMTMTKSKKPDKITILKMAVQHMKNLKASSSILSDSFLCQNYITPFELQSLVLKETEEFILVIKCDSSRILYASESCSNCIGFQSVSEFLLLSFQVVIFFSITKRLRRKMS",
+"best_matches": [
+"XP_011419460.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Crassost",
+"XP_011419459.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Crassost",
+"XP_011419461.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Crassost"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "JAILYF010000015.1:1999376-1998771",
+"E": "1.75e-15",
+"bits": 83.6,
+"seq": "LIYL*L*TLDGFLFVIDKD-GKIMYISETASVHLGLSQVELTGNSVYEYVHPADHEELNQLLNLAPP---------------PQYLNPNLRQDVEIEKSFFMRMKC--------------VLAKRNA-GLTNAG--YKVIHCSGYYK-------VPFQSLDQSSYEAGYSTPYLVAFGH-SLPSSSITEVKMNNNM--FMFRSSLDLKLIFLDSRVYQLTGYEPQDLIEKTLYQYIHIQDLPSIK",
+"best_matches": [
+"XP_013414169.1 single-minded homolog 2 isoform X3 [Lingula anatina]",
+"XP_013414166.1 single-minded homolog 2 isoform X3 [Lingula anatina]",
+"XP_016883931.1 single-minded homolog 2 isoform X2 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "JAILYF010000009.1:989972-989568",
+"E": "4.32e-11",
+"bits": 69.3,
+"seq": "KRHRERLNAELENLASLLPFEQNILTKLDKLSILRLAVSYLRIKAYFQANLKNLLTYAPESKNSQIYYMDPHFSEGGSILESLNGFIFIVNTNS-EVFYASRTVEQYIGFHQSDIIHQSVFELIHSEDREEFKRHL",
+"best_matches": [
+"XP_013383494.1 circadian locomoter output cycles protein kaput isoform X4 [Lingula anatina",
+"XP_013383493.1 circadian locomoter output cycles protein kaput isoform X4 [Lingula anatina",
+"XP_013383492.1 circadian locomoter output cycles protein kaput isoform X4 [Lingula anatina"
+]
+},
+{
+"q": "ARNT_Hs",
+"loc": "JAILYF010000035.1:1562973-1562716",
+"E": "3.23e-08",
+"bits": 60.5,
+"seq": "RAHSLIGYLPHQLMSESLFNHVHTDDVNLLKKAFQEISLNNSKNKIRTHEYRFRLENNSYLSIQSVLYALHNPFSGQLEYVVAQNT",
+"best_matches": [
+"NP_001234932.1 basic helix-loop-helix ARNT-like protein 2 isoform 3 [Homo sapiens]",
+"NP_001381456.1 basic helix-loop-helix ARNT-like protein 2 isoform 9 [Homo sapiens]",
+"XP_016875157.1 basic helix-loop-helix ARNT-like protein 2 isoform X6 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_Lingula",
+"loc": "JAILYF010000007.1:6746407-6746024",
+"E": "9.54e-08",
+"bits": 58.2,
+"seq": "SIGHFNTIAKLDCFMSIGELYPSDNNKREFRSEFSMDLKYTSLDSKYFFFILKY*YFFILNNLFLKRAIEIIGYSPIEIIGTCSYDYCHLDDLEKLIDCHKKLLQ-NGAVPLIAYRFRTKGQQWLWIQS",
+"best_matches": [
+"NP_523964.2 clock, isoform A [Drosophila melanogaster]",
+"NP_001014576.1 clock, isoform D [Drosophila melanogaster]",
+"NP_996021.2 clock, isoform H [Drosophila melanogaster]"
+]
+},
+{
+"q": "ARNT_oyster",
+"loc": "JAILYF010000003.1:1907017-1907307",
+"E": "1.56e-07",
+"bits": 57.8,
+"seq": "RVTQILGYQPNDLLKKYLSDFSIIQDQQMIKDQLKQIYETK-QIQPVQMTIHLMSQSSPPQSSPDTSQNQNVLVFKTSAYAFCNPCNEQFEFIVCTHT",
+"best_matches": [
+"XP_011419459.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Crassost",
+"XP_011419460.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Crassost",
+"XP_011419461.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Crassost"
+]
+}
+]
+}
+},
+{
+"acc": "GCA_905250105.1",
+"species": "Brachionus calyciflorus",
+"clade": "Monogononta",
+"markers": 45,
+"hits": {
+"HIFa": [
+{
+"q": "HIFa_HIF1A",
+"loc": "CAJNOC010000092.1:16051-16920",
+"E": "6.88e-50",
+"bits": 193.0,
+"seq": "F*L*TLDGFLFVVDKDGKIMYISETASVHLGLSQVELTGNSIYEYVHPADHEELNQLLNLSPPPQLLLPNLRQDLEIEKSFFIRMKCVLAKRN--AGLTNAGYKVIHCSGYYKVPYQSLDQSSCYETGYSTP---FLVAFGHSLPSSSITEVKMNNTMFMFRSSLDLKLIFLDSRVYQLTGYEPQDLIEKTLYQYIHIQDLPSIKLAHQTRNISSNKKFLIKKNLSIFLFLVLSKGQVTTKYYRFMTKDGGWIWMQSCATIVHNSRSSRPHCIVSVNYVITDTEAKNEVLSVEQT",
+"best_matches": [
+"XP_013414169.1 single-minded homolog 2 isoform X3 [Lingula anatina]",
+"XP_013414166.1 single-minded homolog 2 isoform X3 [Lingula anatina]",
+"XP_013414165.1 single-minded homolog 2 isoform X3 [Lingula anatina]"
+]
+},
+{
+"q": "HIFa_HIF3A",
+"loc": "CAJNOC010000251.1:7971-8849",
+"E": "2.56e-15",
+"bits": 82.0,
+"seq": "QKSNPSKRHRERLNAE-LENLASLLPFEQNILTKLDKLSILRLAVSYLRIKSYFQANLKNSLSFPSTENSKSSPIFYMEPTFSEGNSILESLNGFILIVNTNSEVFYASRTVETYIGFHQSDIIHQSVFELIHSEDREEFKKHLQWDSKLPADKSNLTLNEVLSNKEYSKYLERNFTVRFRCLLDNTSGFLTLDIVGRLNVLHGQRTGFQSSSTSDVINPNQQAKSYNNKAKNAKANQDLNAQNENSNSQEPILALFAIACPFGP-PSLFELPQRDSLFKSKHKITLEPTSIDSK",
+"best_matches": [
+"XP_011449831.2 aryl hydrocarbon receptor protein 1 [Crassostrea gigas]",
+"XP_009054542.1 hypothetical protein LOTGIDRAFT_117861 [Lottia gigantea]",
+"XP_013383494.1 circadian locomoter output cycles protein kaput isoform X4 [Lingula anatina"
+]
+},
+{
+"q": "HIFa_Lottia",
+"loc": "CAJNOC010000551.1:32098-31649",
+"E": "3.80e-09",
+"bits": 60.1,
+"seq": "DKEKEKQARENHCEIERRRRVKMAAYFNELCLMVPTCNNLQRKPDKLTILRMASSHMR-----NLRQANSNNLNQSLNDSYKPSFLTDQELKHLILEAADGFLFVSQCDTGNIIYVSDAVQPVLSFMPTEWTNRSLFEFVHPDDLDKVKDQLSTQ",
+"best_matches": [
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]",
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula "
+]
+},
+{
+"q": "HIFa_sima",
+"loc": "CAJNOC010000675.1:18497-18646",
+"E": "2.10e-07",
+"bits": 57.8,
+"seq": "SKEAARSRRNRENDEFKYLSSLLPLQSEITKQLDKASVIRLTISFLKLRK",
+"best_matches": [
+"NP_523872.2 trachealess, isoform A [Drosophila melanogaster]",
+"NP_001036575.1 trachealess, isoform B [Drosophila melanogaster]",
+"NP_001261207.1 trachealess, isoform D [Drosophila melanogaster]"
+]
+},
+{
+"q": "HIFa_HIF1A",
+"loc": "CAJNOC010001917.1:15016-14720",
+"E": "1.53e-06",
+"bits": 53.9,
+"seq": "FILN*NLDNLF-FC--RAIEIIGYSAIEMIGTCGYDYCHLDDLEKLIDCHKKLLQNGAVPIIAYRFRTKGLQWLWIQSRFQIMYHQTAMKPYAIISYNHVIG",
+"best_matches": [
+"XP_047300469.1 neuronal PAS domain-containing protein 2 isoform X7 [Homo sapiens]",
+"XP_047300467.1 neuronal PAS domain-containing protein 2 isoform X9 [Homo sapiens]",
+"XP_016859705.2 neuronal PAS domain-containing protein 2 isoform X7 [Homo sapiens]"
+]
+}
+],
+"EGLN": [
+{
+"q": "EGLN_oyster",
+"loc": "CAJNOC010002043.1:7799-8155",
+"E": "9.69e-06",
+"bits": 49.7,
+"seq": "TKIDVTSSKYEHTDYLLCHDDNINKDLHGRRIAFIYYLVPDDWNSDGSDGGNLDLFSVNDKLEPIDIVKSLIPKRNSLAFFEVSDRSFHQVAEVLAKNKTRLSINGWFHGPVNPK-AVRK",
+"best_matches": [
+"XP_009056646.1 hypothetical protein LOTGIDRAFT_120424, partial [Lottia gigantea]",
+"XP_034311905.1 prolyl 3-hydroxylase OGFOD1-like [Crassostrea gigas]",
+"NP_001311292.1 prolyl 3-hydroxylase OGFOD1 isoform 6 [Homo sapiens]"
+]
+},
+{
+"q": "EGLN_Lottia",
+"loc": "CAJNOC010000501.1:9053-8805",
+"E": "1.53e-04",
+"bits": 45.4,
+"seq": "MMQRI*KIKICLQSNSNLKKMSESKILSLCATCSKENAKYRCGNCKKSWYCSQECQKADWKSHKPKCNYDAEKLISLVIVKGE",
+"best_matches": [
+"XP_013412504.1 uncharacterized protein LOC106175178 [Lingula anatina]",
+"NP_730163.1 RING-associated factor 2, isoform A [Drosophila melanogaster]",
+"NP_648889.2 RING-associated factor 2, isoform B [Drosophila melanogaster]"
+]
+}
+],
+"VHL": [],
+"ADO": [],
+"ARNT": [
+{
+"q": "ARNT_Lingula",
+"loc": "CAJNOC010000551.1:32092-31055",
+"E": "1.07e-89",
+"bits": 306.0,
+"seq": "EKEKQARENHCEIERRRRVKMAAYFNELCLMVPTCNNLQRKPDKLTILRMASSHMRNLRQANSNNLNQSLNDSYKPSFLTDQELKHLILEAADGFLFVSQCDTGNIIYVSDAVQPVLSFMPTEWTNRSLFEFVHPDDLDKVKDQLSTQENSINSTPGRVLDLKTGTVKKEGHPSSMRSHIGSRRSFICRIRLGHSKQTNYISNGMNYPTSSGVWSNSSRENRNRNQLDTNDDKLSNSGYAVVHVTGYTKIWPPNSTNQSNNNQNLLDHGLYNHGYGQHHHNLMGGPHSLDDHQTTNFHLIAIARLQMTSTPN--DLVN-NSSLEFVTRHDQNGLITFVDQRYVSLYLFK",
+"best_matches": [
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula ",
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]"
+]
+},
+{
+"q": "ARNT_oyster",
+"loc": "CAJNOC010000425.1:9137-9661",
+"E": "1.35e-21",
+"bits": 102.0,
+"seq": "FNKKNL*KMNIERATHSEIEKRRRQKMNKHLNELVFHLPMTMNKNKKPDKITVLKMAVQHMKNLKASSSILSDSFLCQNYITPFELQTLVLKENEEFLIVIKCDSSKILYASETCSNCLGFHPVKILIFSKKKFKIFFKLYLFKSELVDKVFFEIVHPSDSKQVKDQLTYYDQAN",
+"best_matches": [
+"XP_013380048.1 protein cycle [Lingula anatina]",
+"XP_013380047.1 protein cycle [Lingula anatina]",
+"XP_024304290.1 basic helix-loop-helix ARNT-like protein 1 isoform X7 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_Lottia",
+"loc": "CAJNOC010000092.1:16069-16866",
+"E": "1.58e-20",
+"bits": 95.1,
+"seq": "DGFLFVVDKD-GKIMYISETASVHLGLSQVELTGNSIYEYVHPADHEELNQLLNLSPPPQLL---------------LPNLRQDLEIEKSFFIRMKC---------------VLAKRNAGLTNAG--YKVIHCSGYYKVPYQS---LDQSSCYETGYSTPFLVAFGH----SLPSSSITEVKMNNTMFMFRSSLDLKLIFLDSRVYQLTGYEPQDLIEKTLYQYIHIQDLPSIKLAHQTRNISSNKKFLIKKNLSIFLFLVLSKGQVTTKYYRFMTKDGGWIWMQSCATIVHNSRSSRPHCIVSVN",
+"best_matches": [
+"XP_013414169.1 single-minded homolog 2 isoform X3 [Lingula anatina]",
+"XP_013414166.1 single-minded homolog 2 isoform X3 [Lingula anatina]",
+"XP_013414165.1 single-minded homolog 2 isoform X3 [Lingula anatina]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "CAJNOC010000251.1:7989-8399",
+"E": "9.32e-11",
+"bits": 67.0,
+"seq": "KRHRERLNAELENLASLLPFEQNILTKLDKLSILRLAVSYLRIKSYFQANLKNSLSFPSTENSKSSPIFYMEPTFSEGNS----ILESLNGFILIVNTNS-EVFYASRTVETYIGFHQSDIIHQSVFELIHSEDREEFKKHL",
+"best_matches": [
+"XP_011449831.2 aryl hydrocarbon receptor protein 1 [Crassostrea gigas]",
+"XP_009054542.1 hypothetical protein LOTGIDRAFT_117861 [Lottia gigantea]",
+"XP_013383494.1 circadian locomoter output cycles protein kaput isoform X4 [Lingula anatina"
+]
+},
+{
+"q": "ARNT_Lingula",
+"loc": "CAJNOC010001917.1:15016-14792",
+"E": "1.01e-05",
+"bits": 50.8,
+"seq": "FILN*NLDNLF-FC--RAIEIIGYSAIEMIGTCGYDYCHLDDLEKLIDCHKKLLQ-NGAVPIIAYRFRTKGLQWLWIQS",
+"best_matches": [
+"XP_047272396.1 circadian locomoter output cycles protein kaput isoform X1 [Homo sapiens]",
+"XP_047272395.1 circadian locomoter output cycles protein kaput isoform X1 [Homo sapiens]",
+"XP_047272394.1 circadian locomoter output cycles protein kaput isoform X1 [Homo sapiens]"
+]
+}
+]
+}
+},
+{
+"acc": "GCA_016987375.1",
+"species": "Brachionus koreanus",
+"clade": "Monogononta",
+"markers": 45,
+"hits": {
+"HIFa": [
+{
+"q": "HIFa_HIF1A",
+"loc": "PJRA01000453.1:269697-270611",
+"E": "5.84e-52",
+"bits": 199.0,
+"seq": "NNLQINLILFCLQTLDGFLFVIDKDGKIMYISETASVHLGLSQVELTGNSVYEYVHPADHEELNQLLNLAPPPQYLNPNLRQDIE--IEKSFFIRMKCVLAKRNA--GLTNAGYKVIHCSGYYKVPFQSLDQSSYESGYSTP---YLVAFGHSLPSSSITEVKMNNNMFMFRSSLDLKLIFLDSRVYQLTGYEPQDLIEKTLYQYIHMQDLPSIKLAHQTCKSFFIVLLKI*KILFNQIKHQFKSFFLVLSKGQVTTKYYRFMTKDGGWIWMQSCATIVHNSRSSRPHCIVSVNYVITDTEANNLVLSVEQT",
+"best_matches": [
+"XP_013414169.1 single-minded homolog 2 isoform X3 [Lingula anatina]",
+"XP_013414166.1 single-minded homolog 2 isoform X3 [Lingula anatina]",
+"XP_013414165.1 single-minded homolog 2 isoform X3 [Lingula anatina]"
+]
+},
+{
+"q": "HIFa_HIF1A",
+"loc": "PJRA01000508.1:1265295-1266083",
+"E": "6.08e-14",
+"bits": 77.8,
+"seq": "LASLLPFEQNILTKLDKLSILRLAVSYLRIKAYFQVNLKSSLAYAPDAEYKNSQVYYMDPSFSEGNSILESLNGFVFIVNTNSEVFYASRTVEQYIGFHQSDIIHQSVFELIHSEDREEFKRHLQWDSKLPAEKSNLSLNEVLSNKEYAKYLERNFTVRFRCLLDNTSGFLTLDI-VGRLNLLHGQRGLGEHAESVNVPQAKSYNKAKNSKANHELNNNQNESQNSQEPILALFAIACPFGPPSLFELPQRESLFKSKHKVTLE",
+"best_matches": [
+"XP_009054542.1 hypothetical protein LOTGIDRAFT_117861 [Lottia gigantea]",
+"XP_011449831.2 aryl hydrocarbon receptor protein 1 [Crassostrea gigas]",
+"XP_013383494.1 circadian locomoter output cycles protein kaput isoform X4 [Lingula anatina"
+]
+},
+{
+"q": "HIFa_EPAS1",
+"loc": "PJRA01000263.1:4374009-4373548",
+"E": "1.22e-10",
+"bits": 67.0,
+"seq": "RRRRVKMAAYFNELCLMVPTCNNLQRKPDKLTILRMASSHMRNLRQANSGSINQSINDSSYKPSFLTDQELKHLILEAADGFLFVAQCDTGNIIFVSEAVQSVLSYMPTEWTNRSLFEFIHPDDLEKVKDQLSTQENS----------------------INSTGRVLDLKTGTVK",
+"best_matches": [
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula ",
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]"
+]
+},
+{
+"q": "HIFa_HIF1A",
+"loc": "PJRA01000272.1:1674278-1674535",
+"E": "3.93e-09",
+"bits": 62.0,
+"seq": "RATEIIGYSPIEIIGTCSYDYCHLDDLEKLIDCHKKLLQNGAVPLIAYRFRTKGQQWLWIQSRFQILYHQTAMKPYAIVAFNHVIS",
+"best_matches": [
+"XP_047300462.1 neuronal PAS domain-containing protein 2 isoform X1 [Homo sapiens]",
+"XP_047300461.1 neuronal PAS domain-containing protein 2 isoform X1 [Homo sapiens]",
+"XP_047300466.1 neuronal PAS domain-containing protein 2 isoform X6 [Homo sapiens]"
+]
+},
+{
+"q": "HIFa_sima",
+"loc": "PJRA01000506.1:877433-877284",
+"E": "3.03e-07",
+"bits": 57.0,
+"seq": "SKEAARSRRNRENDEFKYLSGLLPLQSEITKQLDKASIIRLTISYLKLRK",
+"best_matches": [
+"NP_523872.2 trachealess, isoform A [Drosophila melanogaster]",
+"NP_001036575.1 trachealess, isoform B [Drosophila melanogaster]",
+"NP_001261207.1 trachealess, isoform D [Drosophila melanogaster]"
+]
+}
+],
+"EGLN": [
+{
+"q": "EGLN_oyster",
+"loc": "PJRA01000313.1:597050-597196",
+"E": "1.08e-05",
+"bits": 49.3,
+"seq": "MSDSKILIDEP-----CRACSKEHARFRCGNCKSAWYCSKECQKVDWKNHKPKC",
+"best_matches": [
+"NP_730163.1 RING-associated factor 2, isoform A [Drosophila melanogaster]",
+"NP_648889.2 RING-associated factor 2, isoform B [Drosophila melanogaster]",
+"NP_001261943.1 RING-associated factor 2, isoform C [Drosophila melanogaster]"
+]
+}
+],
+"VHL": [],
+"ADO": [],
+"ARNT": [
+{
+"q": "ARNT_Lingula",
+"loc": "PJRA01000263.1:4374051-4373065",
+"E": "2.98e-90",
+"bits": 308.0,
+"seq": "EKEKQARENHCEIERRRRVKMAAYFNELCLMVPTCNNLQRKPDKLTILRMASSHMRNLRQANSGSINQSINDSSYKPSFLTDQELKHLILEAADGFLFVAQCDTGNIIFVSEAVQSVLSYMPTEWTNRSLFEFIHPDDLEKVKDQLSTQENSINSTGRVLDLKTGTVKKEGHPNSMRSHIGSRRSFICRIRVGHSNTPYLDGMSYSTGSGVWSSSSRSNRNRNQIQSDDKLGNG--YAVLHVTGYTKIWPPNSVAHQSNNNQNLIDHGLYNSYPGHHGLMGSHLEDQTNFHLIAIARLQMTSTPN--DLIN-NSNLEFVTRHDQNGLITFVDQR",
+"best_matches": [
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula ",
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]",
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula "
+]
+},
+{
+"q": "ARNT_oyster",
+"loc": "PJRA01000524.1:1321198-1320806",
+"E": "4.53e-21",
+"bits": 100.0,
+"seq": "LIRATHSEIEKRRRQKMNKHLNELVFHLPMTMTKNKKPDKITILKMAVQHMKNLKASSSILSDSFLCQNYITPFELQSLVLKENDEFLLVIKCDSSRILYASESCSNCIGFQSVSFF---VFKI*KLRLIEKLR",
+"best_matches": [
+"XP_011419460.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Crassost",
+"XP_011419459.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Crassost",
+"XP_011419461.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Crassost"
+]
+},
+{
+"q": "ARNT_Lottia",
+"loc": "PJRA01000453.1:269730-270557",
+"E": "7.10e-20",
+"bits": 92.8,
+"seq": "LQTLDGFLFVIDKD-GKIMYISETASVHLGLSQVELTGNSVYEYVHPADHEELNQLLNLAPP---------------PQYLNPNLRQDIEIEKSFFIRMKC---------------VLAKRNAGLTNAG--YKVIHCSGYYK----VPFQSLDQSSYESGYSTPYLVAFGH----SLPSSSITEVKMNNNMFMFRSSLDLKLIFLDSRVYQLTGYEPQDLIEKTLYQYIHMQDLPSIKLAHQTCKSFFIVLLKI*KILFNQIKHQFKSFFLVLSKGQVTTKYYRFMTKDGGWIWMQSCATIVHNSRSSRPHCIVSVN",
+"best_matches": [
+"XP_013414169.1 single-minded homolog 2 isoform X3 [Lingula anatina]",
+"XP_013414166.1 single-minded homolog 2 isoform X3 [Lingula anatina]",
+"XP_013414165.1 single-minded homolog 2 isoform X3 [Lingula anatina]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "PJRA01000508.1:1265256-1265666",
+"E": "2.64e-12",
+"bits": 71.6,
+"seq": "KRHRERLNAELENLASLLPFEQNILTKLDKLSILRLAVSYLRIKAYFQVNLKSSLAYAPDAEYKNSQVYYMDPSFSEGNS----ILESLNGFVFIVNTNS-EVFYASRTVEQYIGFHQSDIIHQSVFELIHSEDREEFKRHL",
+"best_matches": [
+"XP_009054542.1 hypothetical protein LOTGIDRAFT_117861 [Lottia gigantea]",
+"XP_011449831.2 aryl hydrocarbon receptor protein 1 [Crassostrea gigas]",
+"XP_013383494.1 circadian locomoter output cycles protein kaput isoform X4 [Lingula anatina"
+]
+},
+{
+"q": "ARNT_Lingula",
+"loc": "PJRA01000272.1:1674278-1674463",
+"E": "2.43e-07",
+"bits": 55.5,
+"seq": "RATEIIGYSPIEIIGTCSYDYCHLDDLEKLIDCHKKLLQ-NGAVPLIAYRFRTKGQQWLWIQS",
+"best_matches": [
+"XP_047272396.1 circadian locomoter output cycles protein kaput isoform X1 [Homo sapiens]",
+"XP_047272395.1 circadian locomoter output cycles protein kaput isoform X1 [Homo sapiens]",
+"XP_047272394.1 circadian locomoter output cycles protein kaput isoform X1 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_Lottia",
+"loc": "PJRA01000508.1:1482159-1481866",
+"E": "1.72e-05",
+"bits": 48.1,
+"seq": "RVTELLGYLPQELERKSIIKFIHPDDLVKIKQIHFDSWFKKKFLIVYNFKFLL*VFDGKERQNQEIYRWRCHNGCFVSVRTNWSWFIHPWKKQIDFII",
+"best_matches": [
+"XP_013380048.1 protein cycle [Lingula anatina]",
+"XP_013380047.1 protein cycle [Lingula anatina]",
+"XP_034328926.1 protein cycle isoform X4 [Crassostrea gigas]"
+]
+}
+]
+}
+},
+{
+"acc": "GCA_019054805.1",
+"species": "Brachionus manjavacas",
+"clade": "Monogononta",
+"markers": 45,
+"hits": {
+"HIFa": [
+{
+"q": "HIFa_HIF1A",
+"loc": "JAHQIY010000016.1:740829-741419",
+"E": "6.34e-33",
+"bits": 139.0,
+"seq": "LDGFLFVIDKDGKIMYISETASVHLGLSQVELTGNSVYEYVHPADHEELNQLLNLAPPPQYLNPNLRQDVE--IEKSFFMRMKCVLAK--RNAGLTNAGYKVIHCSGYYKVPFQSLDQSSYETGYSTP---YLVAFGHSLPSSSITEVKMNNNMFMFRSSLDLKLIFLDSRVYQLTGYEPQDLIEKTLYQYIHIQDLPSIKLAH",
+"best_matches": [
+"XP_013414169.1 single-minded homolog 2 isoform X3 [Lingula anatina]",
+"XP_011420938.2 single-minded homolog 2 isoform X2 [Crassostrea gigas]",
+"XP_016883931.1 single-minded homolog 2 isoform X2 [Homo sapiens]"
+]
+},
+{
+"q": "HIFa_HIF1A",
+"loc": "JAHQIY010000016.1:750535-750885",
+"E": "7.34e-30",
+"bits": 85.1,
+"seq": "KKSFFMRMKCVLAKR--NAGLTNAGYKVIHCSGYYKVPFQSLDQSSYETGYSTP---YLVAFGHSLPSSSITEVKMNNNMFMFRSSLDLKLIFLDSRVYQLTGYEPQDLIEKTLYQYIHIQD",
+"best_matches": [
+"XP_009060317.1 hypothetical protein LOTGIDRAFT_106747 [Lottia gigantea]",
+"XP_013414169.1 single-minded homolog 2 isoform X3 [Lingula anatina]",
+"XP_013414168.1 single-minded homolog 1 isoform X4 [Lingula anatina]"
+]
+},
+{
+"q": "HIFa_HIF1A",
+"loc": "JAHQIY010000005.1:4004280-4005059",
+"E": "3.51e-14",
+"bits": 79.0,
+"seq": "LASLLPFEQNILTKLDKLSILRLAVSYLRIKAYFQANLKNLLTYAPDAKNSQI--YYMDPHFSEGGSILESLNGFIFIVNTNSEVFYASRTVEQYIGFHQSDIIHQSVFELIHSEDREEFKRHLQWDSKLPAEKSNLSLNEVLSNKEYSKYLERNFTVRFRCLLDNTSGFLTLDI-VGRLNVLHGQRGIGENAESVNVPQAKSYNKAKNSKANHDLNAQNESQNSQEPILALFAIACPFGPPSLFELPQRESLFKSKHKVTLE",
+"best_matches": [
+"XP_009054542.1 hypothetical protein LOTGIDRAFT_117861 [Lottia gigantea]",
+"XP_011449831.2 aryl hydrocarbon receptor protein 1 [Crassostrea gigas]",
+"XP_013383490.1 circadian locomoter output cycles protein kaput isoform X3 [Lingula anatina"
+]
+},
+{
+"q": "HIFa_EPAS1",
+"loc": "JAHQIY010000004.1:7033547-7033086",
+"E": "1.99e-09",
+"bits": 63.5,
+"seq": "RRRRVKMAAYFNELCLMVPTCNNLQRKPDKLTILRMASSHMRNLRQANSNSISQSMSDSSYKPSFLTDQELKHLILEAADGFLFVAQCDTGNIIFVSEAVQPVLSYMPTEWTNRSLYEFVHPDDLEKVKDQLSTQENS----------------------INTAGRVLDLKTGTVK",
+"best_matches": [
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula ",
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]"
+]
+},
+{
+"q": "HIFa_HIF1A",
+"loc": "JAHQIY010000001.1:8376243-8376500",
+"E": "5.98e-08",
+"bits": 58.5,
+"seq": "RATEIIGYSPIEIIGTCSYDYCHLDDLEKLIDCHKKLLQNGAVPLIAYRFRTKGQQWLWIQSRFQILYHQTAMKPYAIMGYNHVIS",
+"best_matches": [
+"XP_047300462.1 neuronal PAS domain-containing protein 2 isoform X1 [Homo sapiens]",
+"XP_047300461.1 neuronal PAS domain-containing protein 2 isoform X1 [Homo sapiens]",
+"XP_005264010.2 neuronal PAS domain-containing protein 2 isoform X1 [Homo sapiens]"
+]
+},
+{
+"q": "HIFa_sima",
+"loc": "JAHQIY010000005.1:2630731-2630880",
+"E": "4.12e-07",
+"bits": 57.0,
+"seq": "SKEAARSRRNRENDEFKFLSALLPLQSEITRQLDKASIIRLTISYLKLKK",
+"best_matches": [
+"NP_523872.2 trachealess, isoform A [Drosophila melanogaster]",
+"NP_001036575.1 trachealess, isoform B [Drosophila melanogaster]",
+"NP_001261207.1 trachealess, isoform D [Drosophila melanogaster]"
+]
+},
+{
+"q": "HIFa_HIF1A",
+"loc": "JAHQIY010000005.1:4009235-4009795",
+"E": "1.32e-04",
+"bits": 47.4,
+"seq": "IFIVNTNSEVFYASRTVEQYIGFHQSDIIHQSVFELIHSEDREEFKRHLQWDSKLPAEKSNLSLNEVLSNKEYSKYLERNFTVRFRCLLDNTSGFLTLDI-VGRLNVLHGQRGIGENAESVNVPQAKSYNKAKNSKANHDLNAQNESQNSQEPILALFAIACPFGPPSLFELPQRESLFKSKHKVTLE",
+"best_matches": [
+"XP_009054542.1 hypothetical protein LOTGIDRAFT_117861 [Lottia gigantea]",
+"XP_011449831.2 aryl hydrocarbon receptor protein 1 [Crassostrea gigas]",
+"XP_013383494.1 circadian locomoter output cycles protein kaput isoform X4 [Lingula anatina"
+]
+},
+{
+"q": "HIFa_HIF1A",
+"loc": "JAHQIY010000005.1:4013983-4014543",
+"E": "1.32e-04",
+"bits": 47.4,
+"seq": "IFIVNTNSEVFYASRTVEQYIGFHQSDIIHQSVFELIHSEDREEFKRHLQWDSKLPAEKSNLSLNEVLSNKEYSKYLERNFTVRFRCLLDNTSGFLTLDI-VGRLNVLHGQRGIGENAESVNVPQAKSYNKAKNSKANHDLNAQNESQNSQEPILALFAIACPFGPPSLFELPQRESLFKSKHKVTLE",
+"best_matches": [
+"XP_009054542.1 hypothetical protein LOTGIDRAFT_117861 [Lottia gigantea]",
+"XP_011449831.2 aryl hydrocarbon receptor protein 1 [Crassostrea gigas]",
+"XP_013383494.1 circadian locomoter output cycles protein kaput isoform X4 [Lingula anatina"
+]
+}
+],
+"EGLN": [
+{
+"q": "EGLN_oyster",
+"loc": "JAHQIY010000042.1:222377-221829",
+"E": "1.14e-10",
+"bits": 65.5,
+"seq": "LIDALFTQGYYVWDDFLSSQEVAELRDCIPQDWNKARIGRNDELTRESA-----IRSDKIQWLHS-DMGAPVASFL-SKMEQIRLEANRHFFLGLFE--YEAHFAKYE-KGDFYQKHLDCFRGNENRRLTTVFYMNEAW-SEQDAGELVVYDLADKHVATIPPKSGRLFVFLSEQ-FPHEVLPTNTERYSIAGWF",
+"best_matches": [
+"XP_011452956.1 egl nine homolog 1 isoform X1 [Crassostrea gigas]",
+"XP_034324674.1 egl nine homolog 1 isoform X2 [Crassostrea gigas]",
+"XP_013394386.1 egl nine homolog 3 [Lingula anatina]"
+]
+},
+{
+"q": "EGLN_Lottia",
+"loc": "JAHQIY010000009.1:2577486-2577292",
+"E": "1.71e-05",
+"bits": 48.5,
+"seq": "CKACTQEKARFRCGNCKSTWYCSKECQKTDWKNHKSKCNYDAEKLI---SIVVLNGDEAFEQKVPKFE",
+"best_matches": [
+"NP_730163.1 RING-associated factor 2, isoform A [Drosophila melanogaster]",
+"NP_648889.2 RING-associated factor 2, isoform B [Drosophila melanogaster]",
+"NP_001261943.1 RING-associated factor 2, isoform C [Drosophila melanogaster]"
+]
+}
+],
+"VHL": [],
+"ADO": [],
+"ARNT": [
+{
+"q": "ARNT_Lingula",
+"loc": "JAHQIY010000004.1:7033589-7032603",
+"E": "6.80e-91",
+"bits": 310.0,
+"seq": "EKEKQARENHCEIERRRRVKMAAYFNELCLMVPTCNNLQRKPDKLTILRMASSHMRNLRQANSNSISQSMSDSSYKPSFLTDQELKHLILEAADGFLFVAQCDTGNIIFVSEAVQPVLSYMPTEWTNRSLYEFVHPDDLEKVKDQLSTQENSINTAGRVLDLKTGTVKKEGHPNSMRSHIGARRSFICRVRLGHSKPAYIDGMSYATGSGVWSTSSRSNRSINQIQSEDKLGNG--YAVLHVTGYTKIWPPNSSTHQSNNNQNLIDHGLYNSYAGHHGLMGSHLDEQTNFHLIAIARLQMTSTPN--DLIN-NSTLEFVTRHDQNGLITFVDQR",
+"best_matches": [
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula ",
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "JAHQIY010000009.1:1506802-1507158",
+"E": "1.38e-21",
+"bits": 102.0,
+"seq": "FSSRATHSEIEKRRRQKMNKHLNELVFHLPMTMTKSKKPDKITILKMAVQHMKNLKASSSILSDSFLCQNYITPFELQSLVLKETEEFLLVIKCDSSRILYASESCSNCIGFQSVSEFF",
+"best_matches": [
+"XP_011419459.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Crassost",
+"XP_011419460.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Crassost",
+"XP_011419462.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Crassost"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "JAHQIY010000016.1:740832-741488",
+"E": "9.15e-17",
+"bits": 86.7,
+"seq": "DGFLFVIDKD-GKIMYISETASVHLGLSQVELTGNSVYEYVHPADHEELNQLLNLAPP---------------PQYLNPNLRQDVEIEKSFFMRMKC--------------VLAKRNA-GLTNAG--YKVIHCSGYYK-------VPFQSLDQSSYETGYSTPYLVAFGH-SLPSSSITEVKMNNNM--FMFRSSLDLKLIFLDSRVYQLTGYEPQDLIEKTLYQYIHIQDLPSIKLAH----QTRKHLFSHIFYFKKKKPDFIFL",
+"best_matches": [
+"XP_013414169.1 single-minded homolog 2 isoform X3 [Lingula anatina]",
+"XP_013414166.1 single-minded homolog 2 isoform X3 [Lingula anatina]",
+"XP_016883931.1 single-minded homolog 2 isoform X2 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "JAHQIY010000005.1:4004241-4004645",
+"E": "2.16e-11",
+"bits": 69.3,
+"seq": "KRHRERLNAELENLASLLPFEQNILTKLDKLSILRLAVSYLRIKAYFQANLKNLLTYAPD-AKNSQIYYMDPHFSEGGSILESLNGFIFIVNTNS-EVFYASRTVEQYIGFHQSDIIHQSVFELIHSEDREEFKRHL",
+"best_matches": [
+"XP_011449831.2 aryl hydrocarbon receptor protein 1 [Crassostrea gigas]",
+"XP_009054542.1 hypothetical protein LOTGIDRAFT_117861 [Lottia gigantea]",
+"XP_013383494.1 circadian locomoter output cycles protein kaput isoform X4 [Lingula anatina"
+]
+},
+{
+"q": "ARNT_Lingula",
+"loc": "JAHQIY010000009.1:1510545-1510826",
+"E": "9.48e-10",
+"bits": 63.9,
+"seq": "KLNFGFERAHSLIGYLPHQLMSESLFNHVHTDDVNLLKKAFQEISLNSSKNKIRTHEYRFRLENNSYISIQSVLYALQNPFSGQLEYVVAQNTL",
+"best_matches": [
+"XP_016875157.1 basic helix-loop-helix ARNT-like protein 2 isoform X6 [Homo sapiens]",
+"XP_006719177.1 basic helix-loop-helix ARNT-like protein 2 isoform X8 [Homo sapiens]",
+"XP_016875158.1 basic helix-loop-helix ARNT-like protein 2 isoform X7 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_Hs",
+"loc": "JAHQIY010000004.1:7029813-7029403",
+"E": "8.23e-09",
+"bits": 61.2,
+"seq": "HRVTQILGYQPNDLLKKYLSDFSIIQDQQMIKDTLKQIYETK-QIQPVQMTIHLMSQSSPPQSSPDSSQNQNVLIFKTSAYAFCNPCNEQFEFIVCTHTCQNVPTNDMSQNSSLYPQ-TLANSTSMHDLNQYQPYHNMP",
+"best_matches": [
+"NP_848514.1 aryl hydrocarbon receptor nuclear translocator isoform 3 [Homo sapiens]",
+"XP_016856779.1 aryl hydrocarbon receptor nuclear translocator isoform X4 [Homo sapiens]",
+"NP_001184254.1 aryl hydrocarbon receptor nuclear translocator isoform 4 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_Lingula",
+"loc": "JAHQIY010000001.1:8376243-8376428",
+"E": "3.48e-07",
+"bits": 55.5,
+"seq": "RATEIIGYSPIEIIGTCSYDYCHLDDLEKLIDCHKKLLQ-NGAVPLIAYRFRTKGQQWLWIQS",
+"best_matches": [
+"XP_047272396.1 circadian locomoter output cycles protein kaput isoform X1 [Homo sapiens]",
+"XP_047272395.1 circadian locomoter output cycles protein kaput isoform X1 [Homo sapiens]",
+"XP_047272394.1 circadian locomoter output cycles protein kaput isoform X1 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_Lottia",
+"loc": "JAHQIY010000016.1:750604-750900",
+"E": "4.28e-07",
+"bits": 53.5,
+"seq": "YKVIHCSGYYK----VPFQSLDQSSYETGYSTPYLVAFGH----SLPSSSITEVKMNNNMFMFRSSLDLKLIFLDSRVYQLTGYEPQDLIEKTLYQYIHIQDLPSIK",
+"best_matches": [
+"XP_009060317.1 hypothetical protein LOTGIDRAFT_106747 [Lottia gigantea]",
+"XP_013414169.1 single-minded homolog 2 isoform X3 [Lingula anatina]",
+"XP_013414166.1 single-minded homolog 2 isoform X3 [Lingula anatina]"
+]
+}
+]
+}
+},
+{
+"acc": "GCA_016802215.1",
+"species": "Brachionus paranguensis",
+"clade": "Monogononta",
+"markers": 45,
+"hits": {
+"HIFa": [
+{
+"q": "HIFa_HIF1A",
+"loc": "JAESIX010000016.1:811320-811910",
+"E": "3.54e-33",
+"bits": 140.0,
+"seq": "LDGFLFVIDKDGKIMYISETASVHLGLSQVELTGNSVYEYVHPADHEELNQLLNLAPPPQYLNPNLRQDVE--IEKSFFMRMKCVLAKRNA--GLTNAGYKVIHCSGYYKVPFQSLDQSSYEAGYSTP---YLVAFGHSLPSSSITEVKMNNNMFMFRSSLDLKLIFLDSRVYQLTGYEPQDLIEKTLYQYIHIQDLPSIKLAH",
+"best_matches": [
+"XP_013414169.1 single-minded homolog 2 isoform X3 [Lingula anatina]",
+"XP_011420938.2 single-minded homolog 2 isoform X2 [Crassostrea gigas]",
+"XP_016883931.1 single-minded homolog 2 isoform X2 [Homo sapiens]"
+]
+},
+{
+"q": "HIFa_HIF3A",
+"loc": "JAESIX010000006.1:2786221-2787060",
+"E": "3.30e-14",
+"bits": 78.6,
+"seq": "NQKSNPSKRHRERLNAE-LENLASLLPFEQNILTKLDKLSILRLAVSYLRIKAYFQANLKNLLTYAPESKNSQIYYMDPHFSEGGSILESLNGFIFIVNTNSEVFYASRTVEQYIGFHQSDIIHQSVFELIHSEDREEFKRHLQWDSKLPAEKSNLSLNEVLSNKEYSKYLERNFTVRFRCLLDNTSGFLTLDIVGRLNVLHGQRGIGENVESVNVPQAKSYNKAKNSKANHDLNTQTESQNSQEPILALFAIACPFGPPSLFELPQRESLFKSKHKVTLE",
+"best_matches": [
+"XP_011449831.2 aryl hydrocarbon receptor protein 1 [Crassostrea gigas]",
+"XP_009054542.1 hypothetical protein LOTGIDRAFT_117861 [Lottia gigantea]",
+"XP_013383494.1 circadian locomoter output cycles protein kaput isoform X4 [Lingula anatina"
+]
+},
+{
+"q": "HIFa_EPAS1",
+"loc": "JAESIX010000005.1:2674377-2674838",
+"E": "1.48e-09",
+"bits": 63.9,
+"seq": "RRRRVKMAAYFNELCLMVPTCNNLQRKPDKLTILRMASSHMRNLRQANANSISQSMSDSSYKPSFLTDQELKHLILEAADGFLFVAQCDTGNIIFVSEAVQPVLSYMPTEWTNRSLFEFVHPDDLEKVKDQLSTQENS----------------------INTTGRVLDLKTGTVK",
+"best_matches": [
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula ",
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]"
+]
+},
+{
+"q": "HIFa_HIF1A",
+"loc": "JAESIX010000004.1:3009702-3010004",
+"E": "3.49e-09",
+"bits": 62.4,
+"seq": "FCSKLLLDFK*FFM-KRATEIIGYSPIEIIGTCSYDYCHLDDLEKLIDCHKKLLQNGAVPLIAYRFRTKGQQWLWIQSRFQILYHQTAMKPYAIMAYNHVIS",
+"best_matches": [
+"XP_047300462.1 neuronal PAS domain-containing protein 2 isoform X1 [Homo sapiens]",
+"XP_047300461.1 neuronal PAS domain-containing protein 2 isoform X1 [Homo sapiens]",
+"XP_047300460.1 neuronal PAS domain-containing protein 2 isoform X5 [Homo sapiens]"
+]
+},
+{
+"q": "HIFa_sima",
+"loc": "JAESIX010000006.1:1550259-1550408",
+"E": "1.24e-06",
+"bits": 55.1,
+"seq": "SKEAARSRRNRENDEFKFLSALLPLQCEITRQLDKASIIRLTISYLKLKK",
+"best_matches": [
+"NP_523872.2 trachealess, isoform A [Drosophila melanogaster]",
+"NP_001261210.1 trachealess, isoform G [Drosophila melanogaster]",
+"NP_001261208.1 trachealess, isoform E [Drosophila melanogaster]"
+]
+}
+],
+"EGLN": [
+{
+"q": "EGLN_Lingula",
+"loc": "JAESIX010000055.1:44158-44718",
+"E": "4.44e-09",
+"bits": 60.5,
+"seq": "LVISLAEFGYAVIPHFIS------LSLVRELMAESGEFMPAAIGIGGTRQIATAIRTDEIRWLEPGSLSGPQTCYWNQMEELRLPLNRALF-----LGLFEL----EAHLACFPPGGF-YKPHLDCHQGSNARILSTIIYLDEDWREADGGQLRLYTDREAGTMGAAIDILPEPGKLVIFLSPVFW-HEVRISTRRRHSMTGWF",
+"best_matches": [
+"XP_011417256.2 egl nine homolog 3 [Crassostrea gigas]",
+"XP_013415238.1 egl nine homolog 3 [Lingula anatina]",
+"XP_013394386.1 egl nine homolog 3 [Lingula anatina]"
+]
+},
+{
+"q": "EGLN_oyster",
+"loc": "JAESIX010000008.1:2960252-2960049",
+"E": "6.87e-06",
+"bits": 50.1,
+"seq": "KIKVMSDSNNSIHEPCKACAQENARFRCGNCKSIWYCSKECQKTDWKNHKPNCNYDAEKLISIVVVNG",
+"best_matches": [
+"NP_730163.1 RING-associated factor 2, isoform A [Drosophila melanogaster]",
+"NP_648889.2 RING-associated factor 2, isoform B [Drosophila melanogaster]",
+"NP_001261943.1 RING-associated factor 2, isoform C [Drosophila melanogaster]"
+]
+},
+{
+"q": "EGLN_oyster",
+"loc": "JAESIX010000014.1:1445359-1445655",
+"E": "3.79e-04",
+"bits": 44.7,
+"seq": "LCHDDNINQDQHGRRIAFIYYLVPEDWCEDGSDGGNLDLFRVNENFEPVQIVKSLIPKRNSLAFFEVSDSSFHQVAEILSKNKTRLSINGWFHGPVNPK",
+"best_matches": [
+"XP_009056646.1 hypothetical protein LOTGIDRAFT_120424, partial [Lottia gigantea]",
+"NP_001311289.1 prolyl 3-hydroxylase OGFOD1 isoform 4 [Homo sapiens]",
+"NP_001311288.1 prolyl 3-hydroxylase OGFOD1 isoform 4 [Homo sapiens]"
+]
+}
+],
+"VHL": [],
+"ADO": [],
+"ARNT": [
+{
+"q": "ARNT_Lingula",
+"loc": "JAESIX010000005.1:2674335-2675321",
+"E": "1.83e-90",
+"bits": 309.0,
+"seq": "EKEKQARENHCEIERRRRVKMAAYFNELCLMVPTCNNLQRKPDKLTILRMASSHMRNLRQANANSISQSMSDSSYKPSFLTDQELKHLILEAADGFLFVAQCDTGNIIFVSEAVQPVLSYMPTEWTNRSLFEFVHPDDLEKVKDQLSTQENSINTTGRVLDLKTGTVKKEGHPNSMRSHIGARRSFICRVRLGHSKPAYIDGMSYATGSGVWSTSSRSNRNVNQIQSEDKLGNG--YAVLHVTGYTKIWPPNSSAHQSSNNQNLIDHGLYNSYAGHHGLMGSHLDEQTNFHLIAIARLQMTSTPN--DLIN-NSNLEFVTRHDQNGLITFVDQR",
+"best_matches": [
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula ",
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]"
+]
+},
+{
+"q": "ARNT_oyster",
+"loc": "JAESIX010000008.1:2184234-2184581",
+"E": "5.90e-20",
+"bits": 97.1,
+"seq": "RATHSEIEKRRRQKMNKHLNELVYHLPMTMTKSKKPDKITILKMAVQHMKNLKASSSILSDSFLCQNYITPFELQSLVLKETEEFILVIKCDSSKILYASESCSNCIGFQSVSEFL",
+"best_matches": [
+"XP_011419460.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Crassost",
+"XP_011419462.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Crassost",
+"XP_011419459.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Crassost"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "JAESIX010000016.1:811323-811901",
+"E": "1.16e-15",
+"bits": 82.8,
+"seq": "DGFLFVIDKD-GKIMYISETASVHLGLSQVELTGNSVYEYVHPADHEELNQLLNLAPP---------------PQYLNPNLRQDVEIEKSFFMRMKC--------------VLAKRNA-GLTNAG--YKVIHCSGYYK-------VPFQSLDQSSYEAGYSTPYLVAFGH-SLPSSSITEVKMNNNM--FMFRSSLDLKLIFLDSRVYQLTGYEPQDLIEKTLYQYIHIQDLPSIK",
+"best_matches": [
+"XP_013414169.1 single-minded homolog 2 isoform X3 [Lingula anatina]",
+"XP_013414166.1 single-minded homolog 2 isoform X3 [Lingula anatina]",
+"XP_016883931.1 single-minded homolog 2 isoform X2 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "JAESIX010000006.1:2786242-2786646",
+"E": "2.97e-11",
+"bits": 68.6,
+"seq": "KRHRERLNAELENLASLLPFEQNILTKLDKLSILRLAVSYLRIKAYFQANLKNLLTYAPESKNSQIYYMDPHFSEGGSILESLNGFIFIVNTNS-EVFYASRTVEQYIGFHQSDIIHQSVFELIHSEDREEFKRHL",
+"best_matches": [
+"XP_013383494.1 circadian locomoter output cycles protein kaput isoform X4 [Lingula anatina",
+"XP_013383493.1 circadian locomoter output cycles protein kaput isoform X4 [Lingula anatina",
+"XP_013383492.1 circadian locomoter output cycles protein kaput isoform X4 [Lingula anatina"
+]
+},
+{
+"q": "ARNT_Hs",
+"loc": "JAESIX010000004.1:3009735-3010160",
+"E": "9.34e-08",
+"bits": 57.8,
+"seq": "FFMKRATEIIGYSPIEIIGTCSYDYCHLDDLEKLIDCHKKLLQ-NGAVPLIAYRFRTKGQQWLWIQ-SRFQILYHQTAMKPYAIMAYNHVISLNEVVESKDLLDVSSFSESLENTKFSETLTVDTKVEMTNSQM-PIQNDQNSDL",
+"best_matches": [
+"NP_001014576.1 clock, isoform D [Drosophila melanogaster]",
+"NP_996021.2 clock, isoform H [Drosophila melanogaster]",
+"NP_729294.2 clock, isoform G [Drosophila melanogaster]"
+]
+},
+{
+"q": "ARNT_oyster",
+"loc": "JAESIX010000005.1:2677387-2677677",
+"E": "8.47e-08",
+"bits": 57.4,
+"seq": "RVTQILGYQPNDLLKKYLSDFSVIQDQQMIKDQLKQIYETK-QIQPVQMTIHLMSQSSPPQSSPDSSQNQNVLIFKTSAYAFCNPCNEQFEFIVCTHT",
+"best_matches": [
+"XP_011419460.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Crassost",
+"XP_011419459.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Crassost",
+"XP_011419461.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Crassost"
+]
+},
+{
+"q": "ARNT_Hs",
+"loc": "JAESIX010000008.1:2187352-2187609",
+"E": "1.67e-07",
+"bits": 57.0,
+"seq": "RAHSLIGYLSHQLMSESLFNHVHTDDVNLLKKAFQEISLNNSKNKIRTHEYRFRLENNSYLSIQSVLYALHNPFSGQLEYVVAQNT",
+"best_matches": [
+"XP_016875158.1 basic helix-loop-helix ARNT-like protein 2 isoform X7 [Homo sapiens]",
+"NP_001381455.1 basic helix-loop-helix ARNT-like protein 2 isoform 8 [Homo sapiens]",
+"XP_047285130.1 basic helix-loop-helix ARNT-like protein 2 isoform X9 [Homo sapiens]"
+]
+}
+]
+}
+},
+{
+"acc": "GCA_003710015.1",
+"species": "Brachionus plicatilis",
+"clade": "Monogononta",
+"markers": 45,
+"hits": {
+"HIFa": [
+{
+"q": "HIFa_HIF1A",
+"loc": "REGN01004020.1:47571-46966",
+"E": "8.78e-35",
+"bits": 145.0,
+"seq": "LYLKTLDGFLFVIDKDGKIMYISETASVHLGLSQVELTGNSVYEYVHPADHEELNQLLNLAPPPQYLNPNLRQDVE--IEKSFFMRMKCVLAKRNA--GLTNAGYKVIHCSGYYKVPFQSLDQSSYEVGYSTP---YLVAFGHSLPSSSITEVKMNNNMFMFRSSLDLKLIFLDSRVYQLTGYEPQDLIEKTLYQYIHIQDLPSIKLAH",
+"best_matches": [
+"XP_013414169.1 single-minded homolog 2 isoform X3 [Lingula anatina]",
+"XP_011420938.2 single-minded homolog 2 isoform X2 [Crassostrea gigas]",
+"XP_016883931.1 single-minded homolog 2 isoform X2 [Homo sapiens]"
+]
+},
+{
+"q": "HIFa_HIF1A",
+"loc": "REGN01000587.1:10806-12038",
+"E": "3.61e-15",
+"bits": 82.0,
+"seq": "LASLLPFEQNILTKLDKLSILRLAVSYLRIKAYFQANLKNLLTYAPESKNSQIYYMDPHFSEGGSILESLNGFIFIVNTNSEVFYASRTVEQYIGFHQSDIIHQSVFELIHSEDREEFKRHLQWDSKLPAEKSNLSLNEVLSNKEYSKYLERNFTVRFRCLLDNTSGFLTLDI-VGRLNVLHGQRGIGENVESVNVPQAKSYNKAKNSKANHDLNTQTESQNSQEPILALFAIACPFGPPSLFELPQRESLFKSKHKVTLEPISIDSKYFFVNCLFKFYI**IFFFSIRGKQILGYTDAEFAQTKGYDLVHQDDLKYYANAHKECMFFLFQINKFKKNLYFSVN*LIKIFISFNLN*F**KIYI*NFFFTVLKTGSCGLICYRLKTVGDNWQWLQSSMRIIY--KSNKPECIIA",
+"best_matches": [
+"XP_009054542.1 hypothetical protein LOTGIDRAFT_117861 [Lottia gigantea]",
+"XP_011449831.2 aryl hydrocarbon receptor protein 1 [Crassostrea gigas]",
+"XP_013383494.1 circadian locomoter output cycles protein kaput isoform X4 [Lingula anatina"
+]
+},
+{
+"q": "HIFa_EPAS1",
+"loc": "REGN01000756.1:764-351",
+"E": "7.94e-10",
+"bits": 64.3,
+"seq": "RRRRVKMAAYFNELCLMVPTCNNLQRKPDKLTILRMASSHMRNLRQANANSISQSMSDSSYKPSFLTDQELKHLILEAADGFLFVAQCDTGNIIFVSEAVQPVLSYMPTEWTNRSLFEFVHPDDLEKVKDQLSTQENS",
+"best_matches": [
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]",
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula "
+]
+},
+{
+"q": "HIFa_HIF1A",
+"loc": "REGN01003413.1:45739-45479",
+"E": "2.23e-08",
+"bits": 59.7,
+"seq": "KRATEIIGYSPIEIIGTCSYDYCHLDDLEKLIDCHKKLLQNGAVPLIAYRFRTKGQQWLWIQSRFQILYHQTAMKPYAIMAYNHVIS",
+"best_matches": [
+"XP_047300466.1 neuronal PAS domain-containing protein 2 isoform X6 [Homo sapiens]",
+"XP_047300462.1 neuronal PAS domain-containing protein 2 isoform X1 [Homo sapiens]",
+"XP_047300461.1 neuronal PAS domain-containing protein 2 isoform X1 [Homo sapiens]"
+]
+},
+{
+"q": "HIFa_sima",
+"loc": "REGN01002102.1:19436-19585",
+"E": "6.11e-07",
+"bits": 56.2,
+"seq": "SKEAARSRRNRENDEFKYLSALLPLQCEITRQLDKASIIRLTISYLKLKK",
+"best_matches": [
+"NP_523872.2 trachealess, isoform A [Drosophila melanogaster]",
+"NP_001261210.1 trachealess, isoform G [Drosophila melanogaster]",
+"NP_001261208.1 trachealess, isoform E [Drosophila melanogaster]"
+]
+}
+],
+"EGLN": [
+{
+"q": "EGLN_oyster",
+"loc": "REGN01002117.1:3748-3545",
+"E": "6.98e-06",
+"bits": 50.1,
+"seq": "KIKVMSDSNNSIHEPCKACAQENARFRCGNCKSIWYCSKECQKTDWKNHKPNCNYDAEKLISIVVVNG",
+"best_matches": [
+"NP_730163.1 RING-associated factor 2, isoform A [Drosophila melanogaster]",
+"NP_648889.2 RING-associated factor 2, isoform B [Drosophila melanogaster]",
+"NP_001261943.1 RING-associated factor 2, isoform C [Drosophila melanogaster]"
+]
+},
+{
+"q": "EGLN_oyster",
+"loc": "REGN01005332.1:33674-33297",
+"E": "5.04e-04",
+"bits": 44.3,
+"seq": "LKKITNINLSSTKIDVTSSKYEFSDYLLCHDDNINQDQHGRRIAFIYYLVPEDWCEDGSDGGNLDLFRVNEHFEPVQIVKSLIPRRNSLAFFEVSDSSFHQVAEILSKNKTRLSINGWFHGPVNPK",
+"best_matches": [
+"XP_009056646.1 hypothetical protein LOTGIDRAFT_120424, partial [Lottia gigantea]",
+"NP_001311292.1 prolyl 3-hydroxylase OGFOD1 isoform 6 [Homo sapiens]",
+"NP_001311289.1 prolyl 3-hydroxylase OGFOD1 isoform 4 [Homo sapiens]"
+]
+}
+],
+"VHL": [],
+"ADO": [],
+"ARNT": [
+{
+"q": "ARNT_Lingula",
+"loc": "REGN01000756.1:806-60",
+"E": "1.06e-80",
+"bits": 279.0,
+"seq": "EKEKQARENHCEIERRRRVKMAAYFNELCLMVPTCNNLQRKPDKLTILRMASSHMRNLRQANANSISQSMSDSSYKPSFLTDQELKHLILEAADGFLFVAQCDTGNIIFVSEAVQPVLSYMPTEWTNRSLFEFVHPDDLEKVKDQLSTQENSINTTGRVLDLKTGTVKKEGHPNSMRSHIGARRSFICRVRLGHSKPAYIDGMSYATGSGVWSTSSRSNRNINQIQSDDKLGNG--YAVLHVTGYTKIWPP",
+"best_matches": [
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula ",
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]"
+]
+},
+{
+"q": "ARNT_oyster",
+"loc": "REGN01001893.1:38909-38562",
+"E": "4.17e-20",
+"bits": 97.4,
+"seq": "RATHSEIEKRRRQKMNKHLNELVFHLPMTMTKSKKPDKITILKMAVQHMKNLKASSSILSDSFLCQNYITPFELQSLVLKETEEFILVIKCDSSRILYASESCSNCIGFQSVSEFL",
+"best_matches": [
+"XP_011419462.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Crassost",
+"XP_011419459.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Crassost",
+"XP_011419461.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Crassost"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "REGN01004020.1:47574-46975",
+"E": "7.70e-17",
+"bits": 86.7,
+"seq": "YLYLKTLDGFLFVIDKD-GKIMYISETASVHLGLSQVELTGNSVYEYVHPADHEELNQLLNLAPP---------------PQYLNPNLRQDVEIEKSFFMRMKC--------------VLAKRNA-GLTNAG--YKVIHCSGYYK-------VPFQSLDQSSYEVGYSTPYLVAFGH-SLPSSSITEVKMNNNM--FMFRSSLDLKLIFLDSRVYQLTGYEPQDLIEKTLYQYIHIQDLPSIK",
+"best_matches": [
+"XP_013414169.1 single-minded homolog 2 isoform X3 [Lingula anatina]",
+"XP_013414166.1 single-minded homolog 2 isoform X3 [Lingula anatina]",
+"XP_016883931.1 single-minded homolog 2 isoform X2 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "REGN01000587.1:10767-11744",
+"E": "5.16e-13",
+"bits": 74.3,
+"seq": "KRHRERLNAELENLASLLPFEQNILTKLDKLSILRLAVSYLRIKAYFQANLKNLLTYAPESKNSQIYYMDPHFSEGGSILESLNGFIFIVNTNS-EVFYASRTVEQYIGFHQSDIIHQSVFELIHSEDREEFKRHLQWDSKLPAEKSNLSLNEVLSNKE-------YSKYLERNFTVRFRCLLDNTSGFLTLDIVGRLNVLHGQRGIGENVESVNVPQAKSYNKAKNSK-----ANHDLNTQTESQNSQEPILALFAIACPFGPPSLFELPQRESLFKSKHKVTLEPISIDSKYFFVNCLFKFYI**IFFFSIRGKQILGYTDAEFAQTKGYDLVHQDD",
+"best_matches": [
+"XP_011449831.2 aryl hydrocarbon receptor protein 1 [Crassostrea gigas]",
+"XP_009054542.1 hypothetical protein LOTGIDRAFT_117861 [Lottia gigantea]",
+"XP_013383494.1 circadian locomoter output cycles protein kaput isoform X4 [Lingula anatina"
+]
+},
+{
+"q": "ARNT_Hs",
+"loc": "REGN01001893.1:35225-34941",
+"E": "1.85e-08",
+"bits": 60.1,
+"seq": "IKANFLF*K-RAHSLIGYLPHQLMSESLFNHVHTDDVNLLKKAFQEISLNNSKNKIRTHEYRFRLENNSYLSIQSVLYALHNPFSGQLEYVVAQNT",
+"best_matches": [
+"NP_001338751.1 basic helix-loop-helix ARNT-like protein 1 isoform d [Homo sapiens]",
+"NP_001338750.1 basic helix-loop-helix ARNT-like protein 1 isoform d [Homo sapiens]",
+"NP_001338747.1 basic helix-loop-helix ARNT-like protein 1 isoform b [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_oyster",
+"loc": "REGN01006871.1:2522-2812",
+"E": "6.63e-08",
+"bits": 57.8,
+"seq": "RVTQILGYQPNDLLKKYLSDFSILQDQQMIKDQLKQIFETK-QIQPVQMTIHLMSQSSPPQSSPESSQNQNVLIFKTSAYAFCNPCNEQFEFIVCTHT",
+"best_matches": [
+"XP_011419462.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Crassost",
+"XP_011419460.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Crassost",
+"XP_011419459.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Crassost"
+]
+},
+{
+"q": "ARNT_Lingula",
+"loc": "REGN01003413.1:45748-45551",
+"E": "1.61e-07",
+"bits": 56.6,
+"seq": "FL*KRATEIIGYSPIEIIGTCSYDYCHLDDLEKLIDCHKKLLQ-NGAVPLIAYRFRTKGQQWLWIQS",
+"best_matches": [
+"XP_047272396.1 circadian locomoter output cycles protein kaput isoform X1 [Homo sapiens]",
+"XP_047272395.1 circadian locomoter output cycles protein kaput isoform X1 [Homo sapiens]",
+"XP_047272394.1 circadian locomoter output cycles protein kaput isoform X1 [Homo sapiens]"
+]
+}
+]
+}
+},
+{
+"acc": "GCA_016802295.1",
+"species": "Brachionus rotundiformis",
+"clade": "Monogononta",
+"markers": 44,
+"hits": {
+"HIFa": [
+{
+"q": "HIFa_HIF1A",
+"loc": "JAESIW010000138.1:686325-685702",
+"E": "2.10e-48",
+"bits": 139.0,
+"seq": "CFNIKLF*L*TLDGFLFVIDKDGKIMYISETASVHLGLSQVELTGNSVYEYVHPADHEELNQLLNLAPPPQYLSTSVRQDIE--IEKSFFIRMKCVLAKRNAGLT--NAGYKVIHCSGYYKVPFQSLDQSSYEAGYSTP---YLVAFGHSLPSSSITEVKMNNNMFMFRSSLDLKLIFLDSRVYQLTGFEPQDLIEKTLYQYIHIQDLPSIKLAH",
+"best_matches": [
+"XP_011420938.2 single-minded homolog 2 isoform X2 [Crassostrea gigas]",
+"XP_011420939.2 single-minded homolog 2 isoform X1 [Crassostrea gigas]",
+"XP_009060317.1 hypothetical protein LOTGIDRAFT_106747 [Lottia gigantea]"
+]
+},
+{
+"q": "HIFa_HIF1A",
+"loc": "JAESIW010000065.1:1489751-1490722",
+"E": "7.05e-16",
+"bits": 83.6,
+"seq": "LASLLPFEQNILTKLDKLSILRLAVSYLRIKSYFQVNLKNALLFAPESDYKNSQ-IFYMDPNFSEGSSILESLNGFVFIVNTNSEVFYASRTVEQYIGFHQSDIIHQSVFELIHSEDREEFKKHLQWDSKLPAEKSNLTLNEVLSNKEYSKYLERNFTVRFRCLLDNTSGFLTLDI-VGRLNVLHGQKGLTESTESANPPQAKSYNKKNSKASHDLGSQSENSTSQEPILALFAIACPFGPPSLFELPQRESLFKSKHKVTLEPISIDSK*FLPFNKT**HFKNLMFRGKQILGYTDQEFTQTKAYDLVHHDDLKYYANAHKECMF",
+"best_matches": [
+"XP_011449831.2 aryl hydrocarbon receptor protein 1 [Crassostrea gigas]",
+"XP_009054542.1 hypothetical protein LOTGIDRAFT_117861 [Lottia gigantea]",
+"XP_013383494.1 circadian locomoter output cycles protein kaput isoform X4 [Lingula anatina"
+]
+},
+{
+"q": "HIFa_EPAS1",
+"loc": "JAESIW010000200.1:1895517-1895909",
+"E": "7.19e-12",
+"bits": 70.5,
+"seq": "NKKEFRSELSMDLKYTSLDSKYFKSKFF*IFLSYHKRATEIIGYSPIEIIGTCSYDYCHLDDLEKLIDCHKKLLQNGAVPLIAYRFRTKGQQWLWIQSRFQILYHQTAMKPYAIMAFNHVIS---LNEVVESKD",
+"best_matches": [
+"NP_001014576.1 clock, isoform D [Drosophila melanogaster]",
+"NP_523964.2 clock, isoform A [Drosophila melanogaster]",
+"NP_001014574.1 clock, isoform F [Drosophila melanogaster]"
+]
+},
+{
+"q": "HIFa_EPAS1",
+"loc": "JAESIW010000180.1:3404370-3403909",
+"E": "5.64e-11",
+"bits": 67.8,
+"seq": "RRRRVKMAAYFNELCLMVPTCNNLQRKPDKLTILRMASSHMRNLRQANSNPINQSMNDSSYKPSFLTDQELKHLILEAADGFLFVAQCDTGNIIFVSEAVQPVLSYVPTEWTNRSLFEFVHPEDLEKVKDQLSTQENS----------------------VNSTGRVLDLKTGTVK",
+"best_matches": [
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]",
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula "
+]
+},
+{
+"q": "HIFa_sima",
+"loc": "JAESIW010000065.1:615139-615288",
+"E": "1.96e-07",
+"bits": 57.0,
+"seq": "SKEAARSRRNRENDEFKYLSALLPLQNEITKQLDKASIIRLTISYLKLRK",
+"best_matches": [
+"NP_001261207.1 trachealess, isoform D [Drosophila melanogaster]",
+"NP_001261210.1 trachealess, isoform G [Drosophila melanogaster]",
+"NP_001261208.1 trachealess, isoform E [Drosophila melanogaster]"
+]
+}
+],
+"EGLN": [
+{
+"q": "EGLN_Lottia",
+"loc": "JAESIW010000199.1:202330-202136",
+"E": "3.37e-05",
+"bits": 46.6,
+"seq": "CSGCAKENARYHCGNCRSVWYCSKECQKSDWKSHKPKCNYDAEKLISIVIVNGDEAFEQKVPGFE",
+"best_matches": [
+"XP_047280506.1 putative protein MSS51 homolog, mitochondrial isoform X1 [Homo sapiens]",
+"NP_001019764.1 putative protein MSS51 homolog, mitochondrial [Homo sapiens]",
+"NP_730163.1 RING-associated factor 2, isoform A [Drosophila melanogaster]"
+]
+},
+{
+"q": "EGLN_oyster",
+"loc": "JAESIW010000071.1:238316-238606",
+"E": "8.76e-04",
+"bits": 42.7,
+"seq": "HDDNINQDKHGRRIAFIYYLVPEDWSEDGSDGGNLDLFRVNENFEPVEIVKSLIPKRNSLAFFEVSDSSFHQVAQVLAKNKTRLSINGWFHGPVNPK",
+"best_matches": [
+"XP_009056646.1 hypothetical protein LOTGIDRAFT_120424, partial [Lottia gigantea]",
+"XP_034311905.1 prolyl 3-hydroxylase OGFOD1-like [Crassostrea gigas]",
+"NP_001311290.1 prolyl 3-hydroxylase OGFOD1 isoform 3 [Homo sapiens]"
+]
+},
+{
+"q": "EGLN_oyster",
+"loc": "JAESIW010000115.1:497694-497368",
+"E": "0.001",
+"bits": 42.4,
+"seq": "CAYCGHQDAELLGRCYGCQMTYYCSQEHQQMDWIESHMPKCAELEWAALCQILESVPIDLSPVYCDLPWSEDQVTTWTDWFELRSDLVESIRLLSRTIHEEL-FTDKSVV",
+"best_matches": [
+"XP_047280506.1 putative protein MSS51 homolog, mitochondrial isoform X1 [Homo sapiens]",
+"NP_001019764.1 putative protein MSS51 homolog, mitochondrial [Homo sapiens]",
+"XP_034299504.1 uncharacterized protein LOC117680963 [Crassostrea gigas]"
+]
+}
+],
+"VHL": [],
+"ADO": [],
+"ARNT": [
+{
+"q": "ARNT_Lingula",
+"loc": "JAESIW010000180.1:3404412-3403426",
+"E": "2.35e-91",
+"bits": 311.0,
+"seq": "EKEKQARENHCEIERRRRVKMAAYFNELCLMVPTCNNLQRKPDKLTILRMASSHMRNLRQANSNPINQSMNDSSYKPSFLTDQELKHLILEAADGFLFVAQCDTGNIIFVSEAVQPVLSYVPTEWTNRSLFEFVHPEDLEKVKDQLSTQENSVNSTGRVLDLKTGTVKKEGHPNSMRNHIGSRRSFICRIRLGHSKPAYMDGMSYATGTGVWSSSSRSNRNRSQIQSEDKLGNG--YAVLHVTGYTKIWPPNSSGHQSNNNQNLIDHGLYNSYPGHHGLMGSHLEDQTNFHLIAIARLQMTSTPN--DLIN-NSNLEFVTRHDQNGLITFVDQR",
+"best_matches": [
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula ",
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "JAESIW010000031.1:166531-166857",
+"E": "8.74e-20",
+"bits": 95.5,
+"seq": "RATHSEIEKRRRQKMNKHLNELVFHLPMTMIKNKKPDKITILKMAVQHMKNLKASSSILSDSFLCQNYITPFELQSLVLKESNEFLLVIKCDSSKILYASESCSNCIGF",
+"best_matches": [
+"XP_011419459.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Crassost",
+"XP_011419461.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Crassost",
+"XP_011419462.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Crassost"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "JAESIW010000138.1:686289-685711",
+"E": "1.13e-16",
+"bits": 82.8,
+"seq": "DGFLFVIDKD-GKIMYISETASVHLGLSQVELTGNSVYEYVHPADHEELNQLLNLAPP---------------PQYLSTSVRQDIEIEKSFFIRMKC--------------VLAKRNA-GLTNAG--YKVIHCSGYYK-------VPFQSLDQSSYEAGYSTPYLVAFGH-SLPSSSITEVKMNNNM--FMFRSSLDLKLIFLDSRVYQLTGFEPQDLIEKTLYQYIHIQDLPSIK",
+"best_matches": [
+"XP_011420938.2 single-minded homolog 2 isoform X2 [Crassostrea gigas]",
+"XP_011420939.2 single-minded homolog 2 isoform X1 [Crassostrea gigas]",
+"XP_009060317.1 hypothetical protein LOTGIDRAFT_106747 [Lottia gigantea]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "JAESIW010000065.1:1489712-1490122",
+"E": "6.55e-12",
+"bits": 70.1,
+"seq": "KRHRERLNAELENLASLLPFEQNILTKLDKLSILRLAVSYLRIKSYFQVNLKNALLFAPESDYKNSQIFYMDPNFSEGSSILESLNGFVFIVNTNS-EVFYASRTVEQYIGFHQSDIIHQSVFELIHSEDREEFKKHL",
+"best_matches": [
+"XP_011449831.2 aryl hydrocarbon receptor protein 1 [Crassostrea gigas]",
+"XP_009054542.1 hypothetical protein LOTGIDRAFT_117861 [Lottia gigantea]",
+"XP_013383488.1 circadian locomoter output cycles protein kaput isoform X1 [Lingula anatina"
+]
+},
+{
+"q": "ARNT_oyster",
+"loc": "JAESIW010000200.1:1895514-1895810",
+"E": "3.42e-08",
+"bits": 57.8,
+"seq": "NNKKEFRSELSMDLKYTSLDSKYFKSKFF*IFLSYHKRATEIIGYSPIEIIGTCSYDYCHLDDLEKLIDCHKKLLQ-NGAVPLIAYRFRTKGQQWLWIQS",
+"best_matches": [
+"NP_001014574.1 clock, isoform F [Drosophila melanogaster]",
+"NP_996021.2 clock, isoform H [Drosophila melanogaster]",
+"NP_729294.2 clock, isoform G [Drosophila melanogaster]"
+]
+}
+]
+}
+},
+{
+"acc": "GCA_022207745.1",
+"species": "Brachionus rubens",
+"clade": "Monogononta",
+"markers": 45,
+"hits": {
+"HIFa": [
+{
+"q": "HIFa_HIF3A",
+"loc": "JAJVHD010000078.1:336048-335467",
+"E": "5.05e-46",
+"bits": 141.0,
+"seq": "IFFKTLDGFLFVVDKDGKIMYISETASVHLGLSQVELTGNSIYEYVHPADHEELNQLLNLAPPPQYLIPNQRQDIEIEKSFFIRMKCVLAKRNA--GLTNAGYKVIHCSGY---YKIPYQSLDQSSYDTAYSTPYIVAFGHSLPSSSITEVKMNNNMFMFRSSLDLKLIFLDSRVYQLTGYEPQDLIEKTLYQYIHIQD",
+"best_matches": [
+"XP_013414169.1 single-minded homolog 2 isoform X3 [Lingula anatina]",
+"XP_013414166.1 single-minded homolog 2 isoform X3 [Lingula anatina]",
+"XP_009060317.1 hypothetical protein LOTGIDRAFT_106747 [Lottia gigantea]"
+]
+},
+{
+"q": "HIFa_EPAS1",
+"loc": "JAJVHD010000004.1:3968409-3967594",
+"E": "2.43e-15",
+"bits": 83.2,
+"seq": "RERLNAELE---NLASLLPFEQNILTKLDKLSILRLAVSYLRIKSYFQANLKNSLVFPSTESEYKNSQIYYMDPNFSEGNSILESLNGFILIVNTNSEVFYASRTVEQFIGFHQSDIIHQSVFELIHSEDREEFKRHLQWDSKLPVDKSNLTLNEVLTNKEYSKYLERNFTVRFRCLLDNTSGFLTLDIVGRLNVLHGQRSGFQSNNDVTPTQQAKSYNKAKNSKINQEINQSENSSQEPILALFAIAC-PFGPPSLFELPQRDSLFKSKHKVTLE",
+"best_matches": [
+"XP_011449831.2 aryl hydrocarbon receptor protein 1 [Crassostrea gigas]",
+"XP_009054542.1 hypothetical protein LOTGIDRAFT_117861 [Lottia gigantea]",
+"XP_013383488.1 circadian locomoter output cycles protein kaput isoform X1 [Lingula anatina"
+]
+},
+{
+"q": "HIFa_EPAS1",
+"loc": "JAJVHD010000014.1:239159-239677",
+"E": "3.27e-09",
+"bits": 63.2,
+"seq": "NKREFKTEFSMDLKYTSLDSK*TL*RTHRLCHTHWITFIFRATEMIGYSPIEIIGTCGYDYCHLDDLEKLIECHKKLLQNGAVPLIAYRFRTKGLQWLWIQSRFQILYHQTAMKPYAIVAHNHVITL---NEMIESKD---------LLDANS-FTSSAQLA-----NKIEPETKQEPDAKAIHWSTPNET",
+"best_matches": [
+"NP_996021.2 clock, isoform H [Drosophila melanogaster]",
+"NP_729294.2 clock, isoform G [Drosophila melanogaster]",
+"NP_001014574.1 clock, isoform F [Drosophila melanogaster]"
+]
+},
+{
+"q": "HIFa_EPAS1",
+"loc": "JAJVHD010000009.1:3265701-3266162",
+"E": "4.00e-09",
+"bits": 62.8,
+"seq": "RRRRVKMAAYFNELCLMVPTCNNLQRKPDKLTILRMASSHMRNLRQANSNSINSSMNDNAYKPSFLTDQELKHLILEAADGFLFVSQCDTGNIIYVSDAVQPVLSFMPTEWTNRSLFEFVHPDDLEKVKDQLSTQENS----------------------INSTGRVLDLKTGTVK",
+"best_matches": [
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]",
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula ",
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula "
+]
+},
+{
+"q": "HIFa_sima",
+"loc": "JAJVHD010000004.1:1867756-1867604",
+"E": "2.19e-07",
+"bits": 58.2,
+"seq": "SKEAARSRRNRENDEFKYLSSLLPLQNEITKQLDKASVIRLTISYLKLRKF",
+"best_matches": [
+"NP_001261208.1 trachealess, isoform E [Drosophila melanogaster]",
+"NP_523872.2 trachealess, isoform A [Drosophila melanogaster]",
+"NP_001261210.1 trachealess, isoform G [Drosophila melanogaster]"
+]
+},
+{
+"q": "HIFa_oyster",
+"loc": "JAJVHD010000019.1:324813-325496",
+"E": "7.14e-07",
+"bits": 54.7,
+"seq": "RRNKEKKYYTDLYEMV---SSSNTQRKPDNLTVLRMTSDHLEI--ILDTQKTSKNFLDDQQFKYFVSQVTEGFALVLDVPTGIILYVHERVKDFLGYEQNEWSNKPFFYFIHPNDFNKVKSQLTPDKKPMSHRTRKNSKKQVDNGLRRNF----TCRFKHKSDNV------YFTFQLNGYIKKFDSSQPCSSRGSNDEPEGVCLVASVCLRRESSTNDLIDNVEDEFVTRLDKNGRFIFVDPR",
+"best_matches": [
+"XP_013385138.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Lingula ",
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]",
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula "
+]
+},
+{
+"q": "HIFa_HIF1A",
+"loc": "JAJVHD010000036.1:962047-962538",
+"E": "2.46e-04",
+"bits": 47.0,
+"seq": "RVHSLIGYLPHQLLSESLFNHVHTDDVNLLKKAFQEVVSNPSKNNKIRTHEYRFRLENNTYVTMESVLYALQNPFNSQLEYIISQNTLRTTPV--NILQNQNKTPPLCVNQPI----------YQKSSYFQQTSLINPLLNSQNISMPMTPSPEESIFSNE--TNNTEKLNHNLNDFP",
+"best_matches": [
+"NP_001338740.1 basic helix-loop-helix ARNT-like protein 1 isoform m [Homo sapiens]",
+"NP_001381457.1 basic helix-loop-helix ARNT-like protein 2 isoform 10 [Homo sapiens]",
+"XP_047285128.1 basic helix-loop-helix ARNT-like protein 2 isoform X4 [Homo sapiens]"
+]
+}
+],
+"EGLN": [
+{
+"q": "EGLN_oyster",
+"loc": "JAJVHD010000018.1:1344483-1344785",
+"E": "3.22e-06",
+"bits": 51.6,
+"seq": "HDDNINKDHHGRRIAFIYYLVPDDWDVNGSDGGNLDLFKVNDQLEPVEIVKSLIPKRNSLAFFEVSDRSFHQVAEVLAKSKTRLSINGWFHGPVNPK-AVKK",
+"best_matches": [
+"XP_009056646.1 hypothetical protein LOTGIDRAFT_120424, partial [Lottia gigantea]",
+"XP_034311905.1 prolyl 3-hydroxylase OGFOD1-like [Crassostrea gigas]",
+"NP_001311289.1 prolyl 3-hydroxylase OGFOD1 isoform 4 [Homo sapiens]"
+]
+},
+{
+"q": "EGLN_oyster",
+"loc": "JAJVHD010000043.1:210199-210315",
+"E": "2.51e-04",
+"bits": 45.4,
+"seq": "SCKTCSKQDAKFRCGGCKKVWYCSQECQRKNWTAHKTDC",
+"best_matches": [
+"NP_730163.1 RING-associated factor 2, isoform A [Drosophila melanogaster]",
+"NP_648889.2 RING-associated factor 2, isoform B [Drosophila melanogaster]",
+"NP_001261943.1 RING-associated factor 2, isoform C [Drosophila melanogaster]"
+]
+}
+],
+"VHL": [],
+"ADO": [],
+"ARNT": [
+{
+"q": "ARNT_tgo",
+"loc": "JAJVHD010000009.1:3265638-3266651",
+"E": "8.84e-87",
+"bits": 299.0,
+"seq": "QINDIDKEKEKQARENHCEIERRRRVKMAAYFNELCLMVPTCNNLQRKPDKLTILRMASSHMRNLRQANSNSINSSMNDNAYKPSFLTDQELKHLILEAADGFLFVSQCDTGNIIYVSDAVQPVLSFMPTEWTNRSLFEFVHPDDLEKVKDQLSTQENSINSTGRVLDLKTGTVKKEGHPNSMRSHIGSRRSFICRLRIGHSKQAYMDNG-LNYATSSGVWSSSSRSNRNRNQIQSDDKLCNG--YSVVHVTGYTKIWPPNSSGHQSNNNQNLIDHGLYNGYPGHHGLMGGHLDDQSTNFHLIAIARLQMTST-PNDLINSSNM-EFVTRHDQNGLITFVDQR",
+"best_matches": [
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula ",
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]"
+]
+},
+{
+"q": "ARNT_Lingula",
+"loc": "JAJVHD010000019.1:324780-325496",
+"E": "1.39e-28",
+"bits": 124.0,
+"seq": "AKKQHNIIEQRRRNKEKKYYTDLYEMV-SSSNTQRKPDNLTVLRMTSDHLEIILDTQKTSKN------FLDDQQFKYFVSQVTEGFALVLDVPTGIILYVHERVKDFLGYEQNEWSNKPFFYFIHPNDFNKVKSQLTPDKKPMSHRT-----------RKNSKKQVDNGLRRNFTCRFKHKSDNV-------------------------YFTFQLNGYIKKFDSSQPCSSRGSNDEPEG---VCLVASVCLRRESSTN--DLID-NVEDEFVTRLDKNGRFIFVDPR",
+"best_matches": [
+"XP_013385138.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Lingula ",
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]",
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula "
+]
+},
+{
+"q": "ARNT_oyster",
+"loc": "JAJVHD010000036.1:959375-959686",
+"E": "6.98e-30",
+"bits": 97.4,
+"seq": "FKRATHSEIEKRRRQKMNKHLNELVFHLPMTMNKNKKPDKITILKMAVQHMKNLKASSSILSDSFLCQNYITPFELQSLVLKESEEFLLVIKCDSSKILYASES",
+"best_matches": [
+"XP_011419460.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Crassost",
+"XP_011419459.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Crassost",
+"XP_011419461.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Crassost"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "JAJVHD010000078.1:336048-335452",
+"E": "4.08e-17",
+"bits": 86.3,
+"seq": "IFFKTLDGFLFVVDKD-GKIMYISETASVHLGLSQVELTGNSIYEYVHPADHEELNQ------------LLNLAPPPQYLIPNQ---RQDIEIEKSFFIRMKC--------------VLAKRNA-GLTNAG--YKVIHCSGYYK-------IPYQSLDQSSYDTAYSTPYIVAFGH-SLPSSSITEVKMNNNM--FMFRSSLDLKLIFLDSRVYQLTGYEPQDLIEKTLYQYIHIQDLPSIK",
+"best_matches": [
+"XP_013414169.1 single-minded homolog 2 isoform X3 [Lingula anatina]",
+"XP_013414166.1 single-minded homolog 2 isoform X3 [Lingula anatina]",
+"XP_009060317.1 hypothetical protein LOTGIDRAFT_106747 [Lottia gigantea]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "JAJVHD010000004.1:3968418-3968005",
+"E": "2.32e-10",
+"bits": 66.2,
+"seq": "KRHRERLNAELENLASLLPFEQNILTKLDKLSILRLAVSYLRIKSYFQANLKNSLVFPS--TESEYKNSQIYYMDPNFSEGNSILESLNGFILIVNTNS-EVFYASRTVEQFIGFHQSDIIHQSVFELIHSEDREEFKRHL",
+"best_matches": [
+"XP_013383488.1 circadian locomoter output cycles protein kaput isoform X1 [Lingula anatina",
+"XP_013383494.1 circadian locomoter output cycles protein kaput isoform X4 [Lingula anatina",
+"XP_013383493.1 circadian locomoter output cycles protein kaput isoform X4 [Lingula anatina"
+]
+},
+{
+"q": "ARNT_oyster",
+"loc": "JAJVHD010000014.1:238967-239668",
+"E": "3.33e-06",
+"bits": 52.8,
+"seq": "YEPVRIKGFFKRTPNSGKNLEKIQFSIIQFHFFLLL*VDSLGHFNTIAKLDSFMSINELYPRDNNKREFKTEFSMDLKYTSLDSK*TL*RTHRLCHTHWITFIFRATEMIGYSPIEIIGTCGYDYCHLDDLEKLIECHKKLLQ-NGAVPLIAYRFRTKGLQWLWIQ-SRFQILYHQTAMKPYAIVAHNHVITLNEMIESKDLLDANSFTSSAQLANKIEPETKQEPDAKAIHWSTP",
+"best_matches": [
+"NP_996021.2 clock, isoform H [Drosophila melanogaster]",
+"NP_729294.2 clock, isoform G [Drosophila melanogaster]",
+"NP_001014574.1 clock, isoform F [Drosophila melanogaster]"
+]
+}
+]
+}
+},
+{
+"acc": "GCA_006352455.1",
+"species": "Brachionus sp Tiscar",
+"clade": "Monogononta",
+"markers": 45,
+"hits": {
+"HIFa": [
+{
+"q": "HIFa_HIF1A",
+"loc": "VANL01000031.1:87100-87789",
+"E": "1.92e-50",
+"bits": 142.0,
+"seq": "PIEREIGSHLLQVSTARNLFS------------------LKIVLI*FCLQTLDGFLFVIDKDGKIMYISETASVHLGLSQVELTGNSVYEYVHPADHEELNQLLNLAPPPQYLNPNLRQDIE--IEKSFFIRMKCVLAKRNA--GLTNAGYKVIHCSGYYKVPFQSLDQSSYESGYSTP---YLVAFGHSLPSSSITEVKMNNNMFMFRSSLDLKLIFLDSRVYQLTGYEPQDLIEKTLYQYIHMQDLPSIKLAH",
+"best_matches": [
+"XP_013414169.1 single-minded homolog 2 isoform X3 [Lingula anatina]",
+"XP_011420938.2 single-minded homolog 2 isoform X2 [Crassostrea gigas]",
+"XP_016883931.1 single-minded homolog 2 isoform X2 [Homo sapiens]"
+]
+},
+{
+"q": "HIFa_Lottia",
+"loc": "VANL01000806.1:14169-12922",
+"E": "1.06e-18",
+"bits": 89.0,
+"seq": "KENQKSNPSKRHRERLNAEL-ENLASLLPFEQNILTKLDKLSILRLAVSYLRIKAYFQVNLKNSLVYAPESDYKSSQVYYMDPSFSEGNSIL-ESLNGFVFIVNTNSEVFYASRTVEQYIGFHQSDIIHQSVFELIHSEDREEFKRHLQWDSKLPAEKSNLSLNEVLSNKEYAKYLERNFTVRFRCLLDNTSGFLTLDIVGRINVLDGQRGLGEHAESVNVPQAKSYNKAKNSKANHELNNNQTESQNSQEPILALFAIACPFGPPSLFELPQRESLFKSKHKVTLEPISLDSKYFILFFSILIFKINNFIFNRGKQILGYTDTEYTKTKGYDLVHQDDLKYYANAHKECKFYNQQKKKMKKYFKIFFII*VLKTGSCGLICYRLRTACDNWQWLQSSMRIIY--KSNKPECVIANHRPL",
+"best_matches": [
+"XP_011449831.2 aryl hydrocarbon receptor protein 1 [Crassostrea gigas]",
+"XP_009054542.1 hypothetical protein LOTGIDRAFT_117861 [Lottia gigantea]",
+"XP_013383494.1 circadian locomoter output cycles protein kaput isoform X4 [Lingula anatina"
+]
+},
+{
+"q": "HIFa_EPAS1",
+"loc": "VANL01000460.1:4124-3663",
+"E": "1.23e-10",
+"bits": 66.6,
+"seq": "RRRRVKMAAYFNELCLMVPTCNNLQRKPDKLTILRMASSHMRNLRQANSGSINQSINDSSYKPSFLTDQELKHLILEAADGFLFVAQCDTGNIIFVSEAVQPVLSYMPTEWTNRSLFEFIHPDDLEKVKDQLSTQENS----------------------INSTGRVLDLKTGTVK",
+"best_matches": [
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula ",
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]"
+]
+},
+{
+"q": "HIFa_HIF1A",
+"loc": "VANL01000134.1:13905-14162",
+"E": "4.49e-09",
+"bits": 61.6,
+"seq": "RATEIIGYSPIEIIGTCSYDYCHLDDLEKLIDCHKKLLQNGAVPFIAYRFRTKGQQWLWIQSRFQILYHQTAMKPYAIVAFNHVIS",
+"best_matches": [
+"XP_047300462.1 neuronal PAS domain-containing protein 2 isoform X1 [Homo sapiens]",
+"XP_047300461.1 neuronal PAS domain-containing protein 2 isoform X1 [Homo sapiens]",
+"XP_047300460.1 neuronal PAS domain-containing protein 2 isoform X5 [Homo sapiens]"
+]
+},
+{
+"q": "HIFa_sima",
+"loc": "VANL01000057.1:20543-20394",
+"E": "1.13e-07",
+"bits": 58.2,
+"seq": "SKEAARSRRNRENDEFKYLSALLPLQSEITKQLDKASIIRLTISYLKLRK",
+"best_matches": [
+"NP_001261208.1 trachealess, isoform E [Drosophila melanogaster]",
+"NP_001261210.1 trachealess, isoform G [Drosophila melanogaster]",
+"NP_523872.2 trachealess, isoform A [Drosophila melanogaster]"
+]
+},
+{
+"q": "HIFa_oyster",
+"loc": "VANL01000183.1:48421-48681",
+"E": "5.12e-04",
+"bits": 44.7,
+"seq": "LGKNLPFKFEKNSQL---RIMKAICTYIKKDK--HFSRINQLSCADQFICANKANIDQLSSGFMTCFTNKGDLVYISENISDYFGINAVNLM",
+"best_matches": [
+"XP_013382207.1 neuronal PAS domain-containing protein 4 isoform X1 [Lingula anatina]",
+"XP_013382209.1 neuronal PAS domain-containing protein 4 isoform X3 [Lingula anatina]",
+"XP_013382208.1 neuronal PAS domain-containing protein 4 isoform X2 [Lingula anatina]"
+]
+}
+],
+"EGLN": [
+{
+"q": "EGLN_oyster",
+"loc": "VANL01001448.1:9461-9315",
+"E": "9.74e-07",
+"bits": 52.4,
+"seq": "MSDPKNPIDEP-----CKACSKEHARFRCGNCKSTWYCSKECQKLDWKNHKPKC",
+"best_matches": [
+"XP_034324674.1 egl nine homolog 1 isoform X2 [Crassostrea gigas]",
+"XP_011452956.1 egl nine homolog 1 isoform X1 [Crassostrea gigas]",
+"NP_648406.1 uncharacterized protein Dmel_CG8003, isoform A [Drosophila melanogaster]"
+]
+}
+],
+"VHL": [],
+"ADO": [],
+"ARNT": [
+{
+"q": "ARNT_Lingula",
+"loc": "VANL01000460.1:4166-3180",
+"E": "1.96e-91",
+"bits": 311.0,
+"seq": "EKEKQARENHCEIERRRRVKMAAYFNELCLMVPTCNNLQRKPDKLTILRMASSHMRNLRQANSGSINQSINDSSYKPSFLTDQELKHLILEAADGFLFVAQCDTGNIIFVSEAVQPVLSYMPTEWTNRSLFEFIHPDDLEKVKDQLSTQENSINSTGRVLDLKTGTVKKEGHPNSMRSHIGSRRSFICRIRVGHSNTPYLDGMSYSTGSGVWSSSSRSNRNRNQIQSDDKLGNG--YAVLHVTGYTKIWPPNSVAHQSNNNQNLIDHGLYNSYPGHHGLMGSHLDDQTNFHLIAIARLQMTSTPN--DLIN-NSNLEFVTRHDQNGLITFVDQR",
+"best_matches": [
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula ",
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]",
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula "
+]
+},
+{
+"q": "ARNT_oyster",
+"loc": "VANL01000067.1:47442-47771",
+"E": "5.06e-21",
+"bits": 99.8,
+"seq": "KLIRATHSEIEKRRRQKMNKHLNELVFHLPMTMTKNKKPDKITILKMAVQHMKNLKASSSILSDSFLCQNYITPFELQSLVLKEKDEFLLVIKCDSSRILYASESCSNCI",
+"best_matches": [
+"XP_011419459.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X1 [Crassost",
+"XP_011419462.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Crassost",
+"XP_011419461.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Crassost"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "VANL01000031.1:87190-87780",
+"E": "2.34e-17",
+"bits": 85.1,
+"seq": "LQTLDGFLFVIDKD-GKIMYISETASVHLGLSQVELTGNSVYEYVHPADHEELNQLLNLAPP---------------PQYLNPNLRQDIEIEKSFFIRMKC--------------VLAKRNA-GLTNAG--YKVIHCSGYYK-------VPFQSLDQSSYESGYSTPYLVAFGH-SLPSSSITEVKMNNNM--FMFRSSLDLKLIFLDSRVYQLTGYEPQDLIEKTLYQYIHMQDLPSIK",
+"best_matches": [
+"XP_013414169.1 single-minded homolog 2 isoform X3 [Lingula anatina]",
+"XP_011420938.2 single-minded homolog 2 isoform X2 [Crassostrea gigas]",
+"XP_016883931.1 single-minded homolog 2 isoform X2 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "VANL01000806.1:14142-13159",
+"E": "2.26e-12",
+"bits": 71.6,
+"seq": "KRHRERLNAELENLASLLPFEQNILTKLDKLSILRLAVSYLRIKAYFQVNLKNSLVYAPESDYKSSQVYYMDPSFSEGNSILESLNGFVFIVNTNS-EVFYASRTVEQYIGFHQSDIIHQSVFELIHSEDREEFKRHLQWDSKLPAEKSNLSLNEVLSNKE-------YAKYLERNFTVRFRCLLDNTSGFLTLDIVGRINVLDGQRGLGEHAESVNVPQAKSYNKAKNSKANHELNNNQTE----SQNSQEPILALFAIACPFGPPSLFELPQRESLFKSKHKVTLEPISLDSKYFILFFSILIFKINNFIFNRGKQILGYTDTEYTKTKGYDLVHQDD",
+"best_matches": [
+"XP_011449831.2 aryl hydrocarbon receptor protein 1 [Crassostrea gigas]",
+"XP_009054542.1 hypothetical protein LOTGIDRAFT_117861 [Lottia gigantea]",
+"XP_013383494.1 circadian locomoter output cycles protein kaput isoform X4 [Lingula anatina"
+]
+},
+{
+"q": "ARNT_Hs",
+"loc": "VANL01000134.1:13905-14318",
+"E": "1.26e-07",
+"bits": 56.6,
+"seq": "RATEIIGYSPIEIIGTCSYDYCHLDDLEKLIDCHKKLLQ-NGAVPFIAYRFRTKGQQWLWIQ-SRFQILYHQTAMKPYAIVAFNHVISLNEVVESKDLLDVASFTGSIANSKIFETLTVDTNMETQNNLMPNQNVQNSDL",
+"best_matches": [
+"NP_996021.2 clock, isoform H [Drosophila melanogaster]",
+"NP_729294.2 clock, isoform G [Drosophila melanogaster]",
+"NP_001014574.1 clock, isoform F [Drosophila melanogaster]"
+]
+}
+]
+}
+},
+{
+"acc": "GCA_019059635.1",
+"species": "Proales similis",
+"clade": "Monogononta",
+"markers": 45,
+"hits": {
+"HIFa": [
+{
+"q": "HIFa_HIF1A",
+"loc": "JAGVRJ010000011.1:484395-483748",
+"E": "5.08e-44",
+"bits": 127.0,
+"seq": "KTLDGFLFVVDKDGKIMYISETASVHLGLSQVELTGNSIYEYVHPADHEELTQLLNLTPPSQYFMPSLKQELEIERSFFIRMKCVLAKRNA--GLTNSGYKVIHCSGYFKIPAFGDMNYDSTYTTP---YLVAYGHSLPSSSITEIRMNSNMFMFRASLDLKLIFLDSK*APPLGVDVRLFHFSQLFRVYQLTGYEPQDMIEKTLYQHVHAQDLPSIRTAH",
+"best_matches": [
+"XP_016883931.1 single-minded homolog 2 isoform X2 [Homo sapiens]",
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"NP_033664.2 single-minded homolog 2 short isoform [Homo sapiens]"
+]
+},
+{
+"q": "HIFa_EPAS1",
+"loc": "JAGVRJ010000009.1:300228-299140",
+"E": "1.22e-15",
+"bits": 82.0,
+"seq": "RRRRVKMASYFNELCMMVPTCSTLQRKPDKLTILRMASSHMRNLRAGQSMGSSGTSDNAYKPSFLTDQELKYLIREAADGFLFVAQCETGNLLYVSDTVNSVLGYMPEQLGHRSLLEIVHPDDIGKVREQLVSSGPDGSGRVLDLKTGTVKKESSSNSGSQHRNMGSRRSFICRLRLGSAQLIRPGMPGSWSSSRTARHHNTLMDGGYSVVHITGYTKMLQASNLVDMNYM--EEMPNAQFYLIAIARIQMTSAPTDMLNSSRHEFVTRHDENGLLTFVDEKVTPLLGYETTDMLNKQLSEFAIQSNEQQMIKDHLRMLY--EIKSAQPIEFSWNARRKGSEESVQVQTSAYAFANPCNDAFEFIVC",
+"best_matches": [
+"XP_011419460.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Crassost",
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula ",
+"XP_011419462.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Crassost"
+]
+},
+{
+"q": "HIFa_HIF1A",
+"loc": "JAGVRJ010000007.1:2186537-2186247",
+"E": "9.66e-11",
+"bits": 65.9,
+"seq": "RCFISEHNIQLEFTKLETRVTELLGYLPQEMEGKTLLNFVHVDDLNKLKQVHLDIFSGKEKINHDVYRWRCRNGCYVSVKTNWTWFVNPWKKQIEFI",
+"best_matches": [
+"XP_013380048.1 protein cycle [Lingula anatina]",
+"XP_013380047.1 protein cycle [Lingula anatina]",
+"XP_047285129.1 basic helix-loop-helix ARNT-like protein 2 isoform X5 [Homo sapiens]"
+]
+},
+{
+"q": "HIFa_HIF3A",
+"loc": "JAGVRJ010000005.1:754404-754099",
+"E": "0.001",
+"bits": 42.7,
+"seq": "FVCRLDTDGKITCVEPRCQALVGYLPHQLLSDSIFNHIHPDDLPVVRRAFHEAINNPKRKIRSQHYRFKADNAAFMLFESVFKAHSNPFNNQIEFIVCENVL",
+"best_matches": [
+"NP_055677.3 aryl hydrocarbon receptor nuclear translocator 2 [Homo sapiens]",
+"XP_009061758.1 hypothetical protein LOTGIDRAFT_179263 [Lottia gigantea]",
+"NP_001381454.1 basic helix-loop-helix ARNT-like protein 2 isoform 7 [Homo sapiens]"
+]
+}
+],
+"EGLN": [],
+"VHL": [],
+"ADO": [],
+"ARNT": [
+{
+"q": "ARNT_oyster",
+"loc": "JAGVRJ010000009.1:300270-299131",
+"E": "1.09e-94",
+"bits": 321.0,
+"seq": "EKEKQARENHCEIERRRRVKMASYFNELCMMVPTCSTLQRKPDKLTILRMASSHMRNLRAGQSMGSSGTSDNAYKPSFLTDQELKYLIREAADGFLFVAQCETGNLLYVSDTVNSVLGYMPEQLGHRSLLEIVHPDDIGKVREQLVSSGPDGSGRVLDLKTGTVKKESSSNSGSQHRNMGSRRSFICRLRLGSAQLIRPGMPGSWSSSRT--ARHHNTL---MDGG-YSVVHITGYTKMLQASNLVDMNYMEEMPNAQFYLIAIARIQMTSAP--TDMLN-SSRHEFVTRHDENGLLTFVDEKVTPLLGYETTDMLNKQLSEFAIQSNEQQMIKDHLRMLYEIKSAQPIEFSWNARRKGSEESVQVQTSAYAFANPCNDAFEFIVCNHS",
+"best_matches": [
+"XP_011419460.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Crassost",
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula ",
+"XP_011419461.2 aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Crassost"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "JAGVRJ010000011.1:484395-483772",
+"E": "8.52e-15",
+"bits": 74.7,
+"seq": "KTLDGFLFVVDKD-GKIMYISETASVHLGLSQVELTGNSIYEYVHPADHEELTQLLNL---------------TPPSQYFMPSLKQELEIERSFFIRMKC--------------VLAKRNA-GLTNSG--YKVIHCSGYFKIPAFGDM--------NYDSTYTTPYLVAYGH-SLPSSSITEIRMNSNM--FMFRASLDLKLIFLDSK*APPLGVDVRLFHFSQLFRVYQLTGYEPQDMIEKTLYQHVHAQD",
+"best_matches": [
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"NP_005060.1 single-minded homolog 2 long isoform [Homo sapiens]",
+"XP_016883931.1 single-minded homolog 2 isoform X2 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_Hs",
+"loc": "JAGVRJ010000005.1:754413-754102",
+"E": "3.41e-13",
+"bits": 73.9,
+"seq": "PSKFVCRLDTDGKITCVEPRCQALVGYLPHQLLSDSIFNHIHPDDLPVVRRAFHEAINNPKRKIRSQHYRFKADNAAFMLFESVFKAHSNPFNNQIEFIVCENV",
+"best_matches": [
+"NP_055677.3 aryl hydrocarbon receptor nuclear translocator 2 [Homo sapiens]",
+"XP_047276657.1 aryl hydrocarbon receptor nuclear translocator isoform X10 [Homo sapiens]",
+"XP_016856782.1 aryl hydrocarbon receptor nuclear translocator isoform X11 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_Lingula",
+"loc": "JAGVRJ010000007.1:2186531-2186184",
+"E": "2.09e-12",
+"bits": 70.9,
+"seq": "FISEHNIQLEFTKLETRVTELLGYLPQEMEGKTLLNFVHVDDLNKLKQVHLDIFSGKEKINHDVYRWRCRNGCYVSVKTNWTWFVNPWKKQIEFITGKHNILNEPLNKSIFETKPA",
+"best_matches": [
+"XP_013380048.1 protein cycle [Lingula anatina]",
+"XP_013380047.1 protein cycle [Lingula anatina]",
+"XP_047289403.1 period circadian protein homolog 3 isoform X7 [Homo sapiens]"
+]
+}
+]
+}
+},
+{
+"acc": "GCA_023231475.1",
+"species": "Seison nebaliae",
+"clade": "Seisonidea",
+"markers": 45,
+"hits": {
+"HIFa": [
+{
+"q": "HIFa_Lingula",
+"loc": "JALJEE010002021.1:28289-26841",
+"E": "1.34e-40",
+"bits": 162.0,
+"seq": "KEKSKNAARSRREKENAEFIELSKLLPLPSAITSQLDKASVIRLTTSYLRMRNVFPEGGVYFQKFLVVNSLLCG*RSL*IVTNQMFNGERNRHSFITSHDSPIYMKNSHSPF*TLDGFLFVVSPDGTIIYISETASVHLGLSQVHLIYNILPFSHVLHNHQQVELTGNSLYEYIHPSDHDEVATLLTAPPPPLYPHLIRGLSIFYHFFFPNFFQEYEIERFFFLRMKCVLAK--RNAGLTCGGYKVEIISLKYIQIFKFLSFKGHSLYGISESETIST*SLVSNTTTSCLL*NTGWMLSKCRFSSNGLLIAAISNYGNSIGY*HVHVSSIARFQIDIFGLWVNFSLSLHYI*L*LSISNLTGYEPQDFIEKSIYQHVHANDIFHLRMAHQARLVIF**FLFYDFLLVLIKGQVTTKYYRLMCKNGGWTWIQSHATIVHNSRSSRPHCIVAVNTSLTDHEYQQAVQSIDQRDNSYFQNHQAKSEYW",
+"best_matches": [
+"NP_005059.2 single-minded homolog 1 [Homo sapiens]",
+"NP_001361698.1 single-minded homolog 1 [Homo sapiens]",
+"NP_005060.1 single-minded homolog 2 long isoform [Homo sapiens]"
+]
+},
+{
+"q": "HIFa_HIF3A",
+"loc": "JALJEE010002913.1:5042-5203",
+"E": "9.43e-07",
+"bits": 52.8,
+"seq": "MEGFFIMLDVNDGRILYISEKVSSYLGLSQVDITGTNLSDYIHDDDRTELNDFL",
+"best_matches": [
+"XP_013394282.1 protein trachealess [Lingula anatina]",
+"XP_011432328.2 protein trachealess isoform X3 [Crassostrea gigas]",
+"XP_011432327.2 protein trachealess isoform X2 [Crassostrea gigas]"
+]
+},
+{
+"q": "HIFa_Lottia",
+"loc": "JALJEE010002538.1:22497-22012",
+"E": "4.04e-04",
+"bits": 42.7,
+"seq": "NAEHEKEKQARESHCEIERRRRVKMARFFNELCDMVPACSQLPRKPDKLTILRMASSHMKALRQQLNHCSNSVGTSSSSGTNTSSSSHDSAGYKPSFLTDLELKHLLLEAADGFLFVTECETGNIRYVSDAVMAVLNIAPSEWYSSNFFQLIHPKDREKVRE",
+"best_matches": [
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula ",
+"XP_023931679.1 aryl hydrocarbon receptor nuclear translocator homolog [Lingula anatina]"
+]
+}
+],
+"EGLN": [
+{
+"q": "EGLN_oyster",
+"loc": "JALJEE010002567.1:7928-8221",
+"E": "4.87e-10",
+"bits": 62.4,
+"seq": "LCHNDNDN-DTRAVAFILYVNNNEWNSMVDGGNLNLFETNEQHLPMKLVKTIEPLNNRFIFFPTSLDSYHSVEEVYSNEKIRYALSGWFHYKKEKEEAV",
+"best_matches": [
+"XP_034311905.1 prolyl 3-hydroxylase OGFOD1-like [Crassostrea gigas]",
+"XP_009056646.1 hypothetical protein LOTGIDRAFT_120424, partial [Lottia gigantea]",
+"XP_013406972.1 prolyl 3-hydroxylase OGFOD1 [Lingula anatina]"
+]
+}
+],
+"VHL": [],
+"ADO": [
+{
+"q": "ADO_Lingula",
+"loc": "JALJEE010001010.1:47624-47037",
+"E": "1.61e-17",
+"bits": 82.0,
+"seq": "NEYNIITQIFHSAIQYSCSVHRSNQIYKNICSFLKQLTLEEFQLDNLNNGKETSSQSYEKK--KNNELFKSDM--ANVFYMELVQIEQLTVALFIIKPNANIPLHNHPDMHGIMKVMNGNCQLQIFT--PQQILEDDLTLTLN---ELYEKDSM-------RTIGD---ICHLTPEKNNIHEILSTHSNDPLIFFDILTPSY---SNERDCIYFETVN",
+"best_matches": [
+"XP_013383160.1 2-aminoethanethiol dioxygenase [Lingula anatina]",
+"NP_116193.2 2-aminoethanethiol dioxygenase [Homo sapiens]",
+"XP_009059073.1 hypothetical protein LOTGIDRAFT_123657 [Lottia gigantea]"
+]
+}
+],
+"ARNT": [
+{
+"q": "ARNT_Lingula",
+"loc": "JALJEE010002538.1:22485-21073",
+"E": "2.48e-103",
+"bits": 345.0,
+"seq": "EKEKQARESHCEIERRRRVKMARFFNELCDMVPACSQLPRKPDKLTILRMASSHMKALRQQLNHCSNSVGTSSSSGTNTSSSSHDSAGYKPSFLTDLELKHLLLEAADGFLFVTECETGNIRYVSDAVMAVLNIAPSEWYSSNFFQLIHPKDREKVREQFCHDALTNNSNNNNNNQNQNNNSSNNCQGRVLDMKSGTVKKEAHSSSMKICMGSRRNFVCRLKMGNLSPPPNSDPQIAYCYGMTPTIYRERNR-TPLGDTEHQTEIHHQQQQQQQHDSKNSYAVVHITGYTKNWPVSSASKNFNKKETNKSTSSGNGTTNETNQHVCCLVAIGRLQVAALPNVSDLKG--DPSEFCVRSSIDGRLTFVDQRSTSILGLEPRESLGKELLDLIHPDDRSEMAKQLEQSFVNKTTTNYSCRLLCINENVCKRYRQQQQQQNNSPSTQCVEGGSCWLPMKIQSYAFTNPFNDEVMFII",
+"best_matches": [
+"XP_013385139.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X4 [Lingula ",
+"XP_013385137.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X2 [Lingula ",
+"XP_013385138.1 aryl hydrocarbon receptor nuclear translocator homolog isoform X3 [Lingula "
+]
+},
+{
+"q": "ARNT_Lingula",
+"loc": "JALJEE010002021.1:27227-26877",
+"E": "7.92e-08",
+"bits": 56.2,
+"seq": "ISNLTGYEPQDFIEKSIYQHVHANDIFHLRMAHQARLVIF**FLFYDFLLVLIKGQVTTKYYRLMCKNGGWTWIQSHATIVHNSRSSRPHCIVAVNTSLTDHEYQQAVQSIDQRDNS",
+"best_matches": [
+"NP_005060.1 single-minded homolog 2 long isoform [Homo sapiens]",
+"XP_047296908.1 single-minded homolog 2 isoform X1 [Homo sapiens]",
+"XP_011527996.1 single-minded homolog 2 isoform X1 [Homo sapiens]"
+]
+},
+{
+"q": "ARNT_tgo",
+"loc": "JALJEE010002913.1:5045-5203",
+"E": "2.40e-05",
+"bits": 48.1,
+"seq": "EGFFIMLDVNDGRILYISEKVSSYLGLSQVDITGTNLSDYIHDDDRTELNDFL",
+"best_matches": [
+"XP_013394282.1 protein trachealess [Lingula anatina]",
+"NP_001261210.1 trachealess, isoform G [Drosophila melanogaster]",
+"NP_001261208.1 trachealess, isoform E [Drosophila melanogaster]"
+]
+}
+]
+}
+}
+]
