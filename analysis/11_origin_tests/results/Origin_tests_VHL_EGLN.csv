@@ -1,0 +1,13 @@
+hypothesis,VHL_deltaLogL,VHL_pAU,VHL_rejected,EGLN_deltaLogL,EGLN_pAU,EGLN_rejected,EGLN_second_model_C20_deltaLogL,EGLN_second_model_C20_pAU,EGLN_second_model_C20_rejected,EGLN_fast_lineages_removed_deltaLogL,EGLN_fast_lineages_removed_pAU,EGLN_fast_lineages_removed_rejected
+No constraint (best free search),0.0,1.0,no,0.0,1.0,no,0.0,1.0,no,0.0,1.0,no
+Vertical: flatworms grouped with other lophotrochozoans of the same gene type,0.5,0.597,no,17.8,0.288,no,28.6,0.0822,no,,,
+"Vertical, strict: as above and molluscs form their own group",9.1,0.387,no,29.2,0.176,no,43.1,0.0261,yes,10.6,0.292,no
+"Vertical: molluscs form their own group, flatworms outside",10.2,0.37,no,,,,,,,,,
+One old transfer: flatworms grouped with gastropods,2.7,0.5,no,9.8,0.466,no,5.0,0.536,no,2.4,0.523,no
+One old transfer: flatworms grouped with molluscs,0.7,0.558,no,8.7,0.509,no,14.4,0.277,no,5.1,0.46,no
+"Host transfer: trematodes alone with gastropods, type 1",85.1,0.0157,yes,43.4,0.0722,no,29.8,0.11,no,41.1,0.0227,yes
+"Host transfer: trematodes alone with gastropods, type 2",59.9,0.0332,yes,56.5,0.013,yes,32.1,0.0712,no,,,
+Flatworm gene belongs to the other type,25.6,0.184,no,11.0,0.401,no,3.2,0.61,no,,,
+Flatworm order follows the species tree,23.9,0.23,no,,,,,,,,,
+"All flatworm EGLNs (trematode, copy A, copy B) are one group",,,,13.5,0.321,no,11.0,0.23,no,,,
+Trematode EGLN descends from copy B,,,,38.2,0.0675,no,22.6,0.137,no,,,

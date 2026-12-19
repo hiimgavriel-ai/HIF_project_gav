@@ -1,17 +1,21 @@
 # Loss of the HIF oxygen-sensing pathway across Platyhelminthes
 
-Code for the figures and analyses of the bHLH-PAS / HIF-pathway survey across 109 platyhelminths.
+Code for the figures and analyses of the bHLH-PAS / HIF-pathway survey across 108 platyhelminths (*Americanaplana fernaldi* was removed in Round 7; see `CHANGELOG.md`).
 
 ## Layout
 - `analysis/` — the calling + phylogenetics pipeline (run in order 01 → 04). See `analysis/README_analysis.md`.
-- `figures/figure1_bhlhpas/` — Fig 1: bHLH-PAS 109×8 presence/absence matrix + family tree.
-- `figures/figure2_vhl_egln/` — Fig 2: VHL & EGLN presence/absence strips + collapsed gene trees.
-- `figures/summary_mosaic/` — Summary panel B: HIF-pathway (HIFα/EGLN/VHL/ADO) mosaic across 109 taxa.
+- `analysis/10_vhl_egln_genome_search/`, `11_origin_tests/`, `12_catenulid_transcriptome/` — Round 7 analyses, each with its own README.
+- `figures/figure1_bhlhpas/` — Fig 1: bHLH-PAS presence/absence matrix + family tree (108 species).
+- `figures/figure2_vhl_egln/` — Fig 2: VHL & EGLN presence/absence strips + collapsed gene trees (108 species).
+- `figures/figure3_combined/` — Fig 3: loss tree + VHL/EGLN microsynteny.
+- `figures/summary_mosaic/` — Summary panel B: HIF-pathway (HIFα/EGLN/VHL/ADO) mosaic (earlier 109-taxon version, superseded by Fig 3a).
 
 ## Key results
-- **HIFα lost phylum-wide** (0/109; the 4 apparent genome hits group with NPAS, not HIFα).
+- **HIFα not found in any flatworm genome** (0/108; the 4 apparent genome hits group with NPAS, not HIFα), nor in the transcriptome of the catenulid *Stenostomum brevipharyngium*.
 - **CLOCK, PER lost**; **ARNT, SIM, AHR retained**; BMAL/NPAS = divergent ARNT-family paralog (unresolved).
-- **VHL & EGLN retained only within Trematoda**, lost in Cestoda, Monogenea and all free-living flatworms.
+- **VHL kept in 28 and EGLN in 21 of 108 species.** Some trematodes and all seven proseriates keep both, four trematodes and three polyclads keep VHL only. Neither was found in Cestoda, Monogenea, Tricladida or Macrostomorpha.
+- **At least 7 EGLN and 5 VHL losses** (Dollo parsimony), 4 of them shared.
+- **Origin of the trematode genes:** direct transfer from a snail host is rejected for VHL and disfavoured for EGLN; vertical descent and one older transfer cannot be told apart (`analysis/11_origin_tests/`).
 
 ## Inputs (not committed — large / external)
 Each figure's README lists the exact input files it needs (treefiles, taxon panels, call tables).

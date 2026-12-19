@@ -1,0 +1,51 @@
+Gene,Proteins,Model,RELL_replicates,Origin_tested,Constraint,Delta_lnL,p_AU,Rejected_at_0_05
+VHL,191,Q.INSECT+R7,10000,None,Unconstrained tree,0.0,1.0,no
+VHL,191,Q.INSECT+R7,10000,Direct transfer from host,Trematodes with type 1 gastropod sequences,85.1,0.016,yes
+VHL,191,Q.INSECT+R7,10000,Direct transfer from host,Trematodes with type 2 gastropod sequences,59.9,0.033,yes
+VHL,191,Q.INSECT+R7,10000,Single older transfer,Flatworms with gastropods,2.7,0.5,no
+VHL,191,Q.INSECT+R7,10000,Single older transfer,Flatworms with molluscs,0.7,0.56,no
+VHL,191,Q.INSECT+R7,10000,Vertical descent,Flatworms with lophotrochozoans of the same gene type,0.5,0.6,no
+VHL,191,Q.INSECT+R7,10000,Vertical descent,"As above, with monophyletic Mollusca",9.1,0.39,no
+VHL,191,Q.INSECT+R7,10000,Vertical descent,"Monophyletic Mollusca only, flatworms outside it",10.2,0.37,no
+VHL,191,Q.INSECT+R7,10000,Other,Flatworm genes with the other gene type,25.6,0.18,no
+VHL,191,Q.INSECT+R7,10000,Other,Flatworm branching order as in the species tree,23.9,0.23,no
+EGLN,196,Q.INSECT+R7,100000,None,Unconstrained tree,0.0,1.0,no
+EGLN,196,Q.INSECT+R7,100000,Direct transfer from host,Trematodes with type 1 gastropod sequences,46.1,0.032,yes
+EGLN,196,Q.INSECT+R7,100000,Direct transfer from host,Trematodes with type 2 gastropod sequences,62.8,0.00081,yes
+EGLN,196,Q.INSECT+R7,100000,Single older transfer,Flatworms with gastropods,13.7,0.34,no
+EGLN,196,Q.INSECT+R7,100000,Single older transfer,Flatworms with molluscs,14.3,0.41,no
+EGLN,196,Q.INSECT+R7,100000,Vertical descent,Flatworms with lophotrochozoans of the same gene type,30.2,0.2,no
+EGLN,196,Q.INSECT+R7,100000,Vertical descent,"As above, with monophyletic Mollusca",40.2,0.12,no
+EGLN,196,Q.INSECT+R7,100000,Other,Flatworm genes with the other gene type,13.9,0.28,no
+EGLN,196,Q.INSECT+R7,100000,Other,"All flatworm EGLNs in one clade (trematodes, copies A and B)",16.6,0.13,no
+EGLN,196,Q.INSECT+R7,100000,Other,Trematode EGLN with proseriate copy B,44.5,0.011,yes
+EGLN,196,LG+C20+F+G,100000,None,Unconstrained tree,0.0,1.0,no
+EGLN,196,LG+C20+F+G,100000,Direct transfer from host,Trematodes with type 1 gastropod sequences,48.8,0.0088,yes
+EGLN,196,LG+C20+F+G,100000,Direct transfer from host,Trematodes with type 2 gastropod sequences,62.3,4.6e-05,yes
+EGLN,196,LG+C20+F+G,100000,Single older transfer,Flatworms with gastropods,20.0,0.14,no
+EGLN,196,LG+C20+F+G,100000,Single older transfer,Flatworms with molluscs,18.6,0.24,no
+EGLN,196,LG+C20+F+G,100000,Vertical descent,Flatworms with lophotrochozoans of the same gene type,42.0,0.064,no
+EGLN,196,LG+C20+F+G,100000,Vertical descent,"As above, with monophyletic Mollusca",48.3,0.052,no
+EGLN,196,LG+C20+F+G,100000,Other,Flatworm genes with the other gene type,11.6,0.32,no
+EGLN,196,LG+C20+F+G,100000,Other,"All flatworm EGLNs in one clade (trematodes, copies A and B)",15.1,0.086,no
+EGLN,196,LG+C20+F+G,100000,Other,Trematode EGLN with proseriate copy B,43.8,0.0021,yes
+EGLN,196,LG+C60+F+G,100000,None,Unconstrained tree,0.0,1.0,no
+EGLN,196,LG+C60+F+G,100000,Direct transfer from host,Trematodes with type 1 gastropod sequences,52.0,0.0069,yes
+EGLN,196,LG+C60+F+G,100000,Direct transfer from host,Trematodes with type 2 gastropod sequences,63.5,0.00016,yes
+EGLN,196,LG+C60+F+G,100000,Single older transfer,Flatworms with gastropods,18.3,0.16,no
+EGLN,196,LG+C60+F+G,100000,Single older transfer,Flatworms with molluscs,15.7,0.27,no
+EGLN,196,LG+C60+F+G,100000,Vertical descent,Flatworms with lophotrochozoans of the same gene type,38.8,0.081,no
+EGLN,196,LG+C60+F+G,100000,Vertical descent,"As above, with monophyletic Mollusca",35.8,0.12,no
+EGLN,196,LG+C60+F+G,100000,Other,Flatworm genes with the other gene type,9.0,0.42,no
+EGLN,196,LG+C60+F+G,100000,Other,"All flatworm EGLNs in one clade (trematodes, copies A and B)",12.3,0.12,no
+EGLN,196,LG+C60+F+G,100000,Other,Trematode EGLN with proseriate copy B,43.9,0.0024,yes
+EGLN,174 (fast-evolving lineages removed),Q.INSECT+R7,100000,None,Unconstrained tree,0.0,1.0,no
+EGLN,174 (fast-evolving lineages removed),Q.INSECT+R7,100000,Direct transfer from host,Trematodes with type 1 gastropod sequences,46.0,0.071,no
+EGLN,174 (fast-evolving lineages removed),Q.INSECT+R7,100000,Direct transfer from host,Trematodes with type 2 gastropod sequences,63.5,0.0036,yes
+EGLN,174 (fast-evolving lineages removed),Q.INSECT+R7,100000,Single older transfer,Flatworms with gastropods,10.5,0.41,no
+EGLN,174 (fast-evolving lineages removed),Q.INSECT+R7,100000,Vertical descent,"As above, with monophyletic Mollusca",14.4,0.33,no
+EGLN,174 (fast-evolving lineages removed),LG+C20+F+G,100000,None,Unconstrained tree,0.0,1.0,no
+EGLN,174 (fast-evolving lineages removed),LG+C20+F+G,100000,Direct transfer from host,Trematodes with type 1 gastropod sequences,36.1,0.082,no
+EGLN,174 (fast-evolving lineages removed),LG+C20+F+G,100000,Direct transfer from host,Trematodes with type 2 gastropod sequences,40.7,0.021,yes
+EGLN,174 (fast-evolving lineages removed),LG+C20+F+G,100000,Single older transfer,Flatworms with gastropods,4.4,0.47,no
+EGLN,174 (fast-evolving lineages removed),LG+C20+F+G,100000,Vertical descent,"As above, with monophyletic Mollusca",4.2,0.5,no

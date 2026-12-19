@@ -1,3 +1,5 @@
+**Current panel a (Round 7):** `python figures/figure1_bhlhpas/figure1_matrix_v2.py` from the repo root draws 108 species from `data/bhlhpas_presence_absence_108spp.csv`. The notes below describe earlier versions.
+
 # Figure 1 — bHLH-PAS family erosion in flatworms
 - `bhlhpas_tree_render.py` → renders `bhlhpas_family_tree.png` from `bhlhpas_family_tree.treefile`.
 - `figure1_compose.py` → tiles `bhlhpas_matrix.png` (panel a) + `bhlhpas_family_tree.png` (panel b) → `Figure1_bHLHPAS.png`.

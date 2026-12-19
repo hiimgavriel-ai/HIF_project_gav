@@ -1,0 +1,26 @@
+set,scenario,start,log_likelihood
+"174, fast-evolving lineages removed",hostHGT_type1_gastropod,1,-65228.4234
+"174, fast-evolving lineages removed",hostHGT_type2_gastropod,1,-65245.2098
+"174, fast-evolving lineages removed",ml,1,-65185.0951
+"174, fast-evolving lineages removed",oldHGT_gastropod,1,-65194.0757
+"174, fast-evolving lineages removed",vert_type1_lopho,1,-65199.4589
+196,all_flatworm_EGLN_one_gene,1,-72863.7173
+196,all_flatworm_EGLN_one_gene,2,-72875.7904
+196,hostHGT_type1_gastropod,1,-72889.6775
+196,hostHGT_type1_gastropod,2,-72895.9439
+196,hostHGT_type2_gastropod,1,-72905.091
+196,hostHGT_type2_gastropod,2,-72905.8401
+196,ml,1,-72854.4217
+196,ml,2,-72847.0664
+196,oldHGT_gastropod,1,-72864.3366
+196,oldHGT_gastropod,2,-72859.2997
+196,oldHGT_mollusc,1,-72871.735
+196,oldHGT_mollusc,2,-72861.0404
+196,trem_copyA_in_type2,1,-72859.7174
+196,trem_copyA_in_type2,2,-72859.7865
+196,trematodes_from_copyB,1,-72888.3879
+196,trematodes_from_copyB,2,-72889.8206
+196,vert_loose,1,-72877.3722
+196,vert_loose,2,-72877.2979
+196,vert_type1_lopho,1,-72887.9264
+196,vert_type1_lopho,2,-72888.403

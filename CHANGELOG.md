@@ -57,3 +57,27 @@
 - Fig 1 panel a v2 (`figures/figure1_bhlhpas/Figure1_matrix_v2.png`, `data/bhlhpas_presence_absence_v2.csv`): upgrade-only merge, 91 cells changed. HIFa still 0/109. NPAS1/3 8 present (planarians), CLOCK 4 present (*Macrostomum*), BMAL 6 present (polyclads/proseriates), PER 2 tentative (free-living). No present NPAS1/3/CLOCK/BMAL or any PER in parasites.
 - New `analysis/09_collaborator_claims_check/`: NPAS/CLOCK/PER claims checked (Schmidtea NPAS and Macrostomum CLOCK confirmed; Clonorchis NPAS and PER claims not supported).
 - Panel b tree not yet updated.
+
+## Round 7 (16-19 Dec 2026): VHL and EGLN outside trematodes, origin tests, catenulid check
+**Species**
+- *Americanaplana fernaldi* (GCA_036026455.1) removed: the assembly looks like a proseriate, not a planarian. The survey is now 108 species.
+- *Benedenia humboldti* not scored for VHL/EGLN: too few conserved genes in the assembly. *Hausera hauseri* counted as a planarian.
+
+**New results**
+- `analysis/10_vhl_egln_genome_search/`: genomes searched with trematode, proseriate and polyclad queries. Proseriates have VHL and two EGLN copies (A and B);
+  three polyclads have VHL. Totals are VHL 28 and EGLN 21 of 108. All calls from protein sets (43 species) were confirmed on the genome assemblies.
+- **Corrects earlier rounds:** VHL and EGLN are not confined to trematodes. Losses are now 7 (EGLN) and 5 (VHL), 4 shared.
+- `analysis/11_origin_tests/`: AU tests with both ancient gene types. These **replace** `analysis/07_round5_checks/au_tests/` and `supplementary_figures/AU_summary.csv`,
+  which used alignments without proseriates and polyclads and did not separate the two gene types.
+- `analysis/12_catenulid_transcriptome/`: HIFa, EGLN and VHL not detected in *Stenostomum brevipharyngium*; ARNT, SIM, AHR and ADO present.
+
+**Figures and tables**
+- Fig 1 redrawn for 108 species (`data/bhlhpas_presence_absence_108spp.csv`).
+- Fig 2 redrawn (108 species). The VHL tree has 191 proteins and shows both VHL types; the EGLN tree has 198 proteins (two outgroups not drawn). PNG, PDF and SVG agree.
+- Fig 3a redrawn, with trematode branching as in Methods; panels b and c unchanged. Old Fig 3 PDF and SVG removed.
+- `data/Table_S2_topology_tests.csv` added (all AU tests).
+- `data/vhl_egln_presence_absence_108spp.csv` added; `data/Table_S1_data_sources.csv` updated to 108 species.
+
+**Still to do**
+- `data/bhlhpas_presence_absence_v2.csv` and `data/taxon_accession_table.csv` are the older 109-species tables.
+- Summary figure, Q4 and Q8 tables and `manuscript/` drafts predate this round.

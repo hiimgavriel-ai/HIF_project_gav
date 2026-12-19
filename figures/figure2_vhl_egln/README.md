@@ -1,3 +1,19 @@
+# Figure 2 — VHL and EGLN in flatworms (current version, Round 7)
+`python figure2_vector.py` → `Figure2.png`, `Figure2.pdf`, `Figure2.svg` (180 mm wide).
+
+- **a, b** Presence strips for 108 species (VHL 28, EGLN 21, *Benedenia humboldti* not scored) beside the collapsed gene trees.
+- **c** Exons of EGLN and VHL in *Clonorchis sinensis* and *Opisthorchis viverrini*.
+
+Inputs, all in this folder: `figure2_presence_108spp.csv`, `VHL_191.treefile` + `VHL_taxon_panel_191.csv`,
+`EGLN_198.treefile` + `EGLN_taxon_panel_198.csv`, `exon_coords.csv`. Alignments behind the trees: `VHL_191.aln`, `EGLN_198.aln`.
+Trees: IQ-TREE 3.1.4, Q.INSECT+R7, 1,000 SH-aLRT and 1,000 ultrafast bootstrap replicates, seed 1. Needs matplotlib, pandas and dendropy.
+
+The VHL tree includes both ancient VHL types. The bracket marks type 1, which nine molluscs and *Lingula* carry alongside type 2.
+
+Everything below this line describes earlier versions (Figure2_VHL_EGLN, Figure2_joined, the 159/165/176-protein trees), kept for the record.
+Its statements that the genes occur only in trematodes are out of date.
+
+---
 # Figure 2 — VHL & EGLN retained only within Trematoda
 `figure2_compose.py` builds the P/A strips + collapsed gene trees and tiles them (a=VHL, b=EGLN).
 Inputs: taxon_table_full.csv, proteome_calls.csv,

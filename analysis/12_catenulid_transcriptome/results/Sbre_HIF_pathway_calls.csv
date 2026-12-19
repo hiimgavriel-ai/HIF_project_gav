@@ -1,0 +1,12 @@
+gene,result,transcript,note
+HIFa,not detected,,Hits match SIM or ARNT better
+EGLN,not detected,,"Weak hits, all in other proteins (shared zinc finger, or OGFOD1)"
+VHL,not detected,,No transcript hit; one protein hit at E = 0.002 matches TMEM131L
+ARNT,present,go_Sbre_v1_49198_2_1,
+SIM,present,go_Sbre_v1_59640_1_2,
+AHR,present (fragments),go_Sbre_v1_39877_6_1; go_Sbre_v1_39875_4_1; go_Sbre_v1_39873_2_1,
+ADO,present,go_Sbre_v1_39307_1_1,
+OGFOD1,present,go_Sbre_v1_22118_1_1,"Related enzyme, search control"
+P4HA1,present,go_Sbre_v1_53160_1_1,"Related enzyme, search control"
+ELOB,present,go_Sbre_v1_13998_1_1,
+ELOC,present,go_Sbre_v1_5606_1_1,
