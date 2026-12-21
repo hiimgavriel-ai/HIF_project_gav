@@ -5,7 +5,7 @@ Code for the figures and analyses of the bHLH-PAS / HIF-pathway survey across 10
 ## Layout
 - `analysis/` — the calling + phylogenetics pipeline (run in order 01 → 04). See `analysis/README_analysis.md`.
 - `analysis/10_vhl_egln_genome_search/`, `11_origin_tests/`, `12_catenulid_transcriptome/` — Round 7 analyses, each with its own README.
-- `analysis/13_egln_vhl_domains/`, `14_spiralian_outgroups/` — Round 8 analyses, each with its own README.
+- `analysis/13_egln_vhl_domains/` — Round 8 analysis, with its own README.
 - `figures/figure1_bhlhpas/` — Fig 1: bHLH-PAS presence/absence matrix + family tree (108 species).
 - `figures/figure2_vhl_egln/` — Fig 2: VHL & EGLN presence/absence strips + collapsed gene trees (108 species).
 - `figures/figure3_combined/` — Fig 3: loss tree + VHL/EGLN microsynteny.
@@ -13,7 +13,7 @@ Code for the figures and analyses of the bHLH-PAS / HIF-pathway survey across 10
 
 ## Key results
 - **HIFα not found in any flatworm genome** (0/108; the 4 apparent genome hits group with NPAS, not HIFα), nor in the transcriptome of the catenulid *Stenostomum brevipharyngium*.
-- **CLOCK, PER lost**; **ARNT, SIM, AHR retained**; BMAL/NPAS = divergent ARNT-family paralog (unresolved).
+- **ARNT, SIM, AHR retained.** Full-length CLOCK (4 *Macrostomum*), NPAS1/3 (8 planarians) and BMAL (6 polyclads and proseriates) occur only in free-living species; some parasites have tentative partial hits. PER was found only as fragments in two free-living species.
 - **VHL kept in 28 and EGLN in 21 of 108 species.** Some trematodes and all seven proseriates keep both, four trematodes and three polyclads keep VHL only. Neither was found in Cestoda, Monogenea, Tricladida or Macrostomorpha.
 - **At least 7 EGLN and 5 VHL losses** (Dollo parsimony), 4 of them shared.
 - **Origin of the trematode genes:** direct transfer from a snail host is rejected for VHL and disfavoured for EGLN; vertical descent and one older transfer cannot be told apart (`analysis/11_origin_tests/`).

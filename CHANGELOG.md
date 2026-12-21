@@ -86,3 +86,9 @@
 - `analysis/13_egln_vhl_domains/`: all 28 flatworm VHLs have the beta-domain; all 14 trematode EGLNs lack the MYND zinc finger; proseriate copy B has it.
 - `analysis/14_spiralian_outgroups/`: no HIFa in 26 rotifer and acanthocephalan genomes; HIFa in 2 of 30 gastrotrich genomes. **HIFa loss is not unique to flatworms, but it was not shared with gastrotrichs.** The manuscript no longer calls it the first phylum-wide case.
 - Fig S3: *Phyllodistomum* label corrected (three premature stops). Fig S5: all 18 trematodes, proseriates and polyclads; pocket statistic recomputed with incomplete gene models masked. Fig S6: redrawn for spiralians. Old PDF and SVG versions of these three removed.
+
+## Round 9 (20 Dec 2026): outgroup comparison removed, *Clonorchis* "HIF-1a" corrected
+- Removed `analysis/14_spiralian_outgroups/` and Fig S6 (gastrotrich, rotifer and acanthocephalan comparison). The manuscript no longer uses them. The two gastrotrich HIFa sequences are partial and need confirmation. The files remain in the Round 8 commit (78dd52e).
+- **Corrects Rounds 5 and 6:** the *Clonorchis sinensis* protein of Kim et al. (2019) was recorded as "HLH only". GenBank GAA56007.1 lacks part of the gene. The 340-aa version described by Kim et al. was rebuilt from GAA56007.1 and EST BB944613.1 and has bHLH, PAS-A and a partial PAS-B. It falls in the NPAS1/3 clade (SH-aLRT/UFBoot 99.9/85), not with HIFa. Files: `analysis/07_round5_checks/published_hifa/Kim2019_rebuilt_*`.
+- The tree of the Song et al. (2022) sequences was rerun under LG+G4 (`published_hifa/B10_placement_LG_G4.treefile`), because the settings of the first run were not recorded. Same groups; the three SIM pairs now have 97.7-99.5/100.
+- Key results in `README.md` updated for CLOCK, NPAS1/3, BMAL and PER.
