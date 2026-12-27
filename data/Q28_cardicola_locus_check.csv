@@ -1,0 +1,9 @@
+locus,query,role,contig_in_Cardicola,contig_length_bp,hit_coordinates,best_E,best_bits
+VHL locus,Smp_050570,neighbour (+1 in Clonorchis),JAKXYG010000612.1,188522,327-751,4.6e-45,102
+VHL locus,VHL (Clonorchis G7YT08),the gene itself,JAKXYG010000612.1,188522,"9,890-10,565",6.6e-08,53.5
+VHL locus,Smp_135560,neighbour (+2 in Clonorchis),JAKXYG010000612.1,188522,"17,969-22,050",4.0e-36,152
+VHL locus,Smp_137090,neighbour (-2 in Clonorchis),JAKXYG010000180.1,129504,"12,743-20,750",1.2e-33,143
+EGLN locus,Smp_132940,neighbour (-3 in Clonorchis),JAKXYG010001011.1,630530,"484,433-489,770",7.0e-37,147
+EGLN locus,Smp_019760,neighbour (-2 in Clonorchis),JAKXYG010001011.1,630530,"502,226-507,797",2.3e-47,186
+EGLN locus,EGLN (Clonorchis H2KRL3),the gene itself,none,,no hit at E < 1e-3,> 1e-3,
+EGLN locus,Smp_142770,neighbour (+3 in Clonorchis),JAKXYG010000905.1,820769,"437,042-442,205",2.1e-142,342

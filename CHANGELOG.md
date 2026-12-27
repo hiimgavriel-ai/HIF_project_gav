@@ -92,3 +92,42 @@
 - **Corrects Rounds 5 and 6:** the *Clonorchis sinensis* protein of Kim et al. (2019) was recorded as "HLH only". GenBank GAA56007.1 lacks part of the gene. The 340-aa version described by Kim et al. was rebuilt from GAA56007.1 and EST BB944613.1 and has bHLH, PAS-A and a partial PAS-B. It falls in the NPAS1/3 clade (SH-aLRT/UFBoot 99.9/85), not with HIFa. Files: `analysis/07_round5_checks/published_hifa/Kim2019_rebuilt_*`.
 - The tree of the Song et al. (2022) sequences was rerun under LG+G4 (`published_hifa/B10_placement_LG_G4.treefile`), because the settings of the first run were not recorded. Same groups; the three SIM pairs now have 97.7-99.5/100.
 - Key results in `README.md` updated for CLOCK, NPAS1/3, BMAL and PER.
+
+---
+
+# CHANGELOG - figure clarity pass (26 Dec 2026)
+
+Addressing two of the PI's comments. No analysis was rerun and no finding changed; the numbers in both
+figures are the same as before.
+
+## Fig. 2 relaid out (`figures/figure2_vhl_egln/figure2_vector.py`)
+The presence strips sat flush against the gene trees with nothing marking them as different objects, so the
+strip read as though its rows were the tree's tips. They never were: 108 genomes sorted by clade against
+191 (VHL) or 196 (EGLN) protein sequences from across the animals.
+- An order-level cladogram now sits left of the strips, so the row order is read against a species topology.
+  Same topology as Fig. 3a, rotated so that Monogenea + Cestoda precede Trematoda. Schematic, no branch lengths.
+- Each clade's rows are banded behind its name and species count, so the label's extent is the block.
+- The VHL and EGLN strips now sit together under that one cladogram, which also puts the two genes side by side.
+- The gene trees moved right of a rule, under a header saying their tips are sequences, not the rows in a.
+- Not-scored cells (*Benedenia humboldti*) now carry a visible outline; clade boundaries drawn heavier.
+- **Panels renumber: a = cladogram + strips, b = VHL tree, c = EGLN tree, d = exons** (was a, b, c).
+  The Results text and the Fig. 2 legend both need updating for this.
+
+## Fig. 3b: *Cardicola forsteri* added
+*Cardicola* (Aporocotylidae) is the closest VHL-bearing relative of the schistosomes, so its intact locus sits
+directly above the empty one and the comparison becomes within-order.
+- `figures/figure3_microsynteny/Q28_microsynteny_table.csv`: five *Cardicola* rows (3 VHL locus, 2 EGLN locus).
+- `data/Q28_cardicola_locus_check.csv`: the tBLASTn evidence. On JAKXYG010000612.1 (189 kb), VHL lies
+  9.1 kb from Smp_050570 and 7.4 kb from Smp_135560. EGLN gives no hit anywhere at E <= 1e-4.
+- `figures/figure3_microsynteny/figure3_compose.py` and its PNG/SVG updated (standalone script).
+- `figures/figure3_combined/Figure3_combined_with_Cardicola_draft.png`: the full page for discussion.
+  **Composite, not submission-ready.** Panels a and c are the existing bitmap; only b is redrawn. Panels b and c
+  of the published Fig. 3 were hand-labelled over `figure3_combined.py`'s output, so the gene names are not in
+  any script. Rebuilding all three panels in code is still to do.
+
+## Still outstanding
+- tBLASTn detection calibration: how often the same search finds a gene that is genuinely present, at the same
+  divergence. Fig. 3b,c rest on two bare E-values until that number exists.
+- Whether *Cardicola* also belongs in Fig. 3c. It shares the Diplostomida-stem EGLN loss, so it confirms rather
+  than adds.
+- Fig. 2 cladogram needs the same citation Fig. 3a uses for the topology.

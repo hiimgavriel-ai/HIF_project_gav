@@ -1,13 +1,16 @@
 #!/usr/bin/env python3
 """Figure 2 (vector) - VHL and EGLN retention in Platyhelminthes.
-a  VHL presence strip (108 spp) + collapsed VHL gene tree (191 proteins, both ancient VHL types)
-b  EGLN presence strip (108 spp) + collapsed EGLN gene tree (196 proteins drawn)
-c  Exon structure of EGLN and VHL in Clonorchis sinensis and Opisthorchis viverrini
+a  Order-level cladogram (108 spp) with the VHL and EGLN presence strips side by side
+b  Collapsed VHL gene tree (191 proteins, both ancient VHL types)
+c  Collapsed EGLN gene tree (196 proteins drawn)
+d  Exon structure of EGLN and VHL in Clonorchis sinensis and Opisthorchis viverrini
 Species list: Americanaplana fernaldi left out (its genome looks like a proseriate); Hausera hauseri counted as a
 planarian; all planarians shown as one order; Benedenia humboldti not scored (genome incomplete).
 Trees: EGLN, mafft --addfragments --keeplength onto the earlier alignment; VHL, mafft --localpair --maxiterate 1000, columns
 with under 40% occupancy removed; iqtree -m Q.INSECT+R7 -B 1000 -alrt 1000 -seed 1.
 Changed since the last version: the VHL tree now holds both VHL types (16 sequences added), with type 1 bracketed.
+Layout changed so that the strips are read against a species cladogram rather than against a gene tree. The two strips
+now sit together under one cladogram, each clade's rows are banded, and the gene trees moved right of a rule as b and c.
 Both are drawn midpoint-rooted; the EGLN outgroups (OGFOD1, P4HA1) were in the inference but are not drawn.
 Inputs: figure2_presence_108spp.csv, VHL_191.treefile, VHL_taxon_panel_191.csv, EGLN_198.treefile,
         EGLN_taxon_panel_198.csv, exon_coords.csv
@@ -28,21 +31,44 @@ SHOW={}
 norm=lambda s: re.sub(r"[^a-z0-9]","",str(s).lower())
 spp_of=lambda g,s: "Platyhelminthes" if g=="Platyhelminthes" else (s if s in SPP else "non-Bilateria")
 
-def strip(ax,tt,gene,labels=True):
+spans=lambda tt: {c:np.where(tt.clade.values==c)[0] for c in CLADES}
+
+def strip(ax,tt,gene):
+    sp=spans(tt)
     v=tt[gene].map({"not detected":0,"not scored":1,"present":2}).values.reshape(-1,1)
-    for i in np.where(v[:,0]==1)[0]: ax.add_patch(Rectangle((-0.5,i-0.5),1,1,fc=NSC,ec="#777",hatch="//////",lw=0,zorder=3))
     ax.imshow(v,cmap=ListedColormap([ABS,NSC,PRES]),aspect="auto",vmin=0,vmax=2,interpolation="nearest")
+    for i in np.where(v[:,0]==1)[0]:                    # not scored, drawn over the image so its outline shows
+        ax.add_patch(Rectangle((-0.5,i-0.5),1,1,fc=NSC,ec="#555",hatch="/////",lw=0.5,zorder=4))
     ax.set_xticks([]); ax.set_yticks([])
     for s in ax.spines.values(): s.set_linewidth(0.5)
-    prev=None
-    for i,c in enumerate(tt.clade):
-        if c!=prev and i>0: ax.axhline(i-0.5,color="#263238",lw=0.7,zorder=5)
-        prev=c
-    if labels:
-        for c in CLADES:
-            idx=np.where(tt.clade.values==c)[0]
-            if len(idx): ax.text(-0.75,float(idx.mean()),SHOW.get(c,c),va="center",ha="right",fontsize=S)
+    for c in CLADES[1:]:
+        if len(sp[c]): ax.axhline(sp[c].min()-0.5,color="#263238",lw=1.0,zorder=5)
     ax.set_title(f"{gene}\n{int((v==2).sum())}/{len(tt)}",fontsize=M,pad=3)
+
+# Order-level cladogram drawn left of the strips, so that the row order is read against a species topology and not
+# against the gene trees. Same topology as Fig 3a, rotated so that Monogenea + Cestoda precede Trematoda, which is
+# the order the rows are sorted in. Schematic: branch lengths carry no meaning.
+LEAF=lambda s:(s,[])
+TOPO=("r",[LEAF("Macrostomorpha"),("n1",[LEAF("Polycladida"),("n2",[LEAF("Proseriata"),
+      ("n3",[LEAF("Tricladida"),("n4",[("n5",[LEAF("Monogenea"),LEAF("Cestoda")]),LEAF("Trematoda")])])])])])
+XS,XT,XR=0.72,4.4,14.3; BAND=["#f1f3f4","#ffffff"]
+
+def clado(ax,tt):
+    sp=spans(tt); yc={c:float(sp[c].mean()) for c in CLADES}; n=len(tt); x0=XT+0.15
+    ax.axis("off"); ax.set_xlim(-0.45,XR); ax.set_ylim(n-0.5,-0.5)
+    for j,c in enumerate(CLADES):                       # band each clade's rows behind its name
+        lo,hi=sp[c].min()-0.5,sp[c].max()+0.5
+        ax.add_patch(Rectangle((x0,lo),XR-x0,hi-lo,fc=BAND[j%2],ec="none",zorder=0))
+    def rec(nd,d):
+        name,kids=nd
+        if not kids: return yc[name],x0
+        ys=[]
+        for k in kids:
+            ky,kx=rec(k,d+1); ax.plot([d*XS,kx],[ky,ky],color="#555",lw=0.7,zorder=2); ys.append(ky)
+        ax.plot([d*XS]*2,[min(ys),max(ys)],color="#555",lw=0.7,zorder=2)
+        return float(np.mean(ys)),d*XS
+    ry,_=rec(TOPO,0); ax.plot([-0.4,0],[ry,ry],color="#555",lw=0.7,zorder=2)
+    for c in CLADES: ax.text(x0+0.3,yc[c],f"{c} ({len(sp[c])})",va="center",ha="left",fontsize=S,zorder=6)
 
 FLAT={"Platyhelminthes","Proseriata","Polycladida","Tricladida"}   # "Platyhelminthes" in the panel tables = the trematodes
 def split_support(t):
@@ -201,25 +227,32 @@ if __name__=="__main__":
     tt=pd.read_csv(P("figure2_presence_108spp.csv"))
     tt["o"]=tt.clade.map({c:i for i,c in enumerate(CLADES)}); tt=tt.sort_values(["o","species"]).reset_index(drop=True)
     FW,FH=180/25.4,222/25.4
-    fig=plt.figure(figsize=(FW,FH))
-    lab,stw,trw=0.80/FW,0.17/FW,2.50/FW; x0=0.0; ytop,ybot=0.950,0.255
-    xa_s=x0+lab; xa_t=xa_s+stw+0.012; xb_s=xa_t+trw+lab-0.04; xb_t=xb_s+stw+0.012
-    a1=fig.add_axes([xa_s,ybot,stw,ytop-ybot]); a2=fig.add_axes([xa_t,ybot,trw-0.012,ytop-ybot])
-    b1=fig.add_axes([xb_s,ybot,stw,ytop-ybot]); b2=fig.add_axes([xb_t,ybot,min(trw,0.995-xb_t),ytop-ybot])
-    strip(a1,tt,"VHL"); strip(b1,tt,"EGLN")
-    rv=tree(a2,"VHL_191.treefile","VHL_taxon_panel_191.csv","VHL","midpoint")
-    re_=tree(b2,"EGLN_198.treefile","EGLN_taxon_panel_198.csv","EGLN","midpoint_no_paralogs",xr=1.80)
-    a2.set_title("VHL gene tree, 191 proteins",fontsize=M,pad=3)
-    b2.set_title("EGLN gene tree, 196 proteins",fontsize=M,pad=3)
+    fig=plt.figure(figsize=(FW,FH)); ytop,ybot=0.928,0.255; H=ytop-ybot
+    lab,stw,mid,gap,tgap=1.30/FW,0.19/FW,0.22/FW,0.40/FW,0.10/FW
+    x_cl=0.005; x_v=x_cl+lab; x_e=x_v+stw+mid; x_t1=x_e+stw+gap
+    trw=(0.997-x_t1-tgap)/2; x_t2=x_t1+trw+tgap
+    ac=fig.add_axes([x_cl,ybot,lab,H]); av=fig.add_axes([x_v,ybot,stw,H]); ae=fig.add_axes([x_e,ybot,stw,H])
+    t1=fig.add_axes([x_t1,ybot,trw,H]); t2=fig.add_axes([x_t2,ybot,trw,H])
+    clado(ac,tt); strip(av,tt,"VHL"); strip(ae,tt,"EGLN")
+    rv=tree(t1,"VHL_191.treefile","VHL_taxon_panel_191.csv","VHL","midpoint")
+    re_=tree(t2,"EGLN_198.treefile","EGLN_taxon_panel_198.csv","EGLN","midpoint_no_paralogs",xr=1.80)
+    t1.set_title("VHL gene tree, 191 proteins",fontsize=M,pad=3)
+    t2.set_title("EGLN gene tree, 196 proteins",fontsize=M,pad=3)
+    for a in (t1,t2): a.xaxis.labelpad=3
+    fig.text(x_cl,0.955,"Flatworm genomes (108)",fontsize=M,ha="left",va="bottom",color="black")
+    fig.text(x_t1,0.955,"Protein sequences from across the animals, not matched to the rows in panel a",
+             fontsize=M,ha="left",va="bottom",color="black")
+    xd=x_e+stw+gap*0.45                                  # rule between the genome strips and the gene trees
+    fig.add_artist(Line2D([xd,xd],[0.235,0.965],color="#bbb",lw=0.8))
     c=fig.add_axes([0.0,0.065,1.0,0.125]); exons(c,pd.read_csv(P("exon_coords.csv")))
-    h1=[Rectangle((0,0),1,1,fc=PRES,ec="#555",lw=0.3,label="present"),Rectangle((0,0),1,1,fc=ABS,ec="#555",lw=0.3,label="not detected"),Rectangle((0,0),1,1,fc=NSC,ec="#777",hatch="//////",lw=0.3,label="not scored")]
+    h1=[Rectangle((0,0),1,1,fc=PRES,ec="#555",lw=0.3,label="present"),Rectangle((0,0),1,1,fc=ABS,ec="#555",lw=0.3,label="not detected"),Rectangle((0,0),1,1,fc=NSC,ec="#555",hatch="/////",lw=0.3,label="not scored")]
     h2=[Line2D([],[],marker="o",color="none",markerfacecolor=c_,markeredgewidth=0,markersize=4.5,label=k) for k,c_ in SPP.items()]
     h3=[Line2D([],[],marker="D",color="none",markerfacecolor="k",markeredgewidth=0,markersize=3.5,label="SH-aLRT/UFBoot")]
     fig.legend(handles=h1+h2+h3,loc="lower center",bbox_to_anchor=(0.5,0.0),ncol=9,fontsize=S,frameon=False,
                handlelength=1.0,handleheight=0.9,handletextpad=0.3,columnspacing=1.0)
-    fig.text(0.005,0.985,"a",fontsize=L+2,fontweight="bold",va="top")
-    fig.text(xb_s-lab+0.03,0.985,"b",fontsize=L+2,fontweight="bold",va="top")
-    fig.text(0.005,0.205,"c",fontsize=L+2,fontweight="bold",va="top")
+    for x,l in ((0.005,"a"),(x_t1-0.020,"b"),(x_t2-0.014,"c")):
+        fig.text(x,0.995,l,fontsize=L+2,fontweight="bold",va="top")
+    fig.text(0.005,0.205,"d",fontsize=L+2,fontweight="bold",va="top")
     fig.savefig(P("Figure2.png"),dpi=400); fig.savefig(P("Figure2.pdf")); fig.savefig(P("Figure2.svg"))
     print("VHL tree: support",rv[0],"rows",rv[1],"truncated",rv[2],"trematode seqs",rv[3])
     print("EGLN tree: support",re_[0],"rows",re_[1],"truncated",re_[2],"trematode seqs",re_[3])
